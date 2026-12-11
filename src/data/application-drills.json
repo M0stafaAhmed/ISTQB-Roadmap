@@ -1,0 +1,106 @@
+[
+  {
+    "lo": "FL-4.2.1",
+    "title": "Derive equivalence partition tests",
+    "prompt": "An integer shipping quantity is valid from 1 to 20 inclusive; other integers are rejected. Choose the smallest representative set covering every partition.",
+    "choices": [
+      "1, 10, 20",
+      "0, 10, 21",
+      "0, 21",
+      "1, 20, 21"
+    ],
+    "answer": 1,
+    "explanation": "Three partitions: ≤0, 1–20, ≥21. 0, 10, 21 covers each exactly once. The first set misses both invalid partitions; the third misses valid values; the fourth misses the lower invalid partition."
+  },
+  {
+    "lo": "FL-4.2.2",
+    "title": "Derive two-value boundary tests",
+    "prompt": "An integer rating from 1 to 5 inclusive is accepted, all others rejected. Which smallest set gives complete two-value boundary coverage?",
+    "choices": [
+      "1, 5",
+      "0, 1, 5, 6",
+      "0, 1, 2, 4, 5, 6",
+      "2, 3, 4"
+    ],
+    "answer": 1,
+    "explanation": "The four coverage items are 0, 1, 5 and 6. The third set also covers them but includes extra values; here select the minimal complete set. The first omits invalid neighbors and the last misses boundaries."
+  },
+  {
+    "lo": "FL-4.2.3",
+    "title": "Derive decision-table tests",
+    "prompt": "A discount applies if a customer is a member OR has a valid coupon. Both conditions are independent. What minimal tests cover every feasible condition combination?",
+    "choices": [
+      "TT, TF, FT, FF",
+      "TT, FF",
+      "TF, FT",
+      "TT, TF, FF"
+    ],
+    "answer": 0,
+    "explanation": "Two independent Booleans give four feasible combinations. TT, TF and FT receive a discount; FF does not. Other sets omit at least one feasible rule."
+  },
+  {
+    "lo": "FL-4.2.4",
+    "title": "Derive a transition sequence",
+    "prompt": "A door starts locked. Unlock changes locked→unlocked; lock changes unlocked→locked. Open changes unlocked→open; close changes open→unlocked. Which sequence covers all four valid transitions at least once?",
+    "choices": [
+      "unlock, open, close, lock",
+      "unlock, lock, unlock, lock",
+      "unlock, open, lock, close",
+      "open, close, unlock, lock"
+    ],
+    "answer": 0,
+    "explanation": "The first sequence visits locked→unlocked→open→unlocked→locked. The second omits opening and closing; the third attempts lock from open; the fourth attempts open while locked."
+  },
+  {
+    "lo": "FL-4.5.3",
+    "title": "Derive acceptance tests before implementation",
+    "prompt": "Story: a customer can cancel an unpaid order; a paid order cannot be canceled. Which pair of acceptance tests covers both stated outcomes?",
+    "choices": [
+      "Cancel an unpaid order; expect cancellation. Cancel a paid order; expect refusal.",
+      "Cancel two unpaid orders; expect both canceled.",
+      "Inspect payment code only.",
+      "Cancel a shipped order; cancel a returned order."
+    ],
+    "answer": 0,
+    "explanation": "The first pair tests the stated positive and negative scenarios without inventing unrelated rules. The second misses refusal, the third is not an acceptance test pair, and the last introduces states outside the story."
+  },
+  {
+    "lo": "FL-5.1.4",
+    "title": "Calculate three-point test effort",
+    "prompt": "Optimistic effort is 4 hours, most likely 7 hours and pessimistic 16 hours. Use E=(a+4m+b)/6. What is the estimate?",
+    "choices": [
+      "7 hours",
+      "8 hours",
+      "9 hours",
+      "27 hours"
+    ],
+    "answer": 1,
+    "explanation": "(4 + 4×7 + 16)/6 = 48/6 = 8 hours. 7 is only the most-likely value, 9 is the unweighted average, and 27 is the sum."
+  },
+  {
+    "lo": "FL-5.1.5",
+    "title": "Apply risk-based prioritization",
+    "prompt": "With equal effort and no dependencies, test A has likelihood 2 and impact 5, B has likelihood 4 and impact 4, C has likelihood 3 and impact 2. Sort by descending likelihood×impact.",
+    "choices": [
+      "A, B, C",
+      "B, A, C",
+      "C, A, B",
+      "B, C, A"
+    ],
+    "answer": 1,
+    "explanation": "A=10, B=16, C=6. Execute B, then A, then C under the specified policy. Other orders violate the ranking."
+  },
+  {
+    "lo": "FL-5.5.1",
+    "title": "Prepare a reproducible defect report",
+    "prompt": "On build 2.4, a guest adds one $20 item and a $5 coupon; checkout displays $20 instead of the specified $15. Which report provides the strongest reproduction evidence?",
+    "choices": [
+      "Checkout is broken.",
+      "Coupon failure, urgent.",
+      "Build 2.4; guest; add $20 item; apply $5 coupon; expected $15, actual $20; attach observed screenshot.",
+      "Expected discount; developer must fix."
+    ],
+    "answer": 2,
+    "explanation": "The third report includes version, precondition, steps, inputs, expected and actual results and evidence. Other reports omit important reproduction information or substitute a demand for facts."
+  }
+]

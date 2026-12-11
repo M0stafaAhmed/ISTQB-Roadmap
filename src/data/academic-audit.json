@@ -1,0 +1,3273 @@
+{
+  "schema": 1,
+  "sourceCommit": "483cd4f5252ea7374f709eba816eecd6469596aa",
+  "syllabus": {
+    "version": "4.0.1",
+    "date": "2024-09-15",
+    "url": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+    "objectivePages": [
+      14,
+      24,
+      32,
+      38,
+      47,
+      58
+    ]
+  },
+  "blueprint": {
+    "url": "https://istqb.org/wp-content/uploads/2026/11/ISTQB_Exam-Structure-Tables_v1.21.pdf#page=5",
+    "version": "1.21",
+    "date": "2026-11-09",
+    "levels": {
+      "K1": 8,
+      "K2": 24,
+      "K3": 8
+    },
+    "chapters": [
+      {
+        "chapter": 1,
+        "K1": 2,
+        "K2": 6,
+        "K3": 0
+      },
+      {
+        "chapter": 2,
+        "K1": 2,
+        "K2": 4,
+        "K3": 0
+      },
+      {
+        "chapter": 3,
+        "K1": 2,
+        "K2": 2,
+        "K3": 0
+      },
+      {
+        "chapter": 4,
+        "K1": 0,
+        "K2": 6,
+        "K3": 5
+      },
+      {
+        "chapter": 5,
+        "K1": 1,
+        "K2": 5,
+        "K3": 3
+      },
+      {
+        "chapter": 6,
+        "K1": 1,
+        "K2": 1,
+        "K3": 0
+      }
+    ],
+    "verification": "Indexed official document text inspected; direct PDF screenshot unavailable, exact rendering not independently confirmed."
+  },
+  "glossary": {
+    "selected": {
+      "coverage": "https://glossary.istqb.org/en_US/search?exact_matches_first=true&term=coverage",
+      "ep": "https://glossary.istqb.org/en_US/term/equivalence-partition",
+      "alpha": "https://glossary.istqb.org/en_US/term/alpha-testing?exact_matches_first=true&term=defect",
+      "beta": "https://glossary.istqb.org/en_US/search?exact_matches_first=true&page=11"
+    },
+    "complete": false
+  },
+  "limitations": [
+    "Assistant-authored academic review, not independent examiner certification or psychometric validation.",
+    "Topic mapping is not equivalent to demonstrated objective coverage; actual cognitive demand is assessed separately.",
+    "Eligible is a preliminary item screen, not a guarantee of blueprint fitness, uniqueness or external validity.",
+    "Scoring overlays remain unchanged in this pass; proposed exclusions and ambiguity findings are visible but require approval before altering existing scores.",
+    "Supplementary topics and tool-specific examples are not treated as blueprint evidence."
+  ],
+  "catalog": {
+    "FL-1.1.1": {
+      "chapter": 1,
+      "level": "K1",
+      "title": "Testing objectives",
+      "objectivePage": 14
+    },
+    "FL-1.1.2": {
+      "chapter": 1,
+      "level": "K2",
+      "title": "Testing versus debugging",
+      "objectivePage": 14
+    },
+    "FL-1.2.1": {
+      "chapter": 1,
+      "level": "K2",
+      "title": "Why testing matters",
+      "objectivePage": 14
+    },
+    "FL-1.2.2": {
+      "chapter": 1,
+      "level": "K1",
+      "title": "Testing and QA",
+      "objectivePage": 14
+    },
+    "FL-1.2.3": {
+      "chapter": 1,
+      "level": "K2",
+      "title": "Cause, error, defect and failure",
+      "objectivePage": 14
+    },
+    "FL-1.3.1": {
+      "chapter": 1,
+      "level": "K2",
+      "title": "Testing principles",
+      "objectivePage": 14
+    },
+    "FL-1.4.1": {
+      "chapter": 1,
+      "level": "K2",
+      "title": "Testing activities",
+      "objectivePage": 14
+    },
+    "FL-1.4.2": {
+      "chapter": 1,
+      "level": "K2",
+      "title": "Process and context",
+      "objectivePage": 14
+    },
+    "FL-1.4.3": {
+      "chapter": 1,
+      "level": "K2",
+      "title": "Testware",
+      "objectivePage": 14
+    },
+    "FL-1.4.4": {
+      "chapter": 1,
+      "level": "K2",
+      "title": "Traceability",
+      "objectivePage": 14
+    },
+    "FL-1.4.5": {
+      "chapter": 1,
+      "level": "K2",
+      "title": "Testing roles",
+      "objectivePage": 14
+    },
+    "FL-1.5.1": {
+      "chapter": 1,
+      "level": "K2",
+      "title": "Testing skills",
+      "objectivePage": 14
+    },
+    "FL-1.5.2": {
+      "chapter": 1,
+      "level": "K1",
+      "title": "Whole-team benefits",
+      "objectivePage": 14
+    },
+    "FL-1.5.3": {
+      "chapter": 1,
+      "level": "K2",
+      "title": "Testing independence",
+      "objectivePage": 14
+    },
+    "FL-2.1.1": {
+      "chapter": 2,
+      "level": "K2",
+      "title": "Lifecycle impact",
+      "objectivePage": 24
+    },
+    "FL-2.1.2": {
+      "chapter": 2,
+      "level": "K1",
+      "title": "Lifecycle good practices",
+      "objectivePage": 24
+    },
+    "FL-2.1.3": {
+      "chapter": 2,
+      "level": "K1",
+      "title": "Test-first approaches",
+      "objectivePage": 24
+    },
+    "FL-2.1.4": {
+      "chapter": 2,
+      "level": "K2",
+      "title": "DevOps and testing",
+      "objectivePage": 24
+    },
+    "FL-2.1.5": {
+      "chapter": 2,
+      "level": "K2",
+      "title": "Shift left",
+      "objectivePage": 24
+    },
+    "FL-2.1.6": {
+      "chapter": 2,
+      "level": "K2",
+      "title": "Retrospectives",
+      "objectivePage": 24
+    },
+    "FL-2.2.1": {
+      "chapter": 2,
+      "level": "K2",
+      "title": "Test levels",
+      "objectivePage": 24
+    },
+    "FL-2.2.2": {
+      "chapter": 2,
+      "level": "K2",
+      "title": "Test types",
+      "objectivePage": 24
+    },
+    "FL-2.2.3": {
+      "chapter": 2,
+      "level": "K2",
+      "title": "Confirmation and regression",
+      "objectivePage": 24
+    },
+    "FL-2.3.1": {
+      "chapter": 2,
+      "level": "K2",
+      "title": "Maintenance triggers",
+      "objectivePage": 24
+    },
+    "FL-3.1.1": {
+      "chapter": 3,
+      "level": "K1",
+      "title": "Work products for static testing",
+      "objectivePage": 32
+    },
+    "FL-3.1.2": {
+      "chapter": 3,
+      "level": "K2",
+      "title": "Value of static testing",
+      "objectivePage": 32
+    },
+    "FL-3.1.3": {
+      "chapter": 3,
+      "level": "K2",
+      "title": "Static versus dynamic",
+      "objectivePage": 32
+    },
+    "FL-3.2.1": {
+      "chapter": 3,
+      "level": "K1",
+      "title": "Stakeholder feedback",
+      "objectivePage": 32
+    },
+    "FL-3.2.2": {
+      "chapter": 3,
+      "level": "K2",
+      "title": "Review activities",
+      "objectivePage": 32
+    },
+    "FL-3.2.3": {
+      "chapter": 3,
+      "level": "K1",
+      "title": "Review roles",
+      "objectivePage": 32
+    },
+    "FL-3.2.4": {
+      "chapter": 3,
+      "level": "K2",
+      "title": "Review types",
+      "objectivePage": 32
+    },
+    "FL-3.2.5": {
+      "chapter": 3,
+      "level": "K1",
+      "title": "Review success factors",
+      "objectivePage": 32
+    },
+    "FL-4.1.1": {
+      "chapter": 4,
+      "level": "K2",
+      "title": "Test technique families",
+      "objectivePage": 38
+    },
+    "FL-4.2.1": {
+      "chapter": 4,
+      "level": "K3",
+      "title": "Derive equivalence partition tests",
+      "objectivePage": 38
+    },
+    "FL-4.2.2": {
+      "chapter": 4,
+      "level": "K3",
+      "title": "Derive boundary value tests",
+      "objectivePage": 38
+    },
+    "FL-4.2.3": {
+      "chapter": 4,
+      "level": "K3",
+      "title": "Derive decision table tests",
+      "objectivePage": 38
+    },
+    "FL-4.2.4": {
+      "chapter": 4,
+      "level": "K3",
+      "title": "Derive state transition tests",
+      "objectivePage": 38
+    },
+    "FL-4.3.1": {
+      "chapter": 4,
+      "level": "K2",
+      "title": "Statement testing",
+      "objectivePage": 38
+    },
+    "FL-4.3.2": {
+      "chapter": 4,
+      "level": "K2",
+      "title": "Branch testing",
+      "objectivePage": 38
+    },
+    "FL-4.3.3": {
+      "chapter": 4,
+      "level": "K2",
+      "title": "Value of white-box testing",
+      "objectivePage": 38
+    },
+    "FL-4.4.1": {
+      "chapter": 4,
+      "level": "K2",
+      "title": "Error guessing",
+      "objectivePage": 38
+    },
+    "FL-4.4.2": {
+      "chapter": 4,
+      "level": "K2",
+      "title": "Exploratory testing",
+      "objectivePage": 38
+    },
+    "FL-4.4.3": {
+      "chapter": 4,
+      "level": "K2",
+      "title": "Checklist testing",
+      "objectivePage": 38
+    },
+    "FL-4.5.1": {
+      "chapter": 4,
+      "level": "K2",
+      "title": "Collaborative user stories",
+      "objectivePage": 38
+    },
+    "FL-4.5.2": {
+      "chapter": 4,
+      "level": "K2",
+      "title": "Acceptance criteria formats",
+      "objectivePage": 38
+    },
+    "FL-4.5.3": {
+      "chapter": 4,
+      "level": "K3",
+      "title": "Derive ATDD tests",
+      "objectivePage": 38
+    },
+    "FL-5.1.1": {
+      "chapter": 5,
+      "level": "K2",
+      "title": "Test plan purpose and content",
+      "objectivePage": 47
+    },
+    "FL-5.1.2": {
+      "chapter": 5,
+      "level": "K1",
+      "title": "Tester contribution to planning",
+      "objectivePage": 47
+    },
+    "FL-5.1.3": {
+      "chapter": 5,
+      "level": "K2",
+      "title": "Entry and exit criteria",
+      "objectivePage": 47
+    },
+    "FL-5.1.4": {
+      "chapter": 5,
+      "level": "K3",
+      "title": "Estimate effort",
+      "objectivePage": 47
+    },
+    "FL-5.1.5": {
+      "chapter": 5,
+      "level": "K3",
+      "title": "Prioritize test cases",
+      "objectivePage": 47
+    },
+    "FL-5.1.6": {
+      "chapter": 5,
+      "level": "K1",
+      "title": "Test pyramid",
+      "objectivePage": 47
+    },
+    "FL-5.1.7": {
+      "chapter": 5,
+      "level": "K2",
+      "title": "Testing quadrants",
+      "objectivePage": 47
+    },
+    "FL-5.2.1": {
+      "chapter": 5,
+      "level": "K1",
+      "title": "Risk likelihood and impact",
+      "objectivePage": 47
+    },
+    "FL-5.2.2": {
+      "chapter": 5,
+      "level": "K2",
+      "title": "Project and product risks",
+      "objectivePage": 47
+    },
+    "FL-5.2.3": {
+      "chapter": 5,
+      "level": "K2",
+      "title": "Risk and test scope",
+      "objectivePage": 47
+    },
+    "FL-5.2.4": {
+      "chapter": 5,
+      "level": "K2",
+      "title": "Risk response",
+      "objectivePage": 47
+    },
+    "FL-5.3.1": {
+      "chapter": 5,
+      "level": "K1",
+      "title": "Test metrics",
+      "objectivePage": 47
+    },
+    "FL-5.3.2": {
+      "chapter": 5,
+      "level": "K2",
+      "title": "Test reporting",
+      "objectivePage": 47
+    },
+    "FL-5.3.3": {
+      "chapter": 5,
+      "level": "K2",
+      "title": "Communicate status",
+      "objectivePage": 47
+    },
+    "FL-5.4.1": {
+      "chapter": 5,
+      "level": "K2",
+      "title": "Configuration management",
+      "objectivePage": 47
+    },
+    "FL-5.5.1": {
+      "chapter": 5,
+      "level": "K3",
+      "title": "Prepare a defect report",
+      "objectivePage": 47
+    },
+    "FL-6.1.1": {
+      "chapter": 6,
+      "level": "K2",
+      "title": "Tool support",
+      "objectivePage": 58
+    },
+    "FL-6.2.1": {
+      "chapter": 6,
+      "level": "K1",
+      "title": "Automation benefits and risks",
+      "objectivePage": 58
+    }
+  },
+  "items": {
+    "ch1-q1": {
+      "objective": "FL-1.2.1",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 14,
+      "notes": "Testing supplies information about product quality and reduces the likelihood that important defects remain undiscovered; it cannot guarantee perfection.",
+      "optionReview": {
+        "b": "Testing supplies information about product quality and reduces the likelihood that important defects remain undiscovered; it cannot guarantee perfection.",
+        "a": "Testing discovers existing problems rather than introducing them",
+        "c": "Testing cannot establish complete defect absence"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "ch1-q2": {
+      "objective": "FL-1.1.1",
+      "actualDemand": "K1",
+      "officialLevel": "K1",
+      "disposition": "qualified",
+      "sourcePage": 14,
+      "notes": "Testing comprises evaluation of work products, defect detection and information for quality decisions. It is not restricted to executing functionality.",
+      "optionReview": {
+        "b": "Testing comprises evaluation of work products, defect detection and information for quality decisions. It is not restricted to executing functionality.",
+        "a": "Testing is not limited to functional behavior",
+        "c": "Debugging is separate from testing"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch1-q3": {
+      "objective": "FL-1.1.1",
+      "actualDemand": "K1",
+      "officialLevel": "K1",
+      "disposition": "corrected",
+      "sourcePage": 14,
+      "notes": "Testing can increase confidence and support decisions, but no finite suite establishes that software has no defects.",
+      "optionReview": {
+        "b": "Testing can increase confidence and support decisions, but no finite suite establishes that software has no defects.",
+        "a": "A defect-free guarantee is impossible",
+        "c": "Staffing reduction is not a test objective"
+      },
+      "scorePolicy": "corrected-overlay",
+      "simulationEligible": true
+    },
+    "ch1-q4": {
+      "objective": "FL-1.1.2",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "corrected",
+      "sourcePage": 14,
+      "notes": "Testing reveals failures or defects. Debugging investigates causes and makes corrections.",
+      "optionReview": {
+        "a": "Testing reveals failures or defects. Debugging investigates causes and makes corrections.",
+        "b": "The two roles are reversed",
+        "c": "The activities have distinct purposes"
+      },
+      "scorePolicy": "corrected-overlay",
+      "simulationEligible": true
+    },
+    "ch1-q5": {
+      "objective": "FL-1.5.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "qualified",
+      "sourcePage": 14,
+      "notes": "A tester can bring a questioning perspective and investigate risk. This is a useful skill, not a universal distinction between job titles.",
+      "optionReview": {
+        "b": "A tester can bring a questioning perspective and investigate risk. This is a useful skill, not a universal distinction between job titles.",
+        "a": "Proving the system works is not the sole testing mindset",
+        "c": "Writing error-free code is not the defining testing skill"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch1-q6": {
+      "objective": "FL-1.3.1",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 14,
+      "notes": "Defects often concentrate in a relatively small number of components. Prioritizing known risky areas can improve the value of limited test effort.",
+      "optionReview": {
+        "b": "Defects often concentrate in a relatively small number of components. Prioritizing known risky areas can improve the value of limited test effort.",
+        "a": "Defects need not be distributed uniformly",
+        "c": "Older components may contain defects too"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "ch1-q7": {
+      "objective": "FL-1.4.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "qualified",
+      "sourcePage": 14,
+      "notes": "Planning defines objectives and approach, while monitoring and control are ongoing. Activities do not always follow a strict sequence.",
+      "optionReview": {
+        "c": "Planning defines objectives and approach, while monitoring and control are ongoing. Activities do not always follow a strict sequence.",
+        "a": "Execution usually needs planning and preparation",
+        "b": "Analysis and design are not universally the first activity"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch1-q8": {
+      "objective": "FL-1.4.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "qualified",
+      "sourcePage": 14,
+      "notes": "Completion summarizes outcomes, consolidates testware and identifies improvements for future work.",
+      "optionReview": {
+        "b": "Completion summarizes outcomes, consolidates testware and identifies improvements for future work.",
+        "a": "Design produces cases earlier",
+        "c": "Fixing defects is remediation, not the defining completion task"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch1-q9": {
+      "objective": "FL-1.3.1",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "terminology",
+      "sourcePage": 14,
+      "notes": "Repeated unchanged tests may stop revealing new defects; vary tests and data to address evolving risks.",
+      "optionReview": {
+        "b": "Repeated unchanged tests may stop revealing new defects; vary tests and data to address evolving risks.",
+        "a": "Repeated tests need not keep finding the same defects",
+        "c": "Defect clustering is a separate principle"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "ch1-q10": {
+      "objective": "FL-1.3.1",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "excluded",
+      "sourcePage": 14,
+      "notes": "Meeting specified requirements does not imply meeting users’ actual needs. No available choice precisely states the principle.",
+      "optionReview": {
+        "c": "Meeting specified requirements does not imply meeting users’ actual needs. No available choice precisely states the principle.",
+        "a": "Presence of defects is a different principle",
+        "b": "Context dependence is a different principle"
+      },
+      "scorePolicy": "excluded",
+      "simulationEligible": false
+    },
+    "ch1-q11": {
+      "objective": "FL-1.3.1",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "terminology",
+      "sourcePage": 14,
+      "notes": "Changing and extending tests can help uncover defects that a stable suite has not detected; retain useful repeatable regression checks.",
+      "optionReview": {
+        "c": "Changing and extending tests can help uncover defects that a stable suite has not detected; retain useful repeatable regression checks.",
+        "a": "Context dependence does not describe stale tests",
+        "b": "Clustering does not address stale tests"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "ch1-q12": {
+      "objective": "FL-1.3.1",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 14,
+      "notes": "Combinatorial growth makes complete testing infeasible for most systems. Select cases using risk and appropriate techniques.",
+      "optionReview": {
+        "b": "Combinatorial growth makes complete testing infeasible for most systems. Select cases using risk and appropriate techniques.",
+        "a": "Exhaustive input enumeration is generally infeasible",
+        "c": "Stable software still needs risk-based evaluation"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "ch1-q13": {
+      "objective": "FL-5.1.3",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "excluded",
+      "sourcePage": 47,
+      "notes": "Current CTFL treats entry and exit criteria as planning concepts and evaluates progress throughout testing, not as a distinct phase.",
+      "optionReview": {
+        "c": "Current CTFL treats entry and exit criteria as planning concepts and evaluates progress throughout testing, not as a distinct phase.",
+        "a": "Planning defines criteria; monitoring evaluates progress",
+        "b": "Analysis and design are not a dedicated exit-evaluation phase"
+      },
+      "scorePolicy": "excluded",
+      "simulationEligible": false
+    },
+    "ch1-q14": {
+      "objective": "FL-1.5.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "qualified",
+      "sourcePage": 14,
+      "notes": "Constructive, objective communication helps teams act on defects without blaming individuals. Analytical and collaborative skills are also important.",
+      "optionReview": {
+        "a": "Constructive, objective communication helps teams act on defects without blaming individuals. Analytical and collaborative skills are also important.",
+        "b": "Proving defect absence is impossible",
+        "c": "Avoiding developers undermines collaboration"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch1-q15": {
+      "objective": "FL-5.2.3",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 47,
+      "notes": "Where resources are limited, focusing on likely and impactful failures directs effort to the most consequential risks.",
+      "optionReview": {
+        "b": "Where resources are limited, focusing on likely and impactful failures directs effort to the most consequential risks.",
+        "a": "Exhaustive testing is not a prerequisite for risk-based selection",
+        "c": "Expected absence of defects does not remove risk"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "ch1-q16": {
+      "objective": "FL-1.5.3",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "excluded",
+      "sourcePage": 14,
+      "notes": "Independence is about separation of author and evaluator; a user perspective may help but does not establish independence.",
+      "optionReview": {
+        "c": "Independence is about separation of author and evaluator; a user perspective may help but does not establish independence.",
+        "a": "Isolation from developers is not required",
+        "b": "Organizational separation can create independence, contrary to the stored key"
+      },
+      "scorePolicy": "excluded",
+      "simulationEligible": false
+    },
+    "ch1-q17": {
+      "objective": "FL-1.4.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 14,
+      "notes": "Analysis identifies test conditions and design elaborates test cases and coverage items.",
+      "optionReview": {
+        "a": "Analysis identifies test conditions and design elaborates test cases and coverage items.",
+        "b": "Planning defines direction, not the cases themselves",
+        "c": "Completion consolidates outcomes"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch1-q18": {
+      "objective": "FL-1.3.1",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 14,
+      "notes": "Even a product without known defects may fail to satisfy actual user needs.",
+      "optionReview": {
+        "a": "Even a product without known defects may fail to satisfy actual user needs.",
+        "b": "Stable software can still have risks; this is not the fallacy",
+        "c": "Minor versus critical priority concerns risk, not fitness for use"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "ch1-q19": {
+      "objective": "FL-1.4.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "qualified",
+      "sourcePage": 14,
+      "notes": "Completion captures lessons, records outstanding issues and archives useful testware.",
+      "optionReview": {
+        "b": "Completion captures lessons, records outstanding issues and archives useful testware.",
+        "a": "New case design is not the defining completion activity",
+        "c": "Open defects need not all be retested at completion"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch1-q20": {
+      "objective": "FL-1.3.1",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 14,
+      "notes": "Testing approach depends on context, including business goals and risks; prioritization should reflect that context.",
+      "optionReview": {
+        "b": "Testing approach depends on context, including business goals and risks; prioritization should reflect that context.",
+        "a": "Presence of defects does not address adaptation to context",
+        "c": "Exhaustive testing is generally impossible"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "ch2-q1": {
+      "objective": "FL-2.2.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 24,
+      "notes": "Component testing evaluates individually testable components, often functions, classes or modules.",
+      "optionReview": {
+        "b": "Component testing evaluates individually testable components, often functions, classes or modules.",
+        "a": "Interactions are integration testing",
+        "c": "Business acceptance is a different level"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch2-q2": {
+      "objective": "FL-2.1.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "qualified",
+      "sourcePage": 24,
+      "notes": "The sequential V-model typically places system testing after integration testing. Test design begins earlier, and actual execution order depends on the lifecycle.",
+      "optionReview": {
+        "b": "The sequential V-model typically places system testing after integration testing. Test design begins earlier, and actual execution order depends on the lifecycle.",
+        "a": "In a typical sequential V-model integration precedes system execution",
+        "c": "Acceptance generally follows system testing in that model"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch2-q3": {
+      "objective": "FL-2.1.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "qualified",
+      "sourcePage": 24,
+      "notes": "Incremental development delivers progressively usable parts; iterations may also refine an existing product.",
+      "optionReview": {
+        "b": "Incremental development delivers progressively usable parts; iterations may also refine an existing product.",
+        "a": "Waterfall is sequential rather than incremental",
+        "c": "The V-model describes corresponding development and test activities"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch2-q4": {
+      "objective": "FL-2.2.2",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 24,
+      "notes": "Performance and scalability concern quality characteristics rather than specific functional behavior.",
+      "optionReview": {
+        "b": "Performance and scalability concern quality characteristics rather than specific functional behavior.",
+        "a": "Functional testing concerns required behavior",
+        "c": "Structural testing uses internal structure"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch2-q5": {
+      "objective": "FL-2.2.3",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "qualified",
+      "sourcePage": 24,
+      "notes": "Regression testing looks for unintended effects caused by changes, not merely the continued existence of the original defect.",
+      "optionReview": {
+        "b": "Regression testing looks for unintended effects caused by changes, not merely the continued existence of the original defect.",
+        "a": "Regression includes existing behavior affected by change",
+        "c": "Integration is a level rather than the purpose of regression"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch2-q6": {
+      "objective": "FL-2.2.1",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 24,
+      "notes": "Acceptance testing assesses whether a system is acceptable for stakeholder or business use.",
+      "optionReview": {
+        "b": "Acceptance testing assesses whether a system is acceptable for stakeholder or business use.",
+        "a": "Interfaces are a system integration concern",
+        "c": "Unit defects are a component-level concern"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "ch2-q7": {
+      "objective": "FL-2.1.1",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "qualified",
+      "sourcePage": 24,
+      "notes": "Adaptive development can accommodate evolving requirements through feedback; no lifecycle model is universally best.",
+      "optionReview": {
+        "b": "Adaptive development can accommodate evolving requirements through feedback; no lifecycle model is universally best.",
+        "a": "Sequential models are less adaptive to rapidly changing requirements",
+        "c": "The V-model alone does not guarantee suitability"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch2-q8": {
+      "objective": "FL-2.2.1",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 24,
+      "notes": "Integration testing exercises interactions and interfaces between combined components or systems.",
+      "optionReview": {
+        "b": "Integration testing exercises interactions and interfaces between combined components or systems.",
+        "a": "Individual components are a component test focus",
+        "c": "User acceptability is an acceptance focus"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "ch2-q9": {
+      "objective": "FL-2.3.1",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 24,
+      "notes": "Maintenance testing may follow modifications, migrations or retirement-related changes, depending on impact.",
+      "optionReview": {
+        "c": "Maintenance testing may follow modifications, migrations or retirement-related changes, depending on impact.",
+        "a": "Migration is one trigger, not the only trigger",
+        "b": "Modification is one trigger, not the only trigger"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "ch2-q10": {
+      "objective": "FL-2.2.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 24,
+      "notes": "Acceptance testing commonly involves users or business representatives, though other parties may participate.",
+      "optionReview": {
+        "b": "Acceptance testing commonly involves users or business representatives, though other parties may participate.",
+        "a": "Component testing typically focuses on developers or component testers",
+        "c": "Integration focuses on interfaces"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch2-q11": {
+      "objective": "FL-2.2.1",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 24,
+      "notes": "Integrated components can individually work correctly yet fail at their interfaces; integration tests target those interactions.",
+      "optionReview": {
+        "b": "Integrated components can individually work correctly yet fail at their interfaces; integration tests target those interactions.",
+        "a": "Unit tests isolate components",
+        "c": "Customer acceptance is a separate purpose"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "ch2-q12": {
+      "objective": "FL-2.1.1",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 24,
+      "notes": "Agile teams integrate testing and feedback throughout iterations rather than treating testing as a separate final phase.",
+      "optionReview": {
+        "b": "Agile teams integrate testing and feedback throughout iterations rather than treating testing as a separate final phase.",
+        "a": "End-only testing delays iterative feedback",
+        "c": "Existing behavior needs regression too"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "ch2-q13": {
+      "objective": "FL-2.2.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 24,
+      "notes": "System testing evaluates the behavior and capabilities of the integrated system as a whole.",
+      "optionReview": {
+        "c": "System testing evaluates the behavior and capabilities of the integrated system as a whole.",
+        "a": "Unit testing is component-level",
+        "b": "Integration focuses on interactions"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch2-q14": {
+      "objective": "FL-2.2.2",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "qualified",
+      "sourcePage": 24,
+      "notes": "White-box testing derives tests from internal structure; functional testing evaluates specified behavior. These are not mutually exclusive categories.",
+      "optionReview": {
+        "a": "White-box testing derives tests from internal structure; functional testing evaluates specified behavior. These are not mutually exclusive categories.",
+        "b": "No universal order is prescribed",
+        "c": "Structural testing has value in modern systems"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch2-q15": {
+      "objective": "FL-2.2.3",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "qualified",
+      "sourcePage": 24,
+      "notes": "Regression checks for adverse effects of maintenance changes; passing results do not guarantee there are no new defects.",
+      "optionReview": {
+        "a": "Regression checks for adverse effects of maintenance changes; passing results do not guarantee there are no new defects.",
+        "b": "Non-functional regression is possible but not the defining purpose",
+        "c": "Regression does not replace other testing"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch2-q16": {
+      "objective": "FL-2.1.2",
+      "actualDemand": "K2",
+      "officialLevel": "K1",
+      "disposition": "supported",
+      "sourcePage": 24,
+      "notes": "Finding issues while work products are still being developed can reduce costly rework and delayed feedback.",
+      "optionReview": {
+        "a": "Finding issues while work products are still being developed can reduce costly rework and delayed feedback.",
+        "b": "Early testing does not remove integration risks",
+        "c": "Skipping unit tests is not a benefit"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch2-q17": {
+      "objective": "FL-2.2.2",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 24,
+      "notes": "Structural testing designs cases around internal structure and coverage items.",
+      "optionReview": {
+        "b": "Structural testing designs cases around internal structure and coverage items.",
+        "a": "Functional tests derive from required behavior",
+        "c": "Acceptance focuses on acceptability"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch2-q18": {
+      "objective": "FL-2.1.1",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 24,
+      "notes": "Iterative lifecycles include testing in each iteration, providing feedback for subsequent development.",
+      "optionReview": {
+        "b": "Iterative lifecycles include testing in each iteration, providing feedback for subsequent development.",
+        "a": "Waiting until the end sacrifices feedback",
+        "c": "Regression of existing features matters"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "ch2-q19": {
+      "objective": "FL-1.5.2",
+      "actualDemand": "K1",
+      "officialLevel": "K1",
+      "disposition": "qualified",
+      "sourcePage": 14,
+      "notes": "The whole-team approach makes quality a collaborative responsibility across roles.",
+      "optionReview": {
+        "b": "The whole-team approach makes quality a collaborative responsibility across roles.",
+        "a": "Dedicated testers are not solely responsible",
+        "c": "The product owner is not solely responsible"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch2-q20": {
+      "objective": "FL-2.2.2",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 24,
+      "notes": "Functional tests examine what the object does; non-functional tests examine quality characteristics such as efficiency or usability.",
+      "optionReview": {
+        "a": "Functional tests examine what the object does; non-functional tests examine quality characteristics such as efficiency or usability.",
+        "b": "Non-functional testing can occur at multiple stages",
+        "c": "Performance is generally a non-functional characteristic"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "ch3-q1": {
+      "objective": "FL-3.1.3",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 32,
+      "notes": "Static testing evaluates a work product without executing it.",
+      "optionReview": {
+        "b": "Static testing evaluates a work product without executing it.",
+        "a": "Executing the test object is dynamic testing",
+        "c": "Load testing is normally dynamic"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch3-q2": {
+      "objective": "FL-3.1.2",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 32,
+      "notes": "Early reviews can identify defects in requirements or design before later implementation creates rework.",
+      "optionReview": {
+        "a": "Early reviews can identify defects in requirements or design before later implementation creates rework.",
+        "b": "Static testing cannot eliminate all defects",
+        "c": "It does not inherently increase runtime speed"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "ch3-q3": {
+      "objective": "FL-3.1.3",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 32,
+      "notes": "Reviews and walkthroughs inspect work products directly without executing the test object.",
+      "optionReview": {
+        "b": "Reviews and walkthroughs inspect work products directly without executing the test object.",
+        "a": "Executing web cases is dynamic",
+        "c": "Executing performance tests is dynamic"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch3-q4": {
+      "objective": "FL-3.2.4",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 32,
+      "notes": "Informal review has the least prescribed process and documentation among the named review types.",
+      "optionReview": {
+        "c": "Informal review has the least prescribed process and documentation among the named review types.",
+        "a": "Inspection has the greatest formality",
+        "b": "Walkthroughs are typically more structured than informal reviews"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch3-q5": {
+      "objective": "FL-3.2.4",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 32,
+      "notes": "A walkthrough is typically author-led and supports shared understanding, feedback and defect discovery.",
+      "optionReview": {
+        "a": "A walkthrough is typically author-led and supports shared understanding, feedback and defect discovery.",
+        "b": "Maximum formality is associated with inspection",
+        "c": "Performance execution is not a walkthrough"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "ch3-q6": {
+      "objective": "FL-3.2.4",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 32,
+      "notes": "Inspection is a highly formal review type with defined process and roles; technical review emphasizes technical examination.",
+      "optionReview": {
+        "a": "Inspection is a highly formal review type with defined process and roles; technical review emphasizes technical examination.",
+        "b": "Contract approval is not the defining technical review purpose",
+        "c": "The review types differ in formality and goals"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "ch3-q7": {
+      "objective": "FL-6.1.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "supplementary",
+      "sourcePage": 58,
+      "notes": "SonarQube is an example of a tool used for automated static code analysis.",
+      "optionReview": {
+        "a": "SonarQube is an example of a tool used for automated static code analysis.",
+        "b": "Selenium automates browser interaction",
+        "c": "JUnit is a test execution framework"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch3-q8": {
+      "objective": "FL-3.1.3",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "qualified",
+      "sourcePage": 32,
+      "notes": "Static testing does not execute the object, so it cannot directly observe runtime failures, though it may reveal their causes.",
+      "optionReview": {
+        "a": "Static testing does not execute the object, so it cannot directly observe runtime failures, though it may reveal their causes.",
+        "b": "Cost depends on context",
+        "c": "Early static testing can accelerate feedback"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch3-q9": {
+      "objective": "FL-3.2.4",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "qualified",
+      "sourcePage": 32,
+      "notes": "Technical reviews evaluate technical quality and help reach decisions; standards compliance can be one objective, not the only one.",
+      "optionReview": {
+        "a": "Technical reviews evaluate technical quality and help reach decisions; standards compliance can be one objective, not the only one.",
+        "b": "Typos may be found but are not the primary technical focus",
+        "c": "Runtime performance requires dynamic evaluation or other analysis"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch3-q10": {
+      "objective": "FL-3.1.3",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "qualified",
+      "sourcePage": 32,
+      "notes": "Static analysis can reveal properties such as code defects, complexity or suspicious patterns without execution.",
+      "optionReview": {
+        "a": "Static analysis can reveal properties such as code defects, complexity or suspicious patterns without execution.",
+        "b": "Traffic simulation executes a system",
+        "c": "Running automated test scripts is dynamic"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch4-q1": {
+      "objective": "FL-4.1.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 38,
+      "notes": "Test techniques provide systematic ways to identify useful coverage items and derive test cases.",
+      "optionReview": {
+        "b": "Test techniques provide systematic ways to identify useful coverage items and derive test cases.",
+        "a": "Random execution is not systematic test derivation",
+        "c": "Techniques cannot guarantee defect elimination"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch4-q2": {
+      "objective": "FL-4.2.1",
+      "actualDemand": "K1",
+      "officialLevel": "K3",
+      "disposition": "supported",
+      "sourcePage": 38,
+      "notes": "Equivalence partitioning groups values expected to be processed similarly, including invalid partitions where applicable.",
+      "optionReview": {
+        "b": "Equivalence partitioning groups values expected to be processed similarly, including invalid partitions where applicable.",
+        "a": "EP selects representatives rather than every value",
+        "c": "Code path coverage is a structural technique"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false,
+      "glossary": "https://glossary.istqb.org/en_US/term/equivalence-partition"
+    },
+    "ch4-q3": {
+      "objective": "FL-4.2.2",
+      "actualDemand": "K1",
+      "officialLevel": "K3",
+      "disposition": "supported",
+      "sourcePage": 38,
+      "notes": "Boundary value analysis exercises values at edges of ordered equivalence partitions.",
+      "optionReview": {
+        "b": "Boundary value analysis exercises values at edges of ordered equivalence partitions.",
+        "a": "Decision tables model condition combinations",
+        "c": "Exploration is not specifically an edge-selection procedure"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch4-q4": {
+      "objective": "FL-4.2.1",
+      "actualDemand": "K2",
+      "officialLevel": "K3",
+      "disposition": "qualified",
+      "sourcePage": 38,
+      "notes": "For a single numeric range from 1 to 100 inclusive, values below, inside and above form three partitions.",
+      "optionReview": {
+        "c": "For a single numeric range from 1 to 100 inclusive, values below, inside and above form three partitions.",
+        "a": "One assumes only a valid range and ignores invalid values",
+        "b": "Two misses one invalid side under the stated integer-domain assumption"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false,
+      "glossary": "https://glossary.istqb.org/en_US/term/equivalence-partition"
+    },
+    "ch4-q5": {
+      "objective": "FL-4.2.3",
+      "actualDemand": "K1",
+      "officialLevel": "K3",
+      "disposition": "supported",
+      "sourcePage": 38,
+      "notes": "Decision tables represent combinations of conditions and associated actions, exposing untested business rules.",
+      "optionReview": {
+        "a": "Decision tables represent combinations of conditions and associated actions, exposing untested business rules.",
+        "b": "Statements are structural coverage items",
+        "c": "Exploratory testing has a different basis"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch4-q6": {
+      "objective": "FL-4.2.4",
+      "actualDemand": "K1",
+      "officialLevel": "K3",
+      "disposition": "supported",
+      "sourcePage": 38,
+      "notes": "State transition testing targets state-dependent behavior and transitions caused by events.",
+      "optionReview": {
+        "a": "State transition testing targets state-dependent behavior and transitions caused by events.",
+        "b": "Boundary analysis selects edges of ordered partitions",
+        "c": "Statement coverage measures executed statements"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch4-q7": {
+      "objective": "FL-4.3.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "excluded",
+      "sourcePage": 38,
+      "notes": "Statement coverage counts executable statements, not physical source lines; this original answer needs correction.",
+      "optionReview": {
+        "a": "Statement coverage counts executable statements, not physical source lines; this original answer needs correction.",
+        "b": "Branch coverage is distinct from statement coverage",
+        "c": "Statement testing is not restricted to positive scenarios"
+      },
+      "scorePolicy": "excluded",
+      "simulationEligible": false,
+      "glossary": "https://glossary.istqb.org/en_US/search?exact_matches_first=true&term=coverage"
+    },
+    "ch4-q8": {
+      "objective": "FL-4.2.4",
+      "actualDemand": "K2",
+      "officialLevel": "K3",
+      "disposition": "supported",
+      "sourcePage": 38,
+      "notes": "An ATM lockout depends on a sequence of events and current state, making state transition testing appropriate.",
+      "optionReview": {
+        "b": "An ATM lockout depends on a sequence of events and current state, making state transition testing appropriate.",
+        "a": "EP alone does not model attempt history",
+        "c": "Error guessing does not systematically model state transitions"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch4-q9": {
+      "objective": "FL-4.4.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 38,
+      "notes": "Error guessing uses experience, known defect patterns and intuition to derive useful tests.",
+      "optionReview": {
+        "a": "Error guessing uses experience, known defect patterns and intuition to derive useful tests.",
+        "b": "A strict prescribed procedure is not its defining basis",
+        "c": "Exhaustive path execution is not error guessing"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch4-q10": {
+      "objective": "FL-4.4.2",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "qualified",
+      "sourcePage": 38,
+      "notes": "Exploratory testing combines learning, design and execution; it may be guided by a charter and need not lack planning.",
+      "optionReview": {
+        "b": "Exploratory testing combines learning, design and execution; it may be guided by a charter and need not lack planning.",
+        "a": "EP groups input values",
+        "c": "Decision tables model explicit condition combinations"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch5-q1": {
+      "objective": "FL-1.4.5",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 14,
+      "notes": "Managing test activities includes planning, monitoring, control and completion aligned with objectives.",
+      "optionReview": {
+        "b": "Managing test activities includes planning, monitoring, control and completion aligned with objectives.",
+        "a": "Random execution does not manage testing",
+        "c": "No process can guarantee all defects are eliminated"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch5-q2": {
+      "objective": "FL-1.4.5",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "qualified",
+      "sourcePage": 14,
+      "notes": "The test management role commonly coordinates planning and monitoring; responsibility may be distributed in a team.",
+      "optionReview": {
+        "b": "The test management role commonly coordinates planning and monitoring; responsibility may be distributed in a team.",
+        "a": "Analysis is a testing activity, not the defining management responsibility",
+        "c": "Developers can contribute but are not necessarily assigned management responsibility"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch5-q3": {
+      "objective": "FL-5.1.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 47,
+      "notes": "Planning establishes objectives, scope, approach, resources and constraints for testing.",
+      "optionReview": {
+        "a": "Planning establishes objectives, scope, approach, resources and constraints for testing.",
+        "b": "Execution follows preparation where applicable",
+        "c": "Testing reveals defects rather than creating them intentionally"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch5-q4": {
+      "objective": "FL-5.1.4",
+      "actualDemand": "K1",
+      "officialLevel": "K3",
+      "disposition": "supported",
+      "sourcePage": 47,
+      "notes": "Estimation predicts required effort, time or resources under stated assumptions.",
+      "optionReview": {
+        "b": "Estimation predicts required effort, time or resources under stated assumptions.",
+        "a": "Estimates do not directly predict an exact defect count",
+        "c": "Programming language selection is a different decision"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch5-q5": {
+      "objective": "FL-1.4.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "qualified",
+      "sourcePage": 14,
+      "notes": "Monitoring collects evidence about progress and compares it with planned objectives; defect information is one possible input.",
+      "optionReview": {
+        "a": "Monitoring collects evidence about progress and compares it with planned objectives; defect information is one possible input.",
+        "b": "Case design is not monitoring",
+        "c": "Exploration is test execution rather than status measurement"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch5-q6": {
+      "objective": "FL-1.4.1",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 14,
+      "notes": "Control adjusts testing activities in response to deviations, risks and monitoring evidence.",
+      "optionReview": {
+        "a": "Control adjusts testing activities in response to deviations, risks and monitoring evidence.",
+        "b": "Automation scripting alone is not control",
+        "c": "Skipping cases blindly is not justified corrective action"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "ch5-q7": {
+      "objective": "FL-5.4.1",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 47,
+      "notes": "Configuration management keeps test objects and testware identifiable and version-controlled so results can be reproduced.",
+      "optionReview": {
+        "a": "Configuration management keeps test objects and testware identifiable and version-controlled so results can be reproduced.",
+        "b": "Execution automation has a different purpose",
+        "c": "Security assessment does not provide version control"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "ch5-q8": {
+      "objective": "FL-5.2.3",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 47,
+      "notes": "Risk-based testing uses likelihood and impact to prioritize testing effort.",
+      "optionReview": {
+        "b": "Risk-based testing uses likelihood and impact to prioritize testing effort.",
+        "a": "Equal effort ignores unequal risks",
+        "c": "Risk-based testing also applies to functional behavior"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "ch5-q9": {
+      "objective": "FL-5.2.2",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 47,
+      "notes": "Product risk concerns the possibility that the product fails to meet quality expectations.",
+      "optionReview": {
+        "b": "Product risk concerns the possibility that the product fails to meet quality expectations.",
+        "a": "Unavailable environments commonly threaten project delivery",
+        "c": "Budget concerns are project risks"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "ch5-q10": {
+      "objective": "FL-5.2.2",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "qualified",
+      "sourcePage": 47,
+      "notes": "Project risk threatens project objectives such as schedule, budget or available resources.",
+      "optionReview": {
+        "a": "Project risk threatens project objectives such as schedule, budget or available resources.",
+        "b": "Security weaknesses are product risks",
+        "c": "Automation coverage gaps can be project or product risks depending on the consequence"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch6-q1": {
+      "objective": "FL-6.2.1",
+      "actualDemand": "K1",
+      "officialLevel": "K1",
+      "disposition": "supported",
+      "sourcePage": 58,
+      "notes": "Appropriate tools can increase efficiency, repeatability and timeliness of feedback, but introduce cost and maintenance risks.",
+      "optionReview": {
+        "b": "Appropriate tools can increase efficiency, repeatability and timeliness of feedback, but introduce cost and maintenance risks.",
+        "a": "Tools can reduce repetitive manual work",
+        "c": "Replacing developers is not their purpose"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "ch6-q2": {
+      "objective": "FL-6.1.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 58,
+      "notes": "Test management tools commonly support planning, case tracking, execution status and reporting.",
+      "optionReview": {
+        "a": "Test management tools commonly support planning, case tracking, execution status and reporting.",
+        "b": "Execution tools run automated checks",
+        "c": "Performance tools measure workload behavior"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch6-q3": {
+      "objective": "FL-6.1.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "supplementary",
+      "sourcePage": 58,
+      "notes": "SonarQube is an example of automated analysis that examines code without executing the application.",
+      "optionReview": {
+        "b": "SonarQube is an example of automated analysis that examines code without executing the application.",
+        "a": "JUnit executes tests",
+        "c": "JMeter generates workloads and measures performance"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch6-q4": {
+      "objective": "FL-6.1.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "supplementary",
+      "sourcePage": 58,
+      "notes": "Selenium supports browser interaction automation, commonly used in functional checks.",
+      "optionReview": {
+        "b": "Selenium supports browser interaction automation, commonly used in functional checks.",
+        "a": "Management tools coordinate test artifacts",
+        "c": "Selenium is not principally a security assessment tool"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch6-q5": {
+      "objective": "FL-6.2.1",
+      "actualDemand": "K1",
+      "officialLevel": "K1",
+      "disposition": "supported",
+      "sourcePage": 58,
+      "notes": "Automation can execute repetitive checks consistently and rapidly; human judgment remains important.",
+      "optionReview": {
+        "b": "Automation can execute repetitive checks consistently and rapidly; human judgment remains important.",
+        "a": "Automation does not replace all manual assessment",
+        "c": "Finding defects does not create them"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "ch6-q6": {
+      "objective": "FL-6.2.1",
+      "actualDemand": "K1",
+      "officialLevel": "K1",
+      "disposition": "supported",
+      "sourcePage": 58,
+      "notes": "Building and maintaining automation requires time, skills and ongoing investment.",
+      "optionReview": {
+        "a": "Building and maintaining automation requires time, skills and ongoing investment.",
+        "b": "Scripts and infrastructure require upkeep",
+        "c": "Non-functional checks can also be automated"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "ch6-q7": {
+      "objective": "FL-6.1.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 58,
+      "notes": "Performance tools help evaluate response time, resource use, throughput and scaling under specified workloads.",
+      "optionReview": {
+        "a": "Performance tools help evaluate response time, resource use, throughput and scaling under specified workloads.",
+        "b": "Case and defect tracking is management support",
+        "c": "Static analyzers inspect code structure"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch6-q8": {
+      "objective": "FL-6.2.1",
+      "actualDemand": "K2",
+      "officialLevel": "K1",
+      "disposition": "qualified",
+      "sourcePage": 58,
+      "notes": "Tool selection should start from objectives and actual needs, then evaluate fit and trade-offs.",
+      "optionReview": {
+        "b": "Tool selection should start from objectives and actual needs, then evaluate fit and trade-offs.",
+        "a": "Buying before evaluating fit creates avoidable risk",
+        "c": "Forced adoption is not needs analysis"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch6-q9": {
+      "objective": "FL-6.2.1",
+      "actualDemand": "K2",
+      "officialLevel": "K1",
+      "disposition": "qualified",
+      "sourcePage": 58,
+      "notes": "Some evaluation tasks require human judgment or are not economically or technically suitable for automation.",
+      "optionReview": {
+        "a": "Some evaluation tasks require human judgment or are not economically or technically suitable for automation.",
+        "b": "Automation tools do work for appropriate tasks",
+        "c": "Automated tests can execute rapidly"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "ch6-q10": {
+      "objective": "FL-6.1.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 58,
+      "notes": "Security testing tools help identify possible weaknesses; findings require verification and separate remediation.",
+      "optionReview": {
+        "a": "Security testing tools help identify possible weaknesses; findings require verification and separate remediation.",
+        "b": "Performance measurement is a separate tool category",
+        "c": "Test reporting is management support"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q1": {
+      "objective": "FL-1.1.1",
+      "actualDemand": "K1",
+      "officialLevel": "K1",
+      "disposition": "supported",
+      "sourcePage": 14,
+      "notes": "Testing supplies quality information and reveals defects or failures, reducing risk rather than proving defect absence.",
+      "optionReview": {
+        "b": "Testing supplies quality information and reveals defects or failures, reducing risk rather than proving defect absence.",
+        "a": "Testing cannot prove no defects exist",
+        "c": "Faster development may be a benefit, not the primary purpose"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "final-q2": {
+      "objective": "FL-1.1.1",
+      "actualDemand": "K2",
+      "officialLevel": "K1",
+      "disposition": "supported",
+      "sourcePage": 14,
+      "notes": "Verification evaluates fulfillment of specified requirements, while validation evaluates fitness for intended use.",
+      "optionReview": {
+        "a": "Verification evaluates fulfillment of specified requirements, while validation evaluates fitness for intended use.",
+        "b": "Roles do not define validation versus verification",
+        "c": "The criteria differ"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q3": {
+      "objective": "FL-2.1.2",
+      "actualDemand": "K1",
+      "officialLevel": "K1",
+      "disposition": "supported",
+      "sourcePage": 24,
+      "notes": "Early testing reduces delayed feedback and rework, including review of requirements before implementation.",
+      "optionReview": {
+        "a": "Early testing reduces delayed feedback and rework, including review of requirements before implementation.",
+        "b": "Reviews can precede completed code",
+        "c": "Testing spans more than system testing"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "final-q4": {
+      "objective": "FL-1.3.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 14,
+      "notes": "Testing may demonstrate that defects exist but cannot establish that all defects are absent.",
+      "optionReview": {
+        "b": "Testing may demonstrate that defects exist but cannot establish that all defects are absent.",
+        "a": "Exhaustive testing is generally impossible",
+        "c": "Quantity alone does not establish test quality"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q5": {
+      "objective": "FL-1.3.1",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 14,
+      "notes": "Earlier discovery can prevent defects in work products from propagating into later implementation.",
+      "optionReview": {
+        "b": "Earlier discovery can prevent defects in work products from propagating into later implementation.",
+        "a": "Early testing often reduces total rework rather than inherently increasing cost",
+        "c": "No testing approach eliminates every defect"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "final-q6": {
+      "objective": "FL-2.2.3",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "qualified",
+      "sourcePage": 24,
+      "notes": "Regression evaluates adverse effects of any relevant change, not only bug fixes.",
+      "optionReview": {
+        "a": "Regression evaluates adverse effects of any relevant change, not only bug fixes.",
+        "b": "Regression can occur throughout development",
+        "c": "It is not restricted to developers"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q7": {
+      "objective": "FL-2.2.1",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 24,
+      "notes": "Acceptance testing evaluates readiness and fulfillment of stakeholder needs.",
+      "optionReview": {
+        "a": "Acceptance testing evaluates readiness and fulfillment of stakeholder needs.",
+        "b": "Security checks can contribute but are not the defining acceptance objective",
+        "c": "Code quality is not the defining acceptance objective"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "final-q8": {
+      "objective": "FL-1.3.1",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "terminology",
+      "sourcePage": 14,
+      "notes": "Unchanged tests may stop finding new defects as the product and defect patterns evolve; the current term is tests wear out.",
+      "optionReview": {
+        "a": "Unchanged tests may stop finding new defects as the product and defect patterns evolve; the current term is tests wear out.",
+        "b": "Sufficient testing cannot prove defect absence",
+        "c": "Testing is not restricted to developers"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "final-q9": {
+      "objective": "FL-1.1.2",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 14,
+      "notes": "Debugging identifies causes and removes defects; dynamic testing may reveal the failure that initiates it.",
+      "optionReview": {
+        "b": "Debugging identifies causes and removes defects; dynamic testing may reveal the failure that initiates it.",
+        "a": "Testing and debugging are distinct",
+        "c": "Executing cases alone does not diagnose and fix causes"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q10": {
+      "objective": "FL-1.3.1",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "qualified",
+      "sourcePage": 14,
+      "notes": "The set of possible inputs and paths commonly grows beyond feasible exhaustive execution, requiring test selection.",
+      "optionReview": {
+        "a": "The set of possible inputs and paths commonly grows beyond feasible exhaustive execution, requiring test selection.",
+        "b": "The issue is feasibility, not the assertion that exhaustive execution never reveals every defect",
+        "c": "Critical systems still require appropriate testing"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q11": {
+      "objective": "FL-2.2.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 24,
+      "notes": "Component testing focuses on individual testable units or components.",
+      "optionReview": {
+        "b": "Component testing focuses on individual testable units or components.",
+        "a": "Interactions are integration testing",
+        "c": "User requirements are an acceptance focus"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q12": {
+      "objective": "FL-2.2.1",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 24,
+      "notes": "Integration testing evaluates interfaces and interactions that may fail even when individual components pass.",
+      "optionReview": {
+        "a": "Integration testing evaluates interfaces and interactions that may fail even when individual components pass.",
+        "b": "Whole-system acceptability is not the primary integration purpose",
+        "c": "Source structure is a white-box basis"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "final-q13": {
+      "objective": "FL-2.2.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 24,
+      "notes": "Acceptance testing evaluates acceptability for stakeholders and intended business use.",
+      "optionReview": {
+        "a": "Acceptance testing evaluates acceptability for stakeholders and intended business use.",
+        "b": "System testing evaluates the integrated system",
+        "c": "Unit testing isolates components"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q14": {
+      "objective": "FL-2.2.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 24,
+      "notes": "Users or business representatives commonly participate in acceptance testing.",
+      "optionReview": {
+        "b": "Users or business representatives commonly participate in acceptance testing.",
+        "a": "Integration tests interfaces",
+        "c": "Unit tests focus on individual components"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q15": {
+      "objective": "FL-2.2.1",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 24,
+      "notes": "System testing assesses the integrated system against relevant functional and non-functional expectations.",
+      "optionReview": {
+        "b": "System testing assesses the integrated system against relevant functional and non-functional expectations.",
+        "a": "Individual modules are a component-level concern",
+        "c": "A single function is a component-level object"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "final-q16": {
+      "objective": "FL-2.3.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "qualified",
+      "sourcePage": 24,
+      "notes": "Maintenance testing follows changes, migration or retirement; regression is an important part, not its entire scope.",
+      "optionReview": {
+        "b": "Maintenance testing follows changes, migration or retirement; regression is an important part, not its entire scope.",
+        "a": "New features alone do not cover maintenance risks",
+        "c": "Defect count is not the defining maintenance objective"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q17": {
+      "objective": "FL-2.2.3",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "qualified",
+      "sourcePage": 24,
+      "notes": "Changes may affect behavior outside their intended scope; regression checks these unintended effects.",
+      "optionReview": {
+        "a": "Changes may affect behavior outside their intended scope; regression checks these unintended effects.",
+        "b": "Regression may occur before or after releases",
+        "c": "It is not restricted to performance"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q18": {
+      "objective": null,
+      "actualDemand": "K1",
+      "officialLevel": null,
+      "disposition": "supplementary",
+      "sourcePage": null,
+      "notes": "Smoke testing exercises critical functions to decide whether a build is suitable for further testing.",
+      "optionReview": {
+        "a": "Smoke testing exercises critical functions to decide whether a build is suitable for further testing.",
+        "b": "Smoke testing is deliberately selective",
+        "c": "Cross-platform compatibility is a separate objective"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q19": {
+      "objective": "FL-2.2.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 24,
+      "notes": "Integration testing targets interaction defects between components or systems.",
+      "optionReview": {
+        "b": "Integration testing targets interaction defects between components or systems.",
+        "a": "Whole-system behavior is the system-level focus",
+        "c": "Individual component behavior is the unit-level focus"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q20": {
+      "objective": "FL-2.1.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "qualified",
+      "sourcePage": 24,
+      "notes": "Sequential development commonly conducts acceptance after system testing, but lifecycle context may change sequencing.",
+      "optionReview": {
+        "a": "Sequential development commonly conducts acceptance after system testing, but lifecycle context may change sequencing.",
+        "b": "Component tests generally precede acceptance execution in sequential delivery",
+        "c": "Early acceptance criteria do not mean final acceptance execution happens at the start"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q21": {
+      "objective": "FL-3.1.3",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 32,
+      "notes": "Static testing evaluates work products without executing the test object; code is one possible work product.",
+      "optionReview": {
+        "b": "Static testing evaluates work products without executing the test object; code is one possible work product.",
+        "a": "Execution of the object is dynamic testing",
+        "c": "Performance testing is typically dynamic"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q22": {
+      "objective": "FL-3.1.2",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 32,
+      "notes": "Static evaluation can identify defects early, reducing the cost of downstream corrections.",
+      "optionReview": {
+        "a": "Static evaluation can identify defects early, reducing the cost of downstream corrections.",
+        "b": "Static and dynamic testing complement each other",
+        "c": "Static testing cannot guarantee defect absence"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "final-q23": {
+      "objective": "FL-3.2.4",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "qualified",
+      "sourcePage": 32,
+      "notes": "Informal review has no prescribed formal process; the scope and goals can be broader than obvious defects.",
+      "optionReview": {
+        "b": "Informal review has no prescribed formal process; the scope and goals can be broader than obvious defects.",
+        "a": "A prescribed process characterizes formal review",
+        "c": "Security testing is a distinct objective"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q24": {
+      "objective": "FL-3.2.4",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 32,
+      "notes": "Inspection is the most formal named review type in this syllabus.",
+      "optionReview": {
+        "a": "Inspection is the most formal named review type in this syllabus.",
+        "b": "Walkthroughs have lower formality",
+        "c": "Technical reviews are less formal than inspections"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q25": {
+      "objective": "FL-3.2.4",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 32,
+      "notes": "Walkthroughs are commonly author-led and support understanding and feedback.",
+      "optionReview": {
+        "b": "Walkthroughs are commonly author-led and support understanding and feedback.",
+        "a": "Penetration testing is not the defining walkthrough purpose",
+        "c": "Runtime optimization is not the defining purpose"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "final-q26": {
+      "objective": "FL-3.2.4",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 32,
+      "notes": "Inspections follow a more formal process than technical reviews.",
+      "optionReview": {
+        "a": "Inspections follow a more formal process than technical reviews.",
+        "b": "Both review types can examine different work products",
+        "c": "They differ in formality and process"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "final-q27": {
+      "objective": "FL-3.1.3",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 32,
+      "notes": "Static analysis evaluates structured artifacts without executing them.",
+      "optionReview": {
+        "a": "Static analysis evaluates structured artifacts without executing them.",
+        "b": "Executing functional tests is dynamic",
+        "c": "Measuring runtime performance is dynamic"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q28": {
+      "objective": "FL-6.1.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "supplementary",
+      "sourcePage": 58,
+      "notes": "SonarQube is an example of a static code analysis tool.",
+      "optionReview": {
+        "b": "SonarQube is an example of a static code analysis tool.",
+        "a": "JUnit is a test framework",
+        "c": "JMeter is commonly a workload/performance tool"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q29": {
+      "objective": "FL-3.1.2",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "qualified",
+      "sourcePage": 32,
+      "notes": "Early detection and prevention reduce defect propagation and expensive downstream rework.",
+      "optionReview": {
+        "a": "Early detection and prevention reduce defect propagation and expensive downstream rework.",
+        "b": "Static testing complements dynamic testing",
+        "c": "Finding all defects immediately is not possible"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q30": {
+      "objective": "FL-3.1.2",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 32,
+      "notes": "Reviewing work products before later stages can reduce the cost of fixing propagated defects.",
+      "optionReview": {
+        "a": "Reviewing work products before later stages can reduce the cost of fixing propagated defects.",
+        "b": "Reviewing does not inherently accelerate runtime",
+        "c": "System testing remains valuable"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "final-q31": {
+      "objective": "FL-4.1.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 38,
+      "notes": "Test techniques guide systematic derivation of coverage items and test cases.",
+      "optionReview": {
+        "b": "Test techniques guide systematic derivation of coverage items and test cases.",
+        "a": "Random execution is not systematic derivation",
+        "c": "Test techniques do not eliminate development work"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q32": {
+      "objective": "FL-4.2.1",
+      "actualDemand": "K1",
+      "officialLevel": "K3",
+      "disposition": "supported",
+      "sourcePage": 38,
+      "notes": "Equivalence partitions represent groups expected to receive equivalent processing.",
+      "optionReview": {
+        "b": "Equivalence partitions represent groups expected to receive equivalent processing.",
+        "a": "EP samples representative values",
+        "c": "EP is not restricted to security"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false,
+      "glossary": "https://glossary.istqb.org/en_US/term/equivalence-partition"
+    },
+    "final-q33": {
+      "objective": "FL-4.2.2",
+      "actualDemand": "K1",
+      "officialLevel": "K3",
+      "disposition": "supported",
+      "sourcePage": 38,
+      "notes": "Boundary tests target edges between ordered valid and invalid partitions.",
+      "optionReview": {
+        "a": "Boundary tests target edges between ordered valid and invalid partitions.",
+        "b": "Midpoints alone miss boundaries",
+        "c": "BVA applies to ordered partitions beyond user interfaces"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q34": {
+      "objective": "FL-4.2.3",
+      "actualDemand": "K1",
+      "officialLevel": "K3",
+      "disposition": "supported",
+      "sourcePage": 38,
+      "notes": "Decision tables map feasible combinations of conditions to actions and reveal missing rule coverage.",
+      "optionReview": {
+        "a": "Decision tables map feasible combinations of conditions to actions and reveal missing rule coverage.",
+        "b": "Load time is a performance metric",
+        "c": "Security is a possible domain, not the defining technique"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q35": {
+      "objective": "FL-4.2.4",
+      "actualDemand": "K1",
+      "officialLevel": "K3",
+      "disposition": "supported",
+      "sourcePage": 38,
+      "notes": "State transition testing evaluates how events change state and the resulting behavior.",
+      "optionReview": {
+        "a": "State transition testing evaluates how events change state and the resulting behavior.",
+        "b": "Path execution concerns structural coverage",
+        "c": "Encryption is not the defining state technique"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q36": {
+      "objective": "FL-4.3.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "excluded",
+      "sourcePage": 38,
+      "notes": "Executable statements, not physical source lines, are the coverage items. This legacy answer is imprecise.",
+      "optionReview": {
+        "a": "Executable statements, not physical source lines, are the coverage items. This legacy answer is imprecise.",
+        "b": "Performance is unrelated to statement coverage",
+        "c": "Exploratory testing is a distinct technique"
+      },
+      "scorePolicy": "excluded",
+      "simulationEligible": false,
+      "glossary": "https://glossary.istqb.org/en_US/search?exact_matches_first=true&term=coverage"
+    },
+    "final-q37": {
+      "objective": "FL-4.3.2",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "qualified",
+      "sourcePage": 38,
+      "notes": "Branch coverage evaluates exercised control-flow branches; branch coverage is a different measure from statement coverage.",
+      "optionReview": {
+        "a": "Branch coverage evaluates exercised control-flow branches; branch coverage is a different measure from statement coverage.",
+        "b": "Usability is a quality characteristic, not branch coverage",
+        "c": "UI automation is not the coverage measure"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false,
+      "glossary": "https://glossary.istqb.org/en_US/search?exact_matches_first=true&term=coverage"
+    },
+    "final-q38": {
+      "objective": "FL-4.4.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "qualified",
+      "sourcePage": 38,
+      "notes": "Error guessing derives tests from experience, known defects and likely failure patterns.",
+      "optionReview": {
+        "a": "Error guessing derives tests from experience, known defects and likely failure patterns.",
+        "b": "A generic systematic method does not identify the experience-based technique",
+        "c": "Error guessing does not remove test execution"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q39": {
+      "objective": "FL-4.4.2",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "qualified",
+      "sourcePage": 38,
+      "notes": "Exploratory testing combines learning, test design and execution; results guide subsequent exploration.",
+      "optionReview": {
+        "a": "Exploratory testing combines learning, test design and execution; results guide subsequent exploration.",
+        "b": "Exploration need not have predefined cases",
+        "c": "It is not restricted to performance"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q40": {
+      "objective": "FL-4.1.1",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 38,
+      "notes": "Black-box techniques derive tests from specified behavior; white-box techniques use internal structure.",
+      "optionReview": {
+        "a": "Black-box techniques derive tests from specified behavior; white-box techniques use internal structure.",
+        "b": "White-box testing is not restricted to developers",
+        "c": "Black-box techniques need not use source structure"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "final-q41": {
+      "objective": "FL-1.4.5",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 14,
+      "notes": "Test management coordinates testing activities to meet agreed objectives and constraints.",
+      "optionReview": {
+        "a": "Test management coordinates testing activities to meet agreed objectives and constraints.",
+        "b": "Executing scripts is only one testing activity",
+        "c": "Automation coding is not the defining management role"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q42": {
+      "objective": "FL-1.4.5",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "qualified",
+      "sourcePage": 14,
+      "notes": "The test management role usually handles planning and control, but role allocation varies with context.",
+      "optionReview": {
+        "b": "The test management role usually handles planning and control, but role allocation varies with context.",
+        "a": "Analysis is not the defining management responsibility",
+        "c": "Developers can contribute without owning test management"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q43": {
+      "objective": "FL-5.1.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 47,
+      "notes": "A test plan defines objectives, scope, approach, resources and schedule.",
+      "optionReview": {
+        "a": "A test plan defines objectives, scope, approach, resources and schedule.",
+        "b": "A case repository stores testware rather than defining the plan",
+        "c": "Execution tools run cases"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q44": {
+      "objective": "FL-1.4.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 14,
+      "notes": "Monitoring gathers evidence on progress and risks; control makes adjustments.",
+      "optionReview": {
+        "a": "Monitoring gathers evidence on progress and risks; control makes adjustments.",
+        "b": "Script writing belongs to implementation",
+        "c": "Automation completeness is not monitoring"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q45": {
+      "objective": "FL-1.4.1",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 14,
+      "notes": "Control takes corrective action when actual progress or risk differs from expectations.",
+      "optionReview": {
+        "a": "Control takes corrective action when actual progress or risk differs from expectations.",
+        "b": "Parallel execution is one possible action, not the definition",
+        "c": "Skipping documentation blindly is not control"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "final-q46": {
+      "objective": "FL-5.4.1",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 47,
+      "notes": "Configuration management identifies and controls versions of relevant work products.",
+      "optionReview": {
+        "a": "Configuration management identifies and controls versions of relevant work products.",
+        "b": "Performance tracking measures runtime",
+        "c": "UI automation executes checks"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "final-q47": {
+      "objective": "FL-5.2.3",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 47,
+      "notes": "Risk-based prioritization considers the likelihood and impact of product failure.",
+      "optionReview": {
+        "a": "Risk-based prioritization considers the likelihood and impact of product failure.",
+        "b": "Popularity alone ignores severity and likelihood",
+        "c": "Equal testing ignores differing risks"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "final-q48": {
+      "objective": "FL-5.2.2",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 47,
+      "notes": "Product risk concerns potential shortcomings in product quality or behavior.",
+      "optionReview": {
+        "a": "Product risk concerns potential shortcomings in product quality or behavior.",
+        "b": "Execution time is commonly a project constraint",
+        "c": "Missing documentation is commonly a project constraint"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "final-q49": {
+      "objective": "FL-5.2.2",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 47,
+      "notes": "Project risks threaten delivery objectives, such as resource availability or schedule.",
+      "optionReview": {
+        "a": "Project risks threaten delivery objectives, such as resource availability or schedule.",
+        "b": "Database schema issues may threaten product quality",
+        "c": "Performance failures are typically product risks"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "final-q50": {
+      "objective": "FL-5.2.4",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "qualified",
+      "sourcePage": 47,
+      "notes": "Report the failure with evidence and assess risk and priority with stakeholders; fixing urgency depends on context.",
+      "optionReview": {
+        "a": "Report the failure with evidence and assess risk and priority with stakeholders; fixing urgency depends on context.",
+        "b": "Other working features do not cancel a high-risk failure",
+        "c": "Deployment requires an informed risk decision"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q51": {
+      "objective": "FL-6.2.1",
+      "actualDemand": "K1",
+      "officialLevel": "K1",
+      "disposition": "supported",
+      "sourcePage": 58,
+      "notes": "Tools can improve efficiency and repeatability, but value depends on appropriate selection and use.",
+      "optionReview": {
+        "a": "Tools can improve efficiency and repeatability, but value depends on appropriate selection and use.",
+        "b": "Manual and exploratory assessment still matter",
+        "c": "Tools do not replace developers"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "final-q52": {
+      "objective": "FL-6.1.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 58,
+      "notes": "Test management tools support case organization, progress tracking and often defect linkage.",
+      "optionReview": {
+        "a": "Test management tools support case organization, progress tracking and often defect linkage.",
+        "b": "Performance tools measure runtime behavior",
+        "c": "Security tools identify security issues"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q53": {
+      "objective": "FL-6.1.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 58,
+      "notes": "Static analysis examines structured artifacts without running the application.",
+      "optionReview": {
+        "a": "Static analysis examines structured artifacts without running the application.",
+        "b": "Running load tests executes the object",
+        "c": "Case management is a different tool category"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q54": {
+      "objective": "FL-6.1.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "supplementary",
+      "sourcePage": 58,
+      "notes": "Selenium provides browser automation used in functional test automation.",
+      "optionReview": {
+        "a": "Selenium provides browser automation used in functional test automation.",
+        "b": "JMeter primarily supports workload/performance evaluation",
+        "c": "SonarQube analyzes code statically"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q55": {
+      "objective": "FL-6.2.1",
+      "actualDemand": "K1",
+      "officialLevel": "K1",
+      "disposition": "supported",
+      "sourcePage": 58,
+      "notes": "Repeatable automated execution can provide faster feedback on suitable checks.",
+      "optionReview": {
+        "a": "Repeatable automated execution can provide faster feedback on suitable checks.",
+        "b": "Automation does not eliminate all defects",
+        "c": "Some evaluation requires human judgment"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "final-q56": {
+      "objective": "FL-6.2.1",
+      "actualDemand": "K1",
+      "officialLevel": "K1",
+      "disposition": "supported",
+      "sourcePage": 58,
+      "notes": "Automated tests require ongoing maintenance as systems and test requirements change.",
+      "optionReview": {
+        "a": "Automated tests require ongoing maintenance as systems and test requirements change.",
+        "b": "Automation may be faster, so slower execution is not a universal risk",
+        "c": "Planning is still necessary"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "final-q57": {
+      "objective": "FL-6.1.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "supplementary",
+      "sourcePage": 58,
+      "notes": "JMeter is commonly used to generate workload and collect performance measurements.",
+      "optionReview": {
+        "a": "JMeter is commonly used to generate workload and collect performance measurements.",
+        "b": "JMeter is not principally a security testing tool",
+        "c": "It is not a unit-testing framework"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q58": {
+      "objective": "FL-6.2.1",
+      "actualDemand": "K2",
+      "officialLevel": "K1",
+      "disposition": "qualified",
+      "sourcePage": 58,
+      "notes": "Start from needs and objectives before selecting a tool or evaluating alternatives.",
+      "optionReview": {
+        "a": "Start from needs and objectives before selecting a tool or evaluating alternatives.",
+        "b": "Purchasing before needs analysis risks poor fit",
+        "c": "Forced adoption is not evaluation"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q59": {
+      "objective": "FL-6.2.1",
+      "actualDemand": "K2",
+      "officialLevel": "K1",
+      "disposition": "ambiguous",
+      "sourcePage": 58,
+      "notes": "Human judgment is important for tasks such as exploratory and usability evaluation. The question has overlapping options or an overbroad definition; recommend exclusion or a separate corrected replacement, not a silent key change.",
+      "optionReview": {
+        "a": "Human judgment is important for tasks such as exploratory and usability evaluation.",
+        "b": "Cost can genuinely make some automation impractical, so this distractor overlaps the keyed explanation",
+        "c": "Manual testing is not universally better"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q60": {
+      "objective": "FL-6.1.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 58,
+      "notes": "Security testing tools help find possible weaknesses and require appropriate validation.",
+      "optionReview": {
+        "a": "Security testing tools help find possible weaknesses and require appropriate validation.",
+        "b": "Case tracking is management support",
+        "c": "Execution speed is not the primary security objective"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q61": {
+      "objective": "FL-2.2.2",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 24,
+      "notes": "Functional tests evaluate behavior; performance and security characteristics are examples of non-functional quality aspects, though security may also have functional requirements.",
+      "optionReview": {
+        "a": "Functional tests evaluate behavior; performance and security characteristics are examples of non-functional quality aspects, though security may also have functional requirements.",
+        "b": "Manual versus automated is independent of test type",
+        "c": "The purposes differ"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "final-q62": {
+      "objective": "FL-4.1.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 38,
+      "notes": "Equivalence partitioning is a black-box technique based on expected processing of value groups.",
+      "optionReview": {
+        "b": "Equivalence partitioning is a black-box technique based on expected processing of value groups.",
+        "a": "Statement coverage is white-box",
+        "c": "Branch coverage is white-box"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q63": {
+      "objective": "FL-2.2.1",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 24,
+      "notes": "Integration testing assesses communication and interactions between modules.",
+      "optionReview": {
+        "a": "Integration testing assesses communication and interactions between modules.",
+        "b": "Individual components are a component-test focus",
+        "c": "Performance is a non-functional characteristic"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "final-q64": {
+      "objective": "FL-5.2.3",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "qualified",
+      "sourcePage": 47,
+      "notes": "Risk-based testing prioritizes according to likelihood and impact; business impact alone is an incomplete risk measure.",
+      "optionReview": {
+        "a": "Risk-based testing prioritizes according to likelihood and impact; business impact alone is an incomplete risk measure.",
+        "b": "Risk prioritizes prospective failures, not only already reported defects",
+        "c": "Reducing case count is not the defining goal"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q65": {
+      "objective": "FL-2.2.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "qualified",
+      "sourcePage": 24,
+      "notes": "Compliance testing evaluates conformity with specified obligations; it does not alone establish legal compliance.",
+      "optionReview": {
+        "b": "Compliance testing evaluates conformity with specified obligations; it does not alone establish legal compliance.",
+        "a": "Usability is a different quality objective",
+        "c": "Performance is a different quality objective"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q66": {
+      "objective": "FL-4.4.2",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 38,
+      "notes": "Exploratory testing uses observations to guide learning, design and execution.",
+      "optionReview": {
+        "a": "Exploratory testing uses observations to guide learning, design and execution.",
+        "b": "Prewritten scripts do not define exploratory testing",
+        "c": "Exploration is not limited to performance"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "final-q67": {
+      "objective": null,
+      "actualDemand": "K1",
+      "officialLevel": null,
+      "disposition": "supplementary",
+      "sourcePage": null,
+      "notes": "A test oracle provides a basis for determining expected results and comparing them with actual outcomes.",
+      "optionReview": {
+        "a": "A test oracle provides a basis for determining expected results and comparing them with actual outcomes.",
+        "b": "Execution tools run tests, whereas an oracle supplies expected outcomes",
+        "c": "Performance monitoring is a different activity"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q68": {
+      "objective": "FL-1.4.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 14,
+      "notes": "A test environment supplies the hardware, software, data and other conditions for test execution.",
+      "optionReview": {
+        "a": "A test environment supplies the hardware, software, data and other conditions for test execution.",
+        "b": "Case tracking is management support",
+        "c": "A procedure describes steps, not the environment"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q69": {
+      "objective": "FL-1.2.3",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "ambiguous",
+      "sourcePage": 14,
+      "notes": "A defect is a flaw in a work product; it may cause a failure under particular conditions but need not always do so. The question has overlapping options or an overbroad definition; recommend exclusion or a separate corrected replacement, not a silent key change.",
+      "optionReview": {
+        "a": "A defect is a flaw in a work product; it may cause a failure under particular conditions but need not always do so.",
+        "b": "Missing tests can themselves be defects in testware",
+        "c": "A formatting problem can be a defect too"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q70": {
+      "objective": "FL-2.2.3",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "qualified",
+      "sourcePage": 24,
+      "notes": "Regression may follow changes to code, configuration, environments or other relevant work products.",
+      "optionReview": {
+        "a": "Regression may follow changes to code, configuration, environments or other relevant work products.",
+        "b": "Regression is not restricted to initial release",
+        "c": "Performance testing is not the trigger for all regression"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q71": {
+      "objective": "FL-2.2.2",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 24,
+      "notes": "Usability testing evaluates ease of use and other relevant user experience characteristics.",
+      "optionReview": {
+        "a": "Usability testing evaluates ease of use and other relevant user experience characteristics.",
+        "b": "Security is a distinct quality concern",
+        "c": "Speed is a performance characteristic"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q72": {
+      "objective": "FL-4.2.1",
+      "actualDemand": "K1",
+      "officialLevel": "K3",
+      "disposition": "supported",
+      "sourcePage": 38,
+      "notes": "An equivalence partition is a set of values expected to receive equivalent processing.",
+      "optionReview": {
+        "a": "An equivalence partition is a set of values expected to receive equivalent processing.",
+        "b": "Partitions group related values, not unrelated cases",
+        "c": "EP is not limited to performance"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false,
+      "glossary": "https://glossary.istqb.org/en_US/term/equivalence-partition"
+    },
+    "final-q73": {
+      "objective": "FL-4.2.2",
+      "actualDemand": "K2",
+      "officialLevel": "K3",
+      "disposition": "supported",
+      "sourcePage": 38,
+      "notes": "Boundary defects frequently arise from incorrect comparisons, ranges or assumptions around edges.",
+      "optionReview": {
+        "a": "Boundary defects frequently arise from incorrect comparisons, ranges or assumptions around edges.",
+        "b": "Boundary testing complements exploration",
+        "c": "Boundary cases are not restricted to functional behavior"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q74": {
+      "objective": "FL-4.2.3",
+      "actualDemand": "K2",
+      "officialLevel": "K3",
+      "disposition": "supported",
+      "sourcePage": 38,
+      "notes": "Decision tables expose combinations of business conditions and expected actions.",
+      "optionReview": {
+        "a": "Decision tables expose combinations of business conditions and expected actions.",
+        "b": "Decision tables are not specifically UI tests",
+        "c": "They do not require automation"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q75": {
+      "objective": "FL-4.2.4",
+      "actualDemand": "K1",
+      "officialLevel": "K3",
+      "disposition": "supported",
+      "sourcePage": 38,
+      "notes": "State transition testing evaluates events, states and transitions where behavior depends on history.",
+      "optionReview": {
+        "a": "State transition testing evaluates events, states and transitions where behavior depends on history.",
+        "b": "Statement execution measures white-box coverage",
+        "c": "Script verification is not state transition testing"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q76": {
+      "objective": null,
+      "actualDemand": "K1",
+      "officialLevel": null,
+      "disposition": "supplementary",
+      "sourcePage": null,
+      "notes": "Pairwise coverage targets all pairs of parameter values, not every full combination. Supplementary technique.",
+      "optionReview": {
+        "a": "Pairwise coverage targets all pairs of parameter values, not every full combination. Supplementary technique.",
+        "b": "Pairwise refers to parameter pairs, not a pair of testers",
+        "c": "It reduces rather than exhausts combinations"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q77": {
+      "objective": "FL-4.4.2",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "qualified",
+      "sourcePage": 38,
+      "notes": "Exploratory tests are designed dynamically as learning occurs; charters and prior preparation are compatible with exploration.",
+      "optionReview": {
+        "a": "Exploratory tests are designed dynamically as learning occurs; charters and prior preparation are compatible with exploration.",
+        "b": "Exploration is not restricted to white-box techniques",
+        "c": "Automation is optional"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q78": {
+      "objective": null,
+      "actualDemand": "K1",
+      "officialLevel": null,
+      "disposition": "supplementary",
+      "sourcePage": null,
+      "notes": "Mutation testing checks whether tests can detect deliberate small changes. Supplementary technique.",
+      "optionReview": {
+        "a": "Mutation testing checks whether tests can detect deliberate small changes. Supplementary technique.",
+        "b": "Performance measurement is unrelated to mutation analysis",
+        "c": "Mutation analysis is not restricted to security"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q79": {
+      "objective": null,
+      "actualDemand": "K1",
+      "officialLevel": null,
+      "disposition": "supplementary",
+      "sourcePage": null,
+      "notes": "Combinatorial techniques aim to cover defined combinations without executing every possible tuple. Supplementary technique.",
+      "optionReview": {
+        "a": "Combinatorial techniques aim to cover defined combinations without executing every possible tuple. Supplementary technique.",
+        "b": "Popularity alone does not define interaction coverage",
+        "c": "Combination selection does not require automation"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q80": {
+      "objective": null,
+      "actualDemand": "K1",
+      "officialLevel": null,
+      "disposition": "supplementary",
+      "sourcePage": null,
+      "notes": "Fault injection introduces controlled faults to evaluate behavior under fault conditions. Supplementary topic.",
+      "optionReview": {
+        "a": "Fault injection introduces controlled faults to evaluate behavior under fault conditions. Supplementary topic.",
+        "b": "Exploration does not define deliberate fault introduction",
+        "c": "Fault injection is not limited to UI"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q81": {
+      "objective": "FL-2.2.2",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "qualified",
+      "sourcePage": 24,
+      "notes": "Performance testing evaluates relevant performance characteristics; expected load is one scenario, not the full scope.",
+      "optionReview": {
+        "a": "Performance testing evaluates relevant performance characteristics; expected load is one scenario, not the full scope.",
+        "b": "Schema validation is not performance testing",
+        "c": "UI defects may be functional or usability issues"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q82": {
+      "objective": null,
+      "actualDemand": "K1",
+      "officialLevel": null,
+      "disposition": "supplementary",
+      "sourcePage": null,
+      "notes": "Load testing evaluates system behavior under defined workload profiles, which may include typical or peak loads.",
+      "optionReview": {
+        "a": "Load testing evaluates system behavior under defined workload profiles, which may include typical or peak loads.",
+        "b": "Repeating every case does not model a defined load",
+        "c": "UI appearance is not load testing"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q83": {
+      "objective": null,
+      "actualDemand": "K1",
+      "officialLevel": null,
+      "disposition": "supplementary",
+      "sourcePage": null,
+      "notes": "Stress testing evaluates behavior under conditions beyond ordinary capacity or other constraints.",
+      "optionReview": {
+        "a": "Stress testing evaluates behavior under conditions beyond ordinary capacity or other constraints.",
+        "b": "Ordinary UI responsiveness alone is not a stress condition",
+        "c": "Functional correctness alone is not stress evaluation"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q84": {
+      "objective": null,
+      "actualDemand": "K1",
+      "officialLevel": null,
+      "disposition": "supplementary",
+      "sourcePage": null,
+      "notes": "Scalability evaluates how capacity and performance change with workload and resources.",
+      "optionReview": {
+        "a": "Scalability evaluates how capacity and performance change with workload and resources.",
+        "b": "Usability is a separate concern",
+        "c": "Exploration is not a scalability measure"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q85": {
+      "objective": null,
+      "actualDemand": "K1",
+      "officialLevel": null,
+      "disposition": "supplementary",
+      "sourcePage": null,
+      "notes": "Penetration testing is authorized security evaluation that simulates attacker behavior to identify weaknesses. Supplementary topic.",
+      "optionReview": {
+        "a": "Penetration testing is authorized security evaluation that simulates attacker behavior to identify weaknesses. Supplementary topic.",
+        "b": "UI responsiveness is not the defining purpose",
+        "c": "Performance is not the defining purpose"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q86": {
+      "objective": null,
+      "actualDemand": "K1",
+      "officialLevel": null,
+      "disposition": "supplementary",
+      "sourcePage": null,
+      "notes": "Fuzz testing supplies varied or unexpected inputs to find failures and weaknesses; its use is not restricted to security. Supplementary topic.",
+      "optionReview": {
+        "a": "Fuzz testing supplies varied or unexpected inputs to find failures and weaknesses; its use is not restricted to security. Supplementary topic.",
+        "b": "Fuzz testing is not confined to user interfaces",
+        "c": "Query optimization is unrelated to its purpose"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q87": {
+      "objective": "FL-2.2.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "qualified",
+      "sourcePage": 24,
+      "notes": "Compliance testing evaluates conformance to specified rules or obligations.",
+      "optionReview": {
+        "a": "Compliance testing evaluates conformance to specified rules or obligations.",
+        "b": "Usability is distinct from regulatory conformity",
+        "c": "Security automation does not establish compliance"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q88": {
+      "objective": "FL-2.2.2",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "qualified",
+      "sourcePage": 24,
+      "notes": "Functional testing evaluates intended behavior; non-functional testing evaluates quality characteristics beyond performance alone.",
+      "optionReview": {
+        "a": "Functional testing evaluates intended behavior; non-functional testing evaluates quality characteristics beyond performance alone.",
+        "b": "Execution method does not define functional versus non-functional",
+        "c": "The objectives differ"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q89": {
+      "objective": "FL-1.1.2",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "excluded",
+      "sourcePage": 14,
+      "notes": "Testing identifies weaknesses and provides evidence; remediation is a separate activity.",
+      "optionReview": {
+        "a": "Testing identifies weaknesses and provides evidence; remediation is a separate activity.",
+        "b": "Speed concerns performance",
+        "c": "User experience is a separate evaluation objective"
+      },
+      "scorePolicy": "excluded",
+      "simulationEligible": false
+    },
+    "final-q90": {
+      "objective": null,
+      "actualDemand": "K1",
+      "officialLevel": null,
+      "disposition": "supplementary",
+      "sourcePage": null,
+      "notes": "Recovery testing evaluates the ability to restore operation and recover relevant state after failure.",
+      "optionReview": {
+        "a": "Recovery testing evaluates the ability to restore operation and recover relevant state after failure.",
+        "b": "UI responsiveness is not restoration of state",
+        "c": "Functional testing alone does not assess recovery"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q91": {
+      "objective": "FL-2.2.2",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "qualified",
+      "sourcePage": 24,
+      "notes": "Maintainability concerns the ease and effectiveness of analysis, modification and related maintenance tasks.",
+      "optionReview": {
+        "a": "Maintainability concerns the ease and effectiveness of analysis, modification and related maintenance tasks.",
+        "b": "Concurrent-user capacity is a performance concern",
+        "c": "UI layout is not the defining maintainability concern"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q92": {
+      "objective": "FL-2.2.2",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "qualified",
+      "sourcePage": 24,
+      "notes": "Portability concerns the ability to transfer or operate in different environments; quality model terminology can vary by version.",
+      "optionReview": {
+        "a": "Portability concerns the ability to transfer or operate in different environments; quality model terminology can vary by version.",
+        "b": "Security is a separate concern",
+        "c": "CPU usage alone measures resource consumption"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q93": {
+      "objective": "FL-2.2.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "qualified",
+      "sourcePage": 24,
+      "notes": "Beta testing involves representative external users under realistic conditions before wider release.",
+      "optionReview": {
+        "a": "Beta testing involves representative external users under realistic conditions before wider release.",
+        "b": "Vulnerability testing is not the definition of beta testing",
+        "c": "Load measurement is not the definition"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false,
+      "glossary": "https://glossary.istqb.org/en_US/search?exact_matches_first=true&page=11"
+    },
+    "final-q94": {
+      "objective": null,
+      "actualDemand": "K1",
+      "officialLevel": null,
+      "disposition": "supplementary",
+      "sourcePage": null,
+      "notes": "A/B testing compares alternatives using defined outcomes and an appropriate experimental design. Supplementary topic.",
+      "optionReview": {
+        "a": "A/B testing compares alternatives using defined outcomes and an appropriate experimental design. Supplementary topic.",
+        "b": "A/B testing is not principally security testing",
+        "c": "It does not require automation"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q95": {
+      "objective": "FL-2.2.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "proposed-exclude",
+      "sourcePage": 24,
+      "notes": "The original keyed definition is incorrect: alpha testing takes place in the developer's test environment but is performed by roles external to the development organization. No supplied option is precise. Proposed exclusion pending approval; original score retained for compatibility.",
+      "optionReview": {
+        "a": "The original keyed definition is incorrect: alpha testing takes place in the developer's test environment but is performed by roles external to the development organization. No supplied option is precise. Proposed exclusion pending approval; original score retained for compatibility.",
+        "b": "Database speed is performance testing",
+        "c": "CPU and memory measurement concerns performance"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false,
+      "glossary": "https://glossary.istqb.org/en_US/term/alpha-testing?exact_matches_first=true&term=defect"
+    },
+    "final-q96": {
+      "objective": "FL-6.2.1",
+      "actualDemand": "K1",
+      "officialLevel": "K1",
+      "disposition": "qualified",
+      "sourcePage": 58,
+      "notes": "A framework can provide reusable structure and conventions for automation, reducing duplication and improving maintainability.",
+      "optionReview": {
+        "a": "A framework can provide reusable structure and conventions for automation, reducing duplication and improving maintainability.",
+        "b": "Human assessment remains useful",
+        "c": "A framework does not eliminate planning"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q97": {
+      "objective": "FL-1.4.1",
+      "actualDemand": "K1",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 14,
+      "notes": "The environment provides reproducible conditions and resources for executing tests.",
+      "optionReview": {
+        "a": "The environment provides reproducible conditions and resources for executing tests.",
+        "b": "Environments are not restricted to performance testing",
+        "c": "Environments are not restricted to security testing"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q98": {
+      "objective": "FL-5.5.1",
+      "actualDemand": "K1",
+      "officialLevel": "K3",
+      "disposition": "qualified",
+      "sourcePage": 47,
+      "notes": "Defect tracking records, communicates and monitors reported defects through resolution.",
+      "optionReview": {
+        "a": "Defect tracking records, communicates and monitors reported defects through resolution.",
+        "b": "Tracking does not guarantee elimination",
+        "c": "Performance evaluation is not defect tracking"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": false
+    },
+    "final-q99": {
+      "objective": "FL-5.3.2",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 47,
+      "notes": "Reports communicate progress, results, risks and remaining work to stakeholders for decisions.",
+      "optionReview": {
+        "a": "Reports communicate progress, results, risks and remaining work to stakeholders for decisions.",
+        "b": "Reports do not replace all documentation",
+        "c": "Reporting does not remove the need for execution"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    },
+    "final-q100": {
+      "objective": "FL-2.1.4",
+      "actualDemand": "K2",
+      "officialLevel": "K2",
+      "disposition": "supported",
+      "sourcePage": 24,
+      "notes": "Continuous testing provides frequent feedback during delivery, while appropriate manual and exploratory evaluation still matters.",
+      "optionReview": {
+        "a": "Continuous testing provides frequent feedback during delivery, while appropriate manual and exploratory evaluation still matters.",
+        "b": "Manual evaluation can remain valuable",
+        "c": "Continuous feedback does not guarantee zero defects"
+      },
+      "scorePolicy": "legacy-key",
+      "simulationEligible": true
+    }
+  },
+  "coverage": [
+    {
+      "chapter": 1,
+      "required": {
+        "K1": 2,
+        "K2": 6,
+        "K3": 0
+      },
+      "eligible": {
+        "K1": 2,
+        "K2": 12,
+        "K3": 0
+      }
+    },
+    {
+      "chapter": 2,
+      "required": {
+        "K1": 2,
+        "K2": 4,
+        "K3": 0
+      },
+      "eligible": {
+        "K1": 1,
+        "K2": 13,
+        "K3": 0
+      }
+    },
+    {
+      "chapter": 3,
+      "required": {
+        "K1": 2,
+        "K2": 2,
+        "K3": 0
+      },
+      "eligible": {
+        "K1": 0,
+        "K2": 7,
+        "K3": 0
+      }
+    },
+    {
+      "chapter": 4,
+      "required": {
+        "K1": 0,
+        "K2": 6,
+        "K3": 5
+      },
+      "eligible": {
+        "K1": 0,
+        "K2": 2,
+        "K3": 0
+      }
+    },
+    {
+      "chapter": 5,
+      "required": {
+        "K1": 1,
+        "K2": 5,
+        "K3": 3
+      },
+      "eligible": {
+        "K1": 0,
+        "K2": 9,
+        "K3": 0
+      }
+    },
+    {
+      "chapter": 6,
+      "required": {
+        "K1": 1,
+        "K2": 1,
+        "K3": 0
+      },
+      "eligible": {
+        "K1": 6,
+        "K2": 0,
+        "K3": 0
+      }
+    }
+  ],
+  "counts": {
+    "supported": 99,
+    "qualified": 48,
+    "corrected": 2,
+    "terminology": 3,
+    "excluded": 6,
+    "supplementary": 19,
+    "ambiguous": 2,
+    "proposed-exclude": 1
+  },
+  "simulation": {
+    "enabled": false,
+    "reason": "Original bank has no unambiguously validated K3 procedure-application items; required K3 count is 8. Objective and K1/K2 coverage gaps also remain. Separate application drills are educational, not exam items."
+  }
+}

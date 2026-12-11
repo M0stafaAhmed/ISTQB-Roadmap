@@ -1,6 +1,8 @@
 import bank from '../data/questions.json';
 import audit from '../data/reviews.json';
 import notes from '../data/rationales.json';
+import academic from '../data/academic-audit.json';
+const academicItems=academic.items as Record<string,any>;
 const explanations=notes as Record<string,string>;
 import {score,makeAttempt,remaining,validAttempt} from '../engines/scoring.mjs';
 import {load,save,allQuestions,rememberRoute,storageWarning} from '../engines/persistence';
@@ -19,6 +21,7 @@ function feedback(q:any,target:HTMLElement,answer:string|undefined,checked=true)
  const r=reviews[q.id];const key=r?.key??q.originalKey;const keyText=q.options.find((o:any)=>o.id===key)?.text??'Unknown';
  target.replaceChildren();if(r?.status==='excluded'){target.append(node('h3','Not scored — academic review required','incorrect'))}else{target.append(node('h3',answer===key?'Correct':answer?'Incorrect':'Unanswered',answer===key?'correct':'incorrect'));target.append(node('p',(r?.key?'Corrected answer: ':'Stored answer: ')+keyText))}
  if(r){target.append(node('p',r.reason),node('p','Review status: '+r.status+' · Syllabus '+r.section,'muted'));if(r.key)target.append(node('p','Original key preserved: '+q.originalKey.toUpperCase()+' · effective key: '+r.key.toUpperCase(),'muted'))}else {target.append(node('p',explanations[q.id]??'No individual rationale available.'));target.append(node('p','Provisional rationale for the original key; independent item and glossary validation pending.','notice'))}
+ const ar=academicItems[q.id];if(ar){target.append(node('p','Academic screen: '+ar.disposition+' · '+(ar.objective??'Supplementary')+' · item demand '+ar.actualDemand+(ar.officialLevel?' / objective '+ar.officialLevel:''),'muted'));if(['ambiguous','proposed-exclude'].includes(ar.disposition))target.append(node('p','Academic warning: '+ar.notes+' Current scoring uses the earlier approved overlays.','notice'));const detail=document.createElement('details');detail.append(node('summary','Why each option does or does not fit'));for(const o of q.options){detail.append(node('p',o.text+' — '+ar.optionReview[o.id]))}target.append(detail);if(ar.sourcePage){const ref=node('a','Syllabus objective reference ↗') as HTMLAnchorElement;ref.href=academic.syllabus.url+'#page='+ar.sourcePage;target.append(ref)}}
  if(answer)target.append(node('p','Your answer: '+(q.options.find((o:any)=>o.id===answer)?.text??'Unknown'),'muted'));
  const link=node('a','Official syllabus ↗') as HTMLAnchorElement;link.href=audit.source;target.append(link);
 }
