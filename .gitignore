@@ -1,8 +1,28 @@
-.DS_Store
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+
+# Dependencies and generated output
 node_modules/
 dist/
+coverage/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Astro and browser test artifacts
 .astro/
 .vercel/
-.env*
 playwright-report/
 test-results/

@@ -5,3 +5,6 @@ Build runs Node content/score/timer contract tests before Astro. Actual browser 
 ## Sources
 Official CTFL syllabus https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf and https://glossary.istqb.org/ (glossary text unavailable at review), certification https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0/. All learning text original summaries, not official exam content.
 
+
+## Follow-up hardening
+All 180 items have original authored rationale notes, explicitly provisional unless covered by the separate review ledger. Full item and distractor validation remains outstanding. Invalid saved state is protected from automatic overwrite until explicit valid import; timer expiry closes the submission dialog. Chapter progress displays latest submitted score. Playwright browser suite targets the exact static build in GitHub Actions; the protected deployed URL is checked separately by authenticated HTTP. Browser checks only count when their actual run result is observed.
