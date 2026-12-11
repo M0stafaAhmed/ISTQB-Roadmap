@@ -1,0 +1,4 @@
+---
+import Shell from '../../layouts/Shell.astro';import learning from '../../data/learning.json';
+---
+<Shell title="Learn" section="Learn"><div class="page-intro"><span class="eyebrow">CURRICULUM · CTFL V4.0.1</span><h1>Learn the six chapters</h1><p>Read original explanatory summaries, apply worked examples and test your understanding. Suggested syllabus training durations are reference values, not time limits.</p></div><div class="grid">{learning.chapters.map(c=><section class="panel"><span class="chapter-number">0{c.id}</span><h2>{c.title}</h2><p class="muted">{c.summary}</p><p><span class="pill">{c.minutes} min syllabus allocation</span></p><div class="actions"><a class="primary" href={'/learn/ch'+c.id+'/'}>Learn</a><a class="secondary" href={'/assessment/ch'+c.id+'/'}>Practice</a></div></section>)}</div></Shell>

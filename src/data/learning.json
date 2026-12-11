@@ -1,0 +1,288 @@
+{
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Fundamentals of Testing",
+      "minutes": 180,
+      "week": 1,
+      "summary": "Connect testing objectives, risk and the work products that make testing effective.",
+      "sections": [
+        [
+          "Purpose and principles",
+          "1.1–1.3",
+          "Testing evaluates work products and provides information for decisions. A failure is an observed deviation; a defect is a flaw; an error is a human mistake. Debugging diagnoses and removes defects. Quality assurance improves processes while testing evaluates products. Prioritize by risk rather than attempting exhaustive testing; revise stale tests and check actual stakeholder needs.",
+          "A checkout returns the wrong total. Record the observed failure and expected result; investigate the calculation separately. A passing confirmation test does not prove the rest of checkout is unaffected."
+        ],
+        [
+          "Activities and traceability",
+          "1.4",
+          "Planning defines objectives and approach; monitoring observes status; control adjusts work. Analysis identifies what to test, design specifies how, implementation prepares testware, execution compares actual and expected outcomes, and completion consolidates results and lessons. Activities can overlap. Link requirements, tests, results and defects.",
+          "A requirement for a 10% discount maps to a test condition, concrete inputs, an expected total, execution evidence and a defect if the result differs."
+        ],
+        [
+          "Skills, teams and independence",
+          "1.5",
+          "Effective testing requires analytical reasoning, communication, domain knowledge and collaboration. Independence can uncover different assumptions but does not remove the need for shared responsibility. A whole-team approach distributes quality work while preserving suitable independent review.",
+          "Ask a colleague to review your acceptance criteria; their different perspective may reveal a missing refund condition."
+        ]
+      ],
+      "exercise": [
+        "A payment feature passes every specified test but customers cannot use their preferred payment method. Which principle matters?",
+        "Absence-of-defects fallacy: specified requirements may not capture real user needs."
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Testing Throughout the SDLC",
+      "minutes": 130,
+      "week": 2,
+      "summary": "Align testing with delivery models, test levels and change.",
+      "sections": [
+        [
+          "Testing across lifecycles",
+          "2.1",
+          "Choose testing activities appropriate to sequential, iterative or incremental delivery. Start review and test design early. Test-first practices use examples or tests to guide implementation; DevOps makes frequent feedback and automation valuable but does not eliminate human testing. Retrospectives examine how to improve the process.",
+          "For an incremental checkout release, review criteria before coding, run component and integration checks in CI, then assess the released increment."
+        ],
+        [
+          "Levels and types",
+          "2.2",
+          "Component testing focuses on a component; component integration checks interfaces between components; system testing evaluates the whole system; system integration checks external interfaces; acceptance testing evaluates readiness and stakeholder needs. Functional tests examine behavior, non-functional tests quality characteristics. White-box tests use internal structure.",
+          "A cart price function is component testing; a cart-to-payment interface is integration testing; a full purchase journey is system testing."
+        ],
+        [
+          "Confirmation, regression and maintenance",
+          "2.2.3–2.3",
+          "Confirmation evaluates whether a known defect was fixed. Regression looks for adverse effects of changes elsewhere. Maintenance testing is driven by modification, migration or retirement; impact analysis helps choose relevant tests.",
+          "After a tax calculation fix, confirm the exact failed case then regress refunds, invoices and totals."
+        ]
+      ],
+      "exercise": [
+        "A corrected password-reset defect passes its original failing test. What next?",
+        "Run risk-based regression tests for related login and account flows; confirmation alone is insufficient."
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Static Testing",
+      "minutes": 80,
+      "week": 3,
+      "summary": "Find defects in work products before executing software.",
+      "sections": [
+        [
+          "Static versus dynamic",
+          "3.1",
+          "Static testing examines work products without executing the test object. Reviews can evaluate requirements, design and code; static analysis can examine structured artifacts automatically. Dynamic testing executes the object. Static examination can identify defects directly and reveal ambiguity before runtime.",
+          "Review a requirement saying a report must load quickly. The absence of a measurable time limit is a defect in the requirement, even before code exists."
+        ],
+        [
+          "Feedback and review workflow",
+          "3.2.1–3.2.3",
+          "Plan the review, initiate it, examine the artifact individually, discuss and analyze findings, then fix and report. Roles vary by review type, such as author, reviewer, facilitator, scribe and review leader. Feedback should be specific, timely and directed at the work product.",
+          "Reviewers independently inspect a login requirement, compare findings at a meeting, and the author resolves agreed defects."
+        ],
+        [
+          "Review types and success",
+          "3.2.4–3.2.5",
+          "Informal reviews have little prescribed process. Walkthroughs are commonly led by the author. Technical reviews involve technically qualified reviewers; inspections use the most formal process. Choose formality based on goals, risk and context, and use clear review criteria.",
+          "A safety-related specification may justify formal inspection; a low-risk copy change may only require an informal peer review."
+        ]
+      ],
+      "exercise": [
+        "A reviewer finds an impossible acceptance condition in a specification. Was execution required?",
+        "No. Reviewing the work product is static testing."
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Test Analysis and Design",
+      "minutes": 390,
+      "week": 3,
+      "summary": "Design useful tests using behavior, structure, experience and collaboration.",
+      "sections": [
+        [
+          "Equivalence partitions and boundaries",
+          "4.2.1–4.2.2",
+          "Partition inputs or outputs into groups expected to behave alike, including invalid groups where relevant. Boundary testing targets edges of ordered partitions. For integer inputs accepted from 1 to 100 inclusive, two-value boundary coverage uses 0, 1, 100 and 101; three-value coverage also exercises immediate neighbors within each boundary region.",
+          "For the range 1–100, representatives −1, 50 and 101 cover the three partitions. Boundary values reveal off-by-one defects."
+        ],
+        [
+          "Decision tables and states",
+          "4.2.3–4.2.4",
+          "Decision tables enumerate feasible condition combinations and their actions. State transition testing models states, events and transitions; design tests to cover defined state or transition coverage items. An invalid transition may require an explicit test.",
+          "Discount eligibility requires membership AND a qualifying total. Test all four truth combinations. An account lockout depends on the sequence of failed attempts."
+        ],
+        [
+          "Structural and experience-based techniques",
+          "4.3–4.4",
+          "Statement coverage measures executed statements; branch coverage measures executed branches. Complete branch coverage implies complete statement coverage, not vice versa. Error guessing draws on experience, exploratory testing integrates learning and execution, and checklist-based testing uses a checklist as guidance.",
+          "For if eligible then discount(), a true input executes the statement but a false input is needed to exercise the other branch."
+        ],
+        [
+          "Collaborative approaches",
+          "4.5",
+          "Teams clarify user stories and measurable acceptance criteria together. Acceptance test-driven development creates acceptance tests before implementation; examples help expose misunderstandings.",
+          "Given a member with a qualifying basket, when checking out, then the expected discount is shown. Also specify the non-qualifying scenario."
+        ]
+      ],
+      "exercise": [
+        "For 1–100 inclusive, propose inputs that expose either boundary being implemented incorrectly.",
+        "Use 0, 1, 100, 101; add 2 and 99 for the immediate inner neighbors."
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Managing Test Activities",
+      "minutes": 335,
+      "week": 4,
+      "summary": "Plan, prioritize, monitor and report testing in context.",
+      "sections": [
+        [
+          "Planning, estimation and priority",
+          "5.1",
+          "A test plan records scope, objectives, approach, resources and schedule. Entry and exit criteria describe conditions for beginning or ending activities. Estimate effort with assumptions; prioritize by risk, requirements or coverage. Test pyramid and quadrants offer different perspectives for balancing test activities.",
+          "If a release has two days left, prioritize high-impact payment cases before low-risk cosmetic variations and record deferred coverage."
+        ],
+        [
+          "Risk analysis and control",
+          "5.2",
+          "Risk relates to uncertainty, likelihood and impact. Project risks threaten delivery; product risks threaten product quality. Analyze and prioritize risks, then choose appropriate mitigation, monitoring and testing.",
+          "A missing test environment threatens the project; incorrect payment amounts threaten product quality. Allocate effort accordingly."
+        ],
+        [
+          "Monitoring, control and completion",
+          "5.3",
+          "Monitor evidence against plans and objectives, then adjust activity when necessary. Report progress, risks and deviations to relevant stakeholders; completion consolidates results, unresolved defects and lessons. Metrics should explain actual coverage and constraints, not only raw pass counts.",
+          "A report showing 95% pass rate should also state how many tests were run, which high-risk areas remain untested, and what is blocked."
+        ],
+        [
+          "Configuration and defect management",
+          "5.4–5.5",
+          "Control versions of test objects and testware so results can be reproduced. A defect report describes context, steps, expected and actual behavior, evidence, severity and other relevant information. Severity and priority serve different decisions.",
+          "Record the exact build, browser, inputs and observed output for a failed refund test."
+        ]
+      ],
+      "exercise": [
+        "A release is delayed because a test environment is unavailable. Is this a product risk?",
+        "Primarily a project risk. It may create secondary product risk through reduced testing."
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Test Tools",
+      "minutes": 20,
+      "week": 4,
+      "summary": "Select tool support with realistic expectations about automation.",
+      "sections": [
+        [
+          "Tool support",
+          "6.1",
+          "Tools may support test management, static testing, design, implementation, execution, measurement and delivery. Select tools based on the actual activity and environment rather than expecting one tool to replace the testing process.",
+          "Use a test management tool to track coverage and results, a static analyzer for code findings, and an execution tool for repeatable checks."
+        ],
+        [
+          "Automation benefits and risks",
+          "6.2",
+          "Automation may reduce repetitive manual work, improve repeatability and provide timely feedback. Adoption also requires investment, maintenance, skills and realistic expectations. Automated checks do not replace human judgment, and flaky or inappropriate tests can mislead decisions.",
+          "Automate repeatable price calculations; retain exploratory review for usability and unexpected interactions."
+        ]
+      ],
+      "exercise": [
+        "A team automates 500 unstable tests and spends days fixing false alarms. What should change?",
+        "Review tool fit, reliability, maintenance cost and test value rather than treating automation volume as success."
+      ]
+    }
+  ],
+  "weeks": [
+    {
+      "title": "Foundation & core concepts",
+      "days": [
+        [
+          "1–2",
+          "Testing purpose, terminology and principles",
+          1
+        ],
+        [
+          "3–4",
+          "Test activities, roles and traceability",
+          1
+        ],
+        [
+          "5–6",
+          "Black-box and white-box preview",
+          4
+        ],
+        [
+          "7",
+          "Recall and chapter 1 practice",
+          1
+        ]
+      ]
+    },
+    {
+      "title": "Testing across the SDLC",
+      "days": [
+        [
+          "1–3",
+          "Lifecycle models, levels and types",
+          2
+        ],
+        [
+          "4–5",
+          "Agile, DevOps and test-first approaches",
+          2
+        ],
+        [
+          "6–7",
+          "Review and chapter 2 practice",
+          2
+        ]
+      ]
+    },
+    {
+      "title": "Static testing & design techniques",
+      "days": [
+        [
+          "1–2",
+          "Reviews and static analysis",
+          3
+        ],
+        [
+          "3–5",
+          "Design techniques and coverage",
+          4
+        ],
+        [
+          "6–7",
+          "Worked cases and chapter practice",
+          4
+        ]
+      ]
+    },
+    {
+      "title": "Managing activities & test tools",
+      "days": [
+        [
+          "1–2",
+          "Planning, monitoring and control",
+          5
+        ],
+        [
+          "3–4",
+          "Risk, defects and reporting",
+          5
+        ],
+        [
+          "5–6",
+          "Tool support and automation",
+          6
+        ],
+        [
+          "7",
+          "Comprehensive revision and extended assessment",
+          6
+        ]
+      ]
+    }
+  ]
+}

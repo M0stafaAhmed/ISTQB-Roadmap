@@ -1,0 +1,47 @@
+{
+  "framework": "astro",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "redirects": [
+    {
+      "source": "/ISTQB.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/Chapter_1_exam.html",
+      "destination": "/assessment/ch1/",
+      "permanent": false
+    },
+    {
+      "source": "/Chapter_2_exam.html",
+      "destination": "/assessment/ch2/",
+      "permanent": false
+    },
+    {
+      "source": "/Chapter_3_Exam.html",
+      "destination": "/assessment/ch3/",
+      "permanent": false
+    },
+    {
+      "source": "/Chapter_4_Exam.html",
+      "destination": "/assessment/ch4/",
+      "permanent": false
+    },
+    {
+      "source": "/Chapter_5_Exam.html",
+      "destination": "/assessment/ch5/",
+      "permanent": false
+    },
+    {
+      "source": "/Chapter_6_Exam.html",
+      "destination": "/assessment/ch6/",
+      "permanent": false
+    },
+    {
+      "source": "/Final_Exam.html",
+      "destination": "/assessment/final/",
+      "permanent": false
+    }
+  ]
+}

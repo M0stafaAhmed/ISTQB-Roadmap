@@ -1,0 +1,4 @@
+---
+import Shell from '../layouts/Shell.astro';import bank from '../data/questions.json';
+---
+<Shell title="Practice" section="Practice"><div class="page-intro"><span class="eyebrow">ACTIVE RECALL</span><h1>Chapter practice</h1><p>All 80 original chapter items, with shuffled options where safe, question navigation, feedback and saved attempts. Original answer keys are retained; reviewed overlays are explicitly identified.</p></div><div class="grid">{bank.sets.slice(0,6).map((s,i)=><section class="panel"><span class="chapter-number">0{i+1}</span><h2>{s.title}</h2><p class="muted">{s.questions.length} original questions · untimed</p><a class="primary" href={'/assessment/'+s.id+'/'}>Open practice →</a></section>)}</div><section class="panel" style="margin-top:20px"><h2>Targeted revision</h2><p>Retry questions from your mistake queue after studying the associated lesson.</p><a class="secondary" href="/review/">Open mistake review</a></section></Shell>

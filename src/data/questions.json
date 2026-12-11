@@ -1,0 +1,4224 @@
+{
+  "schema": 1,
+  "baseline": "27a07d00ef2468b8e13855b9671acba0e33c81f9",
+  "sets": [
+    {
+      "id": "ch1",
+      "title": "Fundamentals of Testing",
+      "source": "Chapter_1_exam.html",
+      "sourceSha": "a754655bd84554db7be773e2b7e6dc1e8640b986",
+      "originalKeys": {
+        "q0": "b",
+        "q1": "b",
+        "q2": "b",
+        "q3": "a",
+        "q4": "b",
+        "q5": "b",
+        "q6": "b",
+        "q7": "c",
+        "q8": "b",
+        "q9": "b",
+        "q10": "c",
+        "q11": "c",
+        "q12": "b",
+        "q13": "c",
+        "q14": "a",
+        "q15": "b",
+        "q16": "c",
+        "q17": "a",
+        "q18": "a",
+        "q19": "b",
+        "q20": "b"
+      },
+      "legacyDenominator": 21,
+      "questions": [
+        {
+          "id": "ch1-q1",
+          "sourceId": "q1",
+          "sourceHeading": "0. Why is testing necessary?",
+          "prompt": "Why is testing necessary?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To increase the number of software defects."
+            },
+            {
+              "id": "b",
+              "text": "To reduce the risk of failures and improve software quality."
+            },
+            {
+              "id": "c",
+              "text": "To guarantee that software is free of all defects."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch1-q2",
+          "sourceId": "q2",
+          "sourceHeading": "1. What is testing?",
+          "prompt": "What is testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Testing only verifies software functionality."
+            },
+            {
+              "id": "b",
+              "text": "Testing is a process to find defects and ensure software meets requirements."
+            },
+            {
+              "id": "c",
+              "text": "Testing is the same as debugging."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch1-q3",
+          "sourceId": "q3",
+          "sourceHeading": "2. What is the purpose of testing?",
+          "prompt": "What is the purpose of testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To ensure software has no bugs."
+            },
+            {
+              "id": "b",
+              "text": "To increase confidence in the software by identifying defects."
+            },
+            {
+              "id": "c",
+              "text": "To reduce the number of developers needed."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch1-q4",
+          "sourceId": "q4",
+          "sourceHeading": "3. What is the difference between testing and debugging?",
+          "prompt": "What is the difference between testing and debugging?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Testing identifies defects; debugging fixes them."
+            },
+            {
+              "id": "b",
+              "text": "Testing fixes defects; debugging identifies them."
+            },
+            {
+              "id": "c",
+              "text": "Testing and debugging are the same."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch1-q5",
+          "sourceId": "q5",
+          "sourceHeading": "4. How does a tester's mindset differ from a developer's?",
+          "prompt": "How does a tester's mindset differ from a developer's?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Testers aim to prove the system works."
+            },
+            {
+              "id": "b",
+              "text": "Testers aim to identify defects."
+            },
+            {
+              "id": "c",
+              "text": "Testers aim to write code that is free of errors."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch1-q6",
+          "sourceId": "q6",
+          "sourceHeading": "6. What does the principle \"Defects cluster together\" mean?",
+          "prompt": "What does the principle \"Defects cluster together\" mean?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Defects are evenly distributed across software."
+            },
+            {
+              "id": "b",
+              "text": "Defects often appear in certain parts of the software."
+            },
+            {
+              "id": "c",
+              "text": "Defects can only occur in new features."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch1-q7",
+          "sourceId": "q7",
+          "sourceHeading": "7. What is the first activity in the test process?",
+          "prompt": "What is the first activity in the test process?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Test implementation and execution."
+            },
+            {
+              "id": "b",
+              "text": "Test analysis and design."
+            },
+            {
+              "id": "c",
+              "text": "Test planning and control."
+            }
+          ],
+          "originalKey": "c",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch1-q8",
+          "sourceId": "q8",
+          "sourceHeading": "8. What happens during test closure?",
+          "prompt": "What happens during test closure?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Test cases are designed."
+            },
+            {
+              "id": "b",
+              "text": "Lessons learned are analyzed and test data is archived."
+            },
+            {
+              "id": "c",
+              "text": "Defects are fixed."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch1-q9",
+          "sourceId": "q9",
+          "sourceHeading": "9. Why is the \"Pesticide Paradox\" important?",
+          "prompt": "Why is the \"Pesticide Paradox\" important?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Reusing tests will always find the same defects."
+            },
+            {
+              "id": "b",
+              "text": "Tests should be updated regularly to remain effective."
+            },
+            {
+              "id": "c",
+              "text": "Defects cannot cluster together."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch1-q10",
+          "sourceId": "q10",
+          "sourceHeading": "10. Which testing principle addresses the absence-of-errors fallacy?",
+          "prompt": "Which testing principle addresses the absence-of-errors fallacy?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Testing shows the presence of defects."
+            },
+            {
+              "id": "b",
+              "text": "Testing is context-dependent."
+            },
+            {
+              "id": "c",
+              "text": "Testing cannot guarantee a defect-free system."
+            }
+          ],
+          "originalKey": "c",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch1-q11",
+          "sourceId": "q11",
+          "sourceHeading": "11. Which testing principle helps avoid the pesticide paradox?",
+          "prompt": "Which testing principle helps avoid the pesticide paradox?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Testing depends on context."
+            },
+            {
+              "id": "b",
+              "text": "Defects cluster together."
+            },
+            {
+              "id": "c",
+              "text": "Test cases should be regularly updated."
+            }
+          ],
+          "originalKey": "c",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch1-q12",
+          "sourceId": "q12",
+          "sourceHeading": "12. How does the principle \"Exhaustive testing is impossible\" influence test planning?",
+          "prompt": "How does the principle \"Exhaustive testing is impossible\" influence test planning?",
+          "options": [
+            {
+              "id": "a",
+              "text": "All possible inputs and scenarios must be tested."
+            },
+            {
+              "id": "b",
+              "text": "Test efforts should focus on high-risk areas and priorities."
+            },
+            {
+              "id": "c",
+              "text": "Testing is unnecessary for stable software."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch1-q13",
+          "sourceId": "q13",
+          "sourceHeading": "13. During which phase of the test process do you evaluate exit criteria?",
+          "prompt": "During which phase of the test process do you evaluate exit criteria?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Test planning and control."
+            },
+            {
+              "id": "b",
+              "text": "Test analysis and design."
+            },
+            {
+              "id": "c",
+              "text": "Evaluating exit criteria."
+            }
+          ],
+          "originalKey": "c",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch1-q14",
+          "sourceId": "q14",
+          "sourceHeading": "14. What human factor is crucial in the psychology of testing?",
+          "prompt": "What human factor is crucial in the psychology of testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Maintaining a positive attitude while finding defects."
+            },
+            {
+              "id": "b",
+              "text": "Aiming to prove software is defect-free."
+            },
+            {
+              "id": "c",
+              "text": "Avoiding communication with developers."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch1-q15",
+          "sourceId": "q15",
+          "sourceHeading": "15. In what scenarios is risk-based testing most beneficial?",
+          "prompt": "In what scenarios is risk-based testing most beneficial?",
+          "options": [
+            {
+              "id": "a",
+              "text": "When exhaustive testing is possible."
+            },
+            {
+              "id": "b",
+              "text": "When time and resources are limited."
+            },
+            {
+              "id": "c",
+              "text": "When no defects are expected."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch1-q16",
+          "sourceId": "q16",
+          "sourceHeading": "16. How do testers maintain independence in the test process?",
+          "prompt": "How do testers maintain independence in the test process?",
+          "options": [
+            {
+              "id": "a",
+              "text": "By never communicating with developers."
+            },
+            {
+              "id": "b",
+              "text": "By having a different reporting structure than developers."
+            },
+            {
+              "id": "c",
+              "text": "By working from a user perspective, not a developer's."
+            }
+          ],
+          "originalKey": "c",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch1-q17",
+          "sourceId": "q17",
+          "sourceHeading": "17. Which phase involves defining test conditions and cases?",
+          "prompt": "Which phase involves defining test conditions and cases?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Test analysis and design."
+            },
+            {
+              "id": "b",
+              "text": "Test planning and control."
+            },
+            {
+              "id": "c",
+              "text": "Test closure."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch1-q18",
+          "sourceId": "q18",
+          "sourceHeading": "18. How does the absence-of-errors fallacy mislead test efforts?",
+          "prompt": "How does the absence-of-errors fallacy mislead test efforts?",
+          "options": [
+            {
+              "id": "a",
+              "text": "By assuming that defect-free software meets user requirements."
+            },
+            {
+              "id": "b",
+              "text": "By suggesting testing is not needed for stable software."
+            },
+            {
+              "id": "c",
+              "text": "By focusing on minor issues instead of critical risks."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch1-q19",
+          "sourceId": "q19",
+          "sourceHeading": "19. What activity should testers perform during test closure?",
+          "prompt": "What activity should testers perform during test closure?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Design new test cases."
+            },
+            {
+              "id": "b",
+              "text": "Reflect on lessons learned and archive testware."
+            },
+            {
+              "id": "c",
+              "text": "Retest all open defects."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch1-q20",
+          "sourceId": "q20",
+          "sourceHeading": "20. Which principle is applied when prioritizing tests based on customer expectations?",
+          "prompt": "Which principle is applied when prioritizing tests based on customer expectations?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Testing shows the presence of defects."
+            },
+            {
+              "id": "b",
+              "text": "Testing is context-dependent."
+            },
+            {
+              "id": "c",
+              "text": "Testing must be exhaustive."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        }
+      ]
+    },
+    {
+      "id": "ch2",
+      "title": "Testing Throughout the SDLC",
+      "source": "Chapter_2_exam.html",
+      "sourceSha": "1df384a819a9d2f5e25ca0043d3b246a92a592cb",
+      "originalKeys": {
+        "q1": "b",
+        "q2": "b",
+        "q3": "b",
+        "q4": "b",
+        "q5": "b",
+        "q6": "b",
+        "q7": "b",
+        "q8": "b",
+        "q9": "c",
+        "q10": "b",
+        "q11": "b",
+        "q12": "b",
+        "q13": "c",
+        "q14": "a",
+        "q15": "a",
+        "q16": "a",
+        "q17": "b",
+        "q18": "b",
+        "q19": "b",
+        "q20": "a"
+      },
+      "legacyDenominator": 20,
+      "questions": [
+        {
+          "id": "ch2-q1",
+          "sourceId": "q1",
+          "sourceHeading": "1. What is the main focus of unit testing?",
+          "prompt": "What is the main focus of unit testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Testing the interactions between components."
+            },
+            {
+              "id": "b",
+              "text": "Testing the smallest pieces of code, like functions or methods."
+            },
+            {
+              "id": "c",
+              "text": "Ensuring the software meets business requirements."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch2-q2",
+          "sourceId": "q2",
+          "sourceHeading": "2. In the V-model, when are system tests typically performed?",
+          "prompt": "In the V-model, when are system tests typically performed?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Before integration testing."
+            },
+            {
+              "id": "b",
+              "text": "After integration testing."
+            },
+            {
+              "id": "c",
+              "text": "After acceptance testing."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch2-q3",
+          "sourceId": "q3",
+          "sourceHeading": "3. Which development model emphasizes rapid delivery of small, functional parts of a system?",
+          "prompt": "Which development model emphasizes rapid delivery of small, functional parts of a system?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Waterfall model."
+            },
+            {
+              "id": "b",
+              "text": "Incremental model."
+            },
+            {
+              "id": "c",
+              "text": "V-model."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch2-q4",
+          "sourceId": "q4",
+          "sourceHeading": "4. What type of testing focuses on system performance and scalability?",
+          "prompt": "What type of testing focuses on system performance and scalability?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Functional testing."
+            },
+            {
+              "id": "b",
+              "text": "Non-functional testing."
+            },
+            {
+              "id": "c",
+              "text": "Structural testing."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch2-q5",
+          "sourceId": "q5",
+          "sourceHeading": "5. What is regression testing?",
+          "prompt": "What is regression testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Testing new functionality only."
+            },
+            {
+              "id": "b",
+              "text": "Testing to ensure changes have not caused unintended defects."
+            },
+            {
+              "id": "c",
+              "text": "Testing system integration."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch2-q6",
+          "sourceId": "q6",
+          "sourceHeading": "6. What is the main goal of acceptance testing?",
+          "prompt": "What is the main goal of acceptance testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To test software's integration with other systems."
+            },
+            {
+              "id": "b",
+              "text": "To validate that the software meets business or user requirements."
+            },
+            {
+              "id": "c",
+              "text": "To identify defects in individual units of code."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch2-q7",
+          "sourceId": "q7",
+          "sourceHeading": "7. Which SDLC model is most suitable for projects with unclear requirements?",
+          "prompt": "Which SDLC model is most suitable for projects with unclear requirements?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Waterfall model."
+            },
+            {
+              "id": "b",
+              "text": "Agile model."
+            },
+            {
+              "id": "c",
+              "text": "V-model."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch2-q8",
+          "sourceId": "q8",
+          "sourceHeading": "8. In integration testing, what is the goal?",
+          "prompt": "In integration testing, what is the goal?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To test individual components of the software."
+            },
+            {
+              "id": "b",
+              "text": "To ensure components or systems interact correctly."
+            },
+            {
+              "id": "c",
+              "text": "To ensure the system meets user needs."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch2-q9",
+          "sourceId": "q9",
+          "sourceHeading": "9. When is maintenance testing required?",
+          "prompt": "When is maintenance testing required?",
+          "options": [
+            {
+              "id": "a",
+              "text": "When migrating software to a new environment."
+            },
+            {
+              "id": "b",
+              "text": "When new features are being added to the system."
+            },
+            {
+              "id": "c",
+              "text": "In both situations above."
+            }
+          ],
+          "originalKey": "c",
+          "shuffleSafe": false
+        },
+        {
+          "id": "ch2-q10",
+          "sourceId": "q10",
+          "sourceHeading": "10. Which type of testing is usually conducted by end-users?",
+          "prompt": "Which type of testing is usually conducted by end-users?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Unit testing."
+            },
+            {
+              "id": "b",
+              "text": "Acceptance testing."
+            },
+            {
+              "id": "c",
+              "text": "Integration testing."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch2-q11",
+          "sourceId": "q11",
+          "sourceHeading": "11. What is the primary goal of integration testing?",
+          "prompt": "What is the primary goal of integration testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To test the smallest units of code individually."
+            },
+            {
+              "id": "b",
+              "text": "To verify interactions between integrated components."
+            },
+            {
+              "id": "c",
+              "text": "To confirm the system meets customer expectations."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch2-q12",
+          "sourceId": "q12",
+          "sourceHeading": "12. Which of the following best describes Agile testing?",
+          "prompt": "Which of the following best describes Agile testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Testing performed after development is completed."
+            },
+            {
+              "id": "b",
+              "text": "Testing performed continuously during development iterations."
+            },
+            {
+              "id": "c",
+              "text": "Testing performed only on new features."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch2-q13",
+          "sourceId": "q13",
+          "sourceHeading": "13. In which test level is system functionality verified as a whole?",
+          "prompt": "In which test level is system functionality verified as a whole?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Unit testing."
+            },
+            {
+              "id": "b",
+              "text": "Integration testing."
+            },
+            {
+              "id": "c",
+              "text": "System testing."
+            }
+          ],
+          "originalKey": "c",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch2-q14",
+          "sourceId": "q14",
+          "sourceHeading": "14. What is one key difference between structural and functional testing?",
+          "prompt": "What is one key difference between structural and functional testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Structural testing evaluates code internals; functional testing evaluates behavior."
+            },
+            {
+              "id": "b",
+              "text": "Functional testing is done first, and structural testing follows."
+            },
+            {
+              "id": "c",
+              "text": "Structural testing is non-essential in modern systems."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch2-q15",
+          "sourceId": "q15",
+          "sourceHeading": "15. Why is regression testing critical in maintenance testing?",
+          "prompt": "Why is regression testing critical in maintenance testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It ensures that no new defects are introduced during maintenance."
+            },
+            {
+              "id": "b",
+              "text": "It verifies non-functional qualities like usability and security."
+            },
+            {
+              "id": "c",
+              "text": "It replaces other test types during system upgrades."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch2-q16",
+          "sourceId": "q16",
+          "sourceHeading": "16. What is the key benefit of early testing in the V-model?",
+          "prompt": "What is the key benefit of early testing in the V-model?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It reduces overall costs by catching defects earlier."
+            },
+            {
+              "id": "b",
+              "text": "It eliminates the need for integration testing."
+            },
+            {
+              "id": "c",
+              "text": "It speeds up the development process by skipping unit tests."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch2-q17",
+          "sourceId": "q17",
+          "sourceHeading": "17. Which type of testing is designed to uncover defects in internal program structure?",
+          "prompt": "Which type of testing is designed to uncover defects in internal program structure?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Functional testing."
+            },
+            {
+              "id": "b",
+              "text": "Structural testing."
+            },
+            {
+              "id": "c",
+              "text": "Acceptance testing."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch2-q18",
+          "sourceId": "q18",
+          "sourceHeading": "18. In iterative development, how are testing activities typically conducted?",
+          "prompt": "In iterative development, how are testing activities typically conducted?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Testing is conducted at the end of all iterations."
+            },
+            {
+              "id": "b",
+              "text": "Testing is integrated within each iteration."
+            },
+            {
+              "id": "c",
+              "text": "Testing is only conducted for new features."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch2-q19",
+          "sourceId": "q19",
+          "sourceHeading": "19. In Agile development, who is typically responsible for testing?",
+          "prompt": "In Agile development, who is typically responsible for testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Only dedicated testers."
+            },
+            {
+              "id": "b",
+              "text": "Both developers and testers collaboratively."
+            },
+            {
+              "id": "c",
+              "text": "Only the product owner."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch2-q20",
+          "sourceId": "q20",
+          "sourceHeading": "20. Which of the following is a key difference between functional and non-functional testing?",
+          "prompt": "Which of the following is a key difference between functional and non-functional testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Functional testing verifies features, while non-functional testing evaluates qualities like performance and usability."
+            },
+            {
+              "id": "b",
+              "text": "Non-functional testing is only performed during maintenance."
+            },
+            {
+              "id": "c",
+              "text": "Functional testing focuses on performance metrics."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        }
+      ]
+    },
+    {
+      "id": "ch3",
+      "title": "Static Testing",
+      "source": "Chapter_3_Exam.html",
+      "sourceSha": "ad53c17cd8e2bd3576f50b8907c86ce863be779c",
+      "originalKeys": {
+        "q1": "b",
+        "q2": "a",
+        "q3": "b",
+        "q4": "c",
+        "q5": "a",
+        "q6": "a",
+        "q7": "a",
+        "q8": "a",
+        "q9": "a",
+        "q10": "a"
+      },
+      "legacyDenominator": 10,
+      "questions": [
+        {
+          "id": "ch3-q1",
+          "sourceId": "q1",
+          "sourceHeading": "1. What is static testing?",
+          "prompt": "What is static testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Testing where code is executed."
+            },
+            {
+              "id": "b",
+              "text": "Testing that does not involve execution."
+            },
+            {
+              "id": "c",
+              "text": "Performance testing under high load."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch3-q2",
+          "sourceId": "q2",
+          "sourceHeading": "2. Which is a key benefit of static testing?",
+          "prompt": "Which is a key benefit of static testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Finds defects early and saves costs."
+            },
+            {
+              "id": "b",
+              "text": "Eliminates all defects completely."
+            },
+            {
+              "id": "c",
+              "text": "Ensures the system runs faster."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch3-q3",
+          "sourceId": "q3",
+          "sourceHeading": "3. What is an example of static testing?",
+          "prompt": "What is an example of static testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Running test cases on a web application."
+            },
+            {
+              "id": "b",
+              "text": "Code reviews and walkthroughs."
+            },
+            {
+              "id": "c",
+              "text": "Executing performance tests."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch3-q4",
+          "sourceId": "q4",
+          "sourceHeading": "4. Which static testing method is the **least formal**?",
+          "prompt": "Which static testing method is the **least formal**?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Inspection"
+            },
+            {
+              "id": "b",
+              "text": "Walkthrough"
+            },
+            {
+              "id": "c",
+              "text": "Informal Review"
+            }
+          ],
+          "originalKey": "c",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch3-q5",
+          "sourceId": "q5",
+          "sourceHeading": "5. What is the main purpose of a walkthrough?",
+          "prompt": "What is the main purpose of a walkthrough?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The author explains their work and gets feedback."
+            },
+            {
+              "id": "b",
+              "text": "A strict formal review process."
+            },
+            {
+              "id": "c",
+              "text": "A performance test of an application."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch3-q6",
+          "sourceId": "q6",
+          "sourceHeading": "6. What distinguishes an inspection from a technical review?",
+          "prompt": "What distinguishes an inspection from a technical review?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Inspections are more formal and follow strict rules."
+            },
+            {
+              "id": "b",
+              "text": "Technical reviews are used for contract approvals."
+            },
+            {
+              "id": "c",
+              "text": "There is no difference between them."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch3-q7",
+          "sourceId": "q7",
+          "sourceHeading": "7. Which tool is commonly used for static analysis?",
+          "prompt": "Which tool is commonly used for static analysis?",
+          "options": [
+            {
+              "id": "a",
+              "text": "SonarQube"
+            },
+            {
+              "id": "b",
+              "text": "Selenium"
+            },
+            {
+              "id": "c",
+              "text": "JUnit"
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch3-q8",
+          "sourceId": "q8",
+          "sourceHeading": "8. What is a key drawback of static testing?",
+          "prompt": "What is a key drawback of static testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It cannot find runtime errors."
+            },
+            {
+              "id": "b",
+              "text": "It is more expensive than dynamic testing."
+            },
+            {
+              "id": "c",
+              "text": "It delays software development."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch3-q9",
+          "sourceId": "q9",
+          "sourceHeading": "9. What is the focus of a technical review?",
+          "prompt": "What is the focus of a technical review?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Ensuring industry standards and correctness."
+            },
+            {
+              "id": "b",
+              "text": "Finding minor typos."
+            },
+            {
+              "id": "c",
+              "text": "Testing system performance."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch3-q10",
+          "sourceId": "q10",
+          "sourceHeading": "10. What is static analysis best suited for?",
+          "prompt": "What is static analysis best suited for?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Finding syntax errors, security issues, and code complexity."
+            },
+            {
+              "id": "b",
+              "text": "Simulating high traffic on a server."
+            },
+            {
+              "id": "c",
+              "text": "Executing test scripts automatically."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        }
+      ]
+    },
+    {
+      "id": "ch4",
+      "title": "Test Analysis and Design",
+      "source": "Chapter_4_Exam.html",
+      "sourceSha": "1ec6a01ba9096cddb204d879ce05ee560c4d338e",
+      "originalKeys": {
+        "q1": "b",
+        "q2": "b",
+        "q3": "b",
+        "q4": "c",
+        "q5": "a",
+        "q6": "a",
+        "q7": "a",
+        "q8": "b",
+        "q9": "a",
+        "q10": "b"
+      },
+      "legacyDenominator": 10,
+      "questions": [
+        {
+          "id": "ch4-q1",
+          "sourceId": "q1",
+          "sourceHeading": "1. What is the main goal of test design techniques?",
+          "prompt": "What is the main goal of test design techniques?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To randomly execute tests."
+            },
+            {
+              "id": "b",
+              "text": "To create structured and efficient test cases."
+            },
+            {
+              "id": "c",
+              "text": "To eliminate all defects before execution."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch4-q2",
+          "sourceId": "q2",
+          "sourceHeading": "2. What does equivalence partitioning (EP) help achieve?",
+          "prompt": "What does equivalence partitioning (EP) help achieve?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It tests every possible input value."
+            },
+            {
+              "id": "b",
+              "text": "It divides input data into groups that should behave the same."
+            },
+            {
+              "id": "c",
+              "text": "It ensures all paths in code are executed."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch4-q3",
+          "sourceId": "q3",
+          "sourceHeading": "3. Which technique is best for testing boundary values?",
+          "prompt": "Which technique is best for testing boundary values?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Decision Table Testing"
+            },
+            {
+              "id": "b",
+              "text": "Boundary Value Analysis"
+            },
+            {
+              "id": "c",
+              "text": "Exploratory Testing"
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch4-q4",
+          "sourceId": "q4",
+          "sourceHeading": "4. How many partitions are needed for a range 1-100 in equivalence partitioning?",
+          "prompt": "How many partitions are needed for a range 1-100 in equivalence partitioning?",
+          "options": [
+            {
+              "id": "a",
+              "text": "1"
+            },
+            {
+              "id": "b",
+              "text": "2"
+            },
+            {
+              "id": "c",
+              "text": "3"
+            }
+          ],
+          "originalKey": "c",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch4-q5",
+          "sourceId": "q5",
+          "sourceHeading": "5. What is the primary use of decision table testing?",
+          "prompt": "What is the primary use of decision table testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To test rules with multiple conditions."
+            },
+            {
+              "id": "b",
+              "text": "To execute every statement in code."
+            },
+            {
+              "id": "c",
+              "text": "To explore application functionality without planning."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch4-q6",
+          "sourceId": "q6",
+          "sourceHeading": "6. What technique is used to test how a system transitions between different states?",
+          "prompt": "What technique is used to test how a system transitions between different states?",
+          "options": [
+            {
+              "id": "a",
+              "text": "State Transition Testing"
+            },
+            {
+              "id": "b",
+              "text": "Boundary Value Analysis"
+            },
+            {
+              "id": "c",
+              "text": "Statement Coverage"
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch4-q7",
+          "sourceId": "q7",
+          "sourceHeading": "7. What is statement coverage in white-box testing?",
+          "prompt": "What is statement coverage in white-box testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Ensuring every line of code executes at least once."
+            },
+            {
+              "id": "b",
+              "text": "Ensuring all possible branches are tested."
+            },
+            {
+              "id": "c",
+              "text": "Testing only positive scenarios."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch4-q8",
+          "sourceId": "q8",
+          "sourceHeading": "8. Which technique best applies to testing an ATM that locks after 3 incorrect PIN attempts?",
+          "prompt": "Which technique best applies to testing an ATM that locks after 3 incorrect PIN attempts?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Equivalence Partitioning"
+            },
+            {
+              "id": "b",
+              "text": "State Transition Testing"
+            },
+            {
+              "id": "c",
+              "text": "Error Guessing"
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch4-q9",
+          "sourceId": "q9",
+          "sourceHeading": "9. What is error guessing based on?",
+          "prompt": "What is error guessing based on?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Tester's intuition and experience."
+            },
+            {
+              "id": "b",
+              "text": "A strict step-by-step test process."
+            },
+            {
+              "id": "c",
+              "text": "Executing all possible test paths."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch4-q10",
+          "sourceId": "q10",
+          "sourceHeading": "10. What is the best technique for uncovering unexpected defects without a test plan?",
+          "prompt": "What is the best technique for uncovering unexpected defects without a test plan?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Equivalence Partitioning"
+            },
+            {
+              "id": "b",
+              "text": "Exploratory Testing"
+            },
+            {
+              "id": "c",
+              "text": "Decision Table Testing"
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        }
+      ]
+    },
+    {
+      "id": "ch5",
+      "title": "Managing Test Activities",
+      "source": "Chapter_5_Exam.html",
+      "sourceSha": "113e2d3c7c60ab355c1dfc4b355f9e54f9488b44",
+      "originalKeys": {
+        "q1": "b",
+        "q2": "b",
+        "q3": "a",
+        "q4": "b",
+        "q5": "a",
+        "q6": "a",
+        "q7": "a",
+        "q8": "b",
+        "q9": "b",
+        "q10": "a"
+      },
+      "legacyDenominator": 10,
+      "questions": [
+        {
+          "id": "ch5-q1",
+          "sourceId": "q1",
+          "sourceHeading": "1. What is the main goal of test management?",
+          "prompt": "What is the main goal of test management?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To randomly execute tests."
+            },
+            {
+              "id": "b",
+              "text": "To plan, track, and control testing activities."
+            },
+            {
+              "id": "c",
+              "text": "To eliminate all defects before execution."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch5-q2",
+          "sourceId": "q2",
+          "sourceHeading": "2. Who is responsible for assigning test resources and tracking progress?",
+          "prompt": "Who is responsible for assigning test resources and tracking progress?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Test Analyst"
+            },
+            {
+              "id": "b",
+              "text": "Test Manager"
+            },
+            {
+              "id": "c",
+              "text": "Developer"
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch5-q3",
+          "sourceId": "q3",
+          "sourceHeading": "3. What is the purpose of test planning?",
+          "prompt": "What is the purpose of test planning?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To determine what to test, how, and when."
+            },
+            {
+              "id": "b",
+              "text": "To execute all test cases immediately."
+            },
+            {
+              "id": "c",
+              "text": "To create defects for developers to fix."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch5-q4",
+          "sourceId": "q4",
+          "sourceHeading": "4. What does test estimation help determine?",
+          "prompt": "What does test estimation help determine?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The number of defects in a project."
+            },
+            {
+              "id": "b",
+              "text": "How much time and effort testing will take."
+            },
+            {
+              "id": "c",
+              "text": "The best programming language for development."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch5-q5",
+          "sourceId": "q5",
+          "sourceHeading": "5. What is the purpose of test monitoring?",
+          "prompt": "What is the purpose of test monitoring?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To check test progress and report defects."
+            },
+            {
+              "id": "b",
+              "text": "To design new test cases."
+            },
+            {
+              "id": "c",
+              "text": "To execute exploratory testing."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch5-q6",
+          "sourceId": "q6",
+          "sourceHeading": "6. What is test control?",
+          "prompt": "What is test control?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Taking actions when testing is not going as planned."
+            },
+            {
+              "id": "b",
+              "text": "Writing automation scripts for regression testing."
+            },
+            {
+              "id": "c",
+              "text": "Skipping test cases to meet deadlines."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch5-q7",
+          "sourceId": "q7",
+          "sourceHeading": "7. What is the role of configuration management in testing?",
+          "prompt": "What is the role of configuration management in testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Ensuring test artifacts are versioned and controlled."
+            },
+            {
+              "id": "b",
+              "text": "Automating test execution."
+            },
+            {
+              "id": "c",
+              "text": "Testing security vulnerabilities."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch5-q8",
+          "sourceId": "q8",
+          "sourceHeading": "8. Why is risk-based testing useful?",
+          "prompt": "Why is risk-based testing useful?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It ensures that all test cases are executed equally."
+            },
+            {
+              "id": "b",
+              "text": "It prioritizes testing efforts based on impact and likelihood."
+            },
+            {
+              "id": "c",
+              "text": "It focuses only on non-functional testing."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch5-q9",
+          "sourceId": "q9",
+          "sourceHeading": "9. What is a product risk in testing?",
+          "prompt": "What is a product risk in testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A risk that affects the testing environment."
+            },
+            {
+              "id": "b",
+              "text": "A risk related to software defects or failures."
+            },
+            {
+              "id": "c",
+              "text": "A risk that affects project budget."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch5-q10",
+          "sourceId": "q10",
+          "sourceHeading": "10. What is a project risk in testing?",
+          "prompt": "What is a project risk in testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A risk that affects the development of a product."
+            },
+            {
+              "id": "b",
+              "text": "A risk that causes security vulnerabilities."
+            },
+            {
+              "id": "c",
+              "text": "A risk caused by poor automation coverage."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        }
+      ]
+    },
+    {
+      "id": "ch6",
+      "title": "Test Tools",
+      "source": "Chapter_6_Exam.html",
+      "sourceSha": "12b40ea50d17d5e114dec1e1546dcdce8d69ab24",
+      "originalKeys": {
+        "q1": "b",
+        "q2": "a",
+        "q3": "b",
+        "q4": "b",
+        "q5": "b",
+        "q6": "a",
+        "q7": "a",
+        "q8": "b",
+        "q9": "a",
+        "q10": "a"
+      },
+      "legacyDenominator": 10,
+      "questions": [
+        {
+          "id": "ch6-q1",
+          "sourceId": "q1",
+          "sourceHeading": "1. What is the primary benefit of using testing tools?",
+          "prompt": "What is the primary benefit of using testing tools?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To increase manual testing efforts."
+            },
+            {
+              "id": "b",
+              "text": "To improve efficiency, reduce errors, and save time."
+            },
+            {
+              "id": "c",
+              "text": "To replace developers with AI."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch6-q2",
+          "sourceId": "q2",
+          "sourceHeading": "2. What is a test management tool used for?",
+          "prompt": "What is a test management tool used for?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Tracking test cases, execution, and defect management."
+            },
+            {
+              "id": "b",
+              "text": "Executing automated test scripts."
+            },
+            {
+              "id": "c",
+              "text": "Monitoring application performance under load."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch6-q3",
+          "sourceId": "q3",
+          "sourceHeading": "3. Which of the following is an example of a static testing tool?",
+          "prompt": "Which of the following is an example of a static testing tool?",
+          "options": [
+            {
+              "id": "a",
+              "text": "JUnit"
+            },
+            {
+              "id": "b",
+              "text": "SonarQube"
+            },
+            {
+              "id": "c",
+              "text": "JMeter"
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch6-q4",
+          "sourceId": "q4",
+          "sourceHeading": "4. What type of tool is Selenium?",
+          "prompt": "What type of tool is Selenium?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Test Management"
+            },
+            {
+              "id": "b",
+              "text": "Automation Testing"
+            },
+            {
+              "id": "c",
+              "text": "Security Testing"
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch6-q5",
+          "sourceId": "q5",
+          "sourceHeading": "5. What is a key benefit of test automation?",
+          "prompt": "What is a key benefit of test automation?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It eliminates the need for manual testing completely."
+            },
+            {
+              "id": "b",
+              "text": "It speeds up test execution and ensures repeatability."
+            },
+            {
+              "id": "c",
+              "text": "It increases the number of defects in software."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch6-q6",
+          "sourceId": "q6",
+          "sourceHeading": "6. What is the main challenge in implementing test automation?",
+          "prompt": "What is the main challenge in implementing test automation?",
+          "options": [
+            {
+              "id": "a",
+              "text": "High initial setup cost and maintenance effort."
+            },
+            {
+              "id": "b",
+              "text": "Test automation works without human intervention forever."
+            },
+            {
+              "id": "c",
+              "text": "Automation is only needed for functional testing."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch6-q7",
+          "sourceId": "q7",
+          "sourceHeading": "7. What is a performance testing tool used for?",
+          "prompt": "What is a performance testing tool used for?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To measure application speed, scalability, and reliability."
+            },
+            {
+              "id": "b",
+              "text": "To track test cases and manage defects."
+            },
+            {
+              "id": "c",
+              "text": "To check code structure and style."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch6-q8",
+          "sourceId": "q8",
+          "sourceHeading": "8. What is the first step in introducing a new testing tool into an organization?",
+          "prompt": "What is the first step in introducing a new testing tool into an organization?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Purchasing the tool immediately."
+            },
+            {
+              "id": "b",
+              "text": "Analyzing needs and defining objectives."
+            },
+            {
+              "id": "c",
+              "text": "Forcing all testers to use the tool immediately."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch6-q9",
+          "sourceId": "q9",
+          "sourceHeading": "9. Why can’t 100% of tests be automated?",
+          "prompt": "Why can’t 100% of tests be automated?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Some tests require human judgment, like usability testing."
+            },
+            {
+              "id": "b",
+              "text": "Automation tools never work."
+            },
+            {
+              "id": "c",
+              "text": "Automated tests do not execute fast."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "ch6-q10",
+          "sourceId": "q10",
+          "sourceHeading": "10. What is a security testing tool used for?",
+          "prompt": "What is a security testing tool used for?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To identify vulnerabilities in software applications."
+            },
+            {
+              "id": "b",
+              "text": "To measure page load times."
+            },
+            {
+              "id": "c",
+              "text": "To organize test reports."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        }
+      ]
+    },
+    {
+      "id": "final",
+      "title": "Extended practice exam",
+      "source": "Final_Exam.html",
+      "sourceSha": "76bc3519b9e10f1217e9b6a72f66c17724a2a6f4",
+      "originalKeys": {
+        "q1": "b",
+        "q2": "a",
+        "q3": "a",
+        "q4": "b",
+        "q5": "b",
+        "q6": "a",
+        "q7": "a",
+        "q8": "a",
+        "q9": "b",
+        "q10": "a",
+        "q11": "b",
+        "q12": "a",
+        "q13": "a",
+        "q14": "b",
+        "q15": "b",
+        "q16": "b",
+        "q17": "a",
+        "q18": "a",
+        "q19": "b",
+        "q20": "a",
+        "q21": "b",
+        "q22": "a",
+        "q23": "b",
+        "q24": "a",
+        "q25": "b",
+        "q26": "a",
+        "q27": "a",
+        "q28": "b",
+        "q29": "a",
+        "q30": "a",
+        "q31": "b",
+        "q32": "b",
+        "q33": "a",
+        "q34": "a",
+        "q35": "a",
+        "q36": "a",
+        "q37": "a",
+        "q38": "a",
+        "q39": "a",
+        "q40": "a",
+        "q41": "a",
+        "q42": "b",
+        "q43": "a",
+        "q44": "a",
+        "q45": "a",
+        "q46": "a",
+        "q47": "a",
+        "q48": "a",
+        "q49": "a",
+        "q50": "a",
+        "q51": "a",
+        "q52": "a",
+        "q53": "a",
+        "q54": "a",
+        "q55": "a",
+        "q56": "a",
+        "q57": "a",
+        "q58": "a",
+        "q59": "a",
+        "q60": "a",
+        "q61": "a",
+        "q62": "b",
+        "q63": "a",
+        "q64": "a",
+        "q65": "b",
+        "q66": "a",
+        "q67": "a",
+        "q68": "a",
+        "q69": "a",
+        "q70": "a",
+        "q71": "a",
+        "q72": "a",
+        "q73": "a",
+        "q74": "a",
+        "q75": "a",
+        "q76": "a",
+        "q77": "a",
+        "q78": "a",
+        "q79": "a",
+        "q80": "a",
+        "q81": "a",
+        "q82": "a",
+        "q83": "a",
+        "q84": "a",
+        "q85": "a",
+        "q86": "a",
+        "q87": "a",
+        "q88": "a",
+        "q89": "a",
+        "q90": "a",
+        "q91": "a",
+        "q92": "a",
+        "q93": "a",
+        "q94": "a",
+        "q95": "a",
+        "q96": "a",
+        "q97": "a",
+        "q98": "a",
+        "q99": "a",
+        "q100": "a"
+      },
+      "legacyDenominator": 100,
+      "questions": [
+        {
+          "id": "final-q1",
+          "sourceId": "q1",
+          "sourceHeading": "1. What is the primary goal of software testing?",
+          "prompt": "What is the primary goal of software testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To prove that software is defect-free."
+            },
+            {
+              "id": "b",
+              "text": "To find defects and improve quality."
+            },
+            {
+              "id": "c",
+              "text": "To speed up software development."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q2",
+          "sourceId": "q2",
+          "sourceHeading": "2. What is the difference between validation and verification?",
+          "prompt": "What is the difference between validation and verification?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Validation ensures the product meets user needs; verification ensures it meets specifications."
+            },
+            {
+              "id": "b",
+              "text": "Verification is done by users; validation is done by developers."
+            },
+            {
+              "id": "c",
+              "text": "There is no difference."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q3",
+          "sourceId": "q3",
+          "sourceHeading": "3. When should testing activities start in the software development lifecycle?",
+          "prompt": "When should testing activities start in the software development lifecycle?",
+          "options": [
+            {
+              "id": "a",
+              "text": "As early as possible."
+            },
+            {
+              "id": "b",
+              "text": "After coding is completed."
+            },
+            {
+              "id": "c",
+              "text": "Only during system testing."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q4",
+          "sourceId": "q4",
+          "sourceHeading": "4. Which of the following is a principle of testing?",
+          "prompt": "Which of the following is a principle of testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Exhaustive testing is possible."
+            },
+            {
+              "id": "b",
+              "text": "Testing shows the presence of defects."
+            },
+            {
+              "id": "c",
+              "text": "More testing always means better quality."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q5",
+          "sourceId": "q5",
+          "sourceHeading": "5. What is a key advantage of early testing?",
+          "prompt": "What is a key advantage of early testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It is more expensive but prevents bugs."
+            },
+            {
+              "id": "b",
+              "text": "It helps detect defects early and reduces costs."
+            },
+            {
+              "id": "c",
+              "text": "It eliminates all bugs."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q6",
+          "sourceId": "q6",
+          "sourceHeading": "6. What is regression testing?",
+          "prompt": "What is regression testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Testing done after bug fixes to ensure no new issues arise."
+            },
+            {
+              "id": "b",
+              "text": "Testing done only in the final phase of development."
+            },
+            {
+              "id": "c",
+              "text": "Testing performed by developers only."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q7",
+          "sourceId": "q7",
+          "sourceHeading": "7. What is the main goal of acceptance testing?",
+          "prompt": "What is the main goal of acceptance testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To validate that the software meets business requirements."
+            },
+            {
+              "id": "b",
+              "text": "To check for security vulnerabilities."
+            },
+            {
+              "id": "c",
+              "text": "To ensure code is properly written."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q8",
+          "sourceId": "q8",
+          "sourceHeading": "8. What is the pesticide paradox in testing?",
+          "prompt": "What is the pesticide paradox in testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The same test cases eventually stop finding new defects."
+            },
+            {
+              "id": "b",
+              "text": "All bugs can be eliminated with enough testing."
+            },
+            {
+              "id": "c",
+              "text": "Only developers can perform good testing."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q9",
+          "sourceId": "q9",
+          "sourceHeading": "9. What is the primary purpose of debugging?",
+          "prompt": "What is the primary purpose of debugging?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To test software."
+            },
+            {
+              "id": "b",
+              "text": "To find and fix defects in code."
+            },
+            {
+              "id": "c",
+              "text": "To execute test cases."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q10",
+          "sourceId": "q10",
+          "sourceHeading": "10. Why is exhaustive testing impractical?",
+          "prompt": "Why is exhaustive testing impractical?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It is too expensive and time-consuming."
+            },
+            {
+              "id": "b",
+              "text": "It does not find all defects."
+            },
+            {
+              "id": "c",
+              "text": "It is unnecessary for critical systems."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q11",
+          "sourceId": "q11",
+          "sourceHeading": "11. What is the primary purpose of unit testing?",
+          "prompt": "What is the primary purpose of unit testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To test how different components interact."
+            },
+            {
+              "id": "b",
+              "text": "To verify individual components in isolation."
+            },
+            {
+              "id": "c",
+              "text": "To validate user requirements."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q12",
+          "sourceId": "q12",
+          "sourceHeading": "12. What is the main focus of integration testing?",
+          "prompt": "What is the main focus of integration testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Checking the correct interaction between integrated components."
+            },
+            {
+              "id": "b",
+              "text": "Ensuring the entire system meets user requirements."
+            },
+            {
+              "id": "c",
+              "text": "Validating the source code structure."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q13",
+          "sourceId": "q13",
+          "sourceHeading": "13. What type of testing ensures that a system meets business needs?",
+          "prompt": "What type of testing ensures that a system meets business needs?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Acceptance Testing"
+            },
+            {
+              "id": "b",
+              "text": "System Testing"
+            },
+            {
+              "id": "c",
+              "text": "Unit Testing"
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q14",
+          "sourceId": "q14",
+          "sourceHeading": "14. Which test level is typically performed by end users?",
+          "prompt": "Which test level is typically performed by end users?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Integration Testing"
+            },
+            {
+              "id": "b",
+              "text": "Acceptance Testing"
+            },
+            {
+              "id": "c",
+              "text": "Unit Testing"
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q15",
+          "sourceId": "q15",
+          "sourceHeading": "15. What is the primary goal of system testing?",
+          "prompt": "What is the primary goal of system testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To test individual modules of the system."
+            },
+            {
+              "id": "b",
+              "text": "To verify that the entire system functions as expected."
+            },
+            {
+              "id": "c",
+              "text": "To check the correctness of a single function."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q16",
+          "sourceId": "q16",
+          "sourceHeading": "16. What is the main focus of maintenance testing?",
+          "prompt": "What is the main focus of maintenance testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Testing new features only."
+            },
+            {
+              "id": "b",
+              "text": "Ensuring that existing features still work after changes."
+            },
+            {
+              "id": "c",
+              "text": "Finding as many defects as possible."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q17",
+          "sourceId": "q17",
+          "sourceHeading": "17. What is regression testing?",
+          "prompt": "What is regression testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Testing done after changes to ensure no new defects were introduced."
+            },
+            {
+              "id": "b",
+              "text": "Testing done before the first release."
+            },
+            {
+              "id": "c",
+              "text": "Testing that only focuses on performance."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q18",
+          "sourceId": "q18",
+          "sourceHeading": "18. What is the purpose of smoke testing?",
+          "prompt": "What is the purpose of smoke testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To check if the most critical functionalities of a build work."
+            },
+            {
+              "id": "b",
+              "text": "To perform exhaustive testing."
+            },
+            {
+              "id": "c",
+              "text": "To ensure the software runs on different operating systems."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q19",
+          "sourceId": "q19",
+          "sourceHeading": "19. Which test level typically finds defects in the interaction between integrated components?",
+          "prompt": "Which test level typically finds defects in the interaction between integrated components?",
+          "options": [
+            {
+              "id": "a",
+              "text": "System Testing"
+            },
+            {
+              "id": "b",
+              "text": "Integration Testing"
+            },
+            {
+              "id": "c",
+              "text": "Unit Testing"
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q20",
+          "sourceId": "q20",
+          "sourceHeading": "20. When is acceptance testing typically performed?",
+          "prompt": "When is acceptance testing typically performed?",
+          "options": [
+            {
+              "id": "a",
+              "text": "After system testing."
+            },
+            {
+              "id": "b",
+              "text": "Before unit testing."
+            },
+            {
+              "id": "c",
+              "text": "At the start of development."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q21",
+          "sourceId": "q21",
+          "sourceHeading": "21. What is static testing?",
+          "prompt": "What is static testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Testing that involves executing the code."
+            },
+            {
+              "id": "b",
+              "text": "Testing that does not require executing the code."
+            },
+            {
+              "id": "c",
+              "text": "A type of performance testing."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q22",
+          "sourceId": "q22",
+          "sourceHeading": "22. What is a key benefit of static testing?",
+          "prompt": "What is a key benefit of static testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It finds defects early in the development lifecycle."
+            },
+            {
+              "id": "b",
+              "text": "It eliminates the need for test execution."
+            },
+            {
+              "id": "c",
+              "text": "It ensures that the software has no defects."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q23",
+          "sourceId": "q23",
+          "sourceHeading": "23. What is an informal review?",
+          "prompt": "What is an informal review?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A structured review with a defined process."
+            },
+            {
+              "id": "b",
+              "text": "A quick and casual check for obvious defects."
+            },
+            {
+              "id": "c",
+              "text": "A type of security testing."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q24",
+          "sourceId": "q24",
+          "sourceHeading": "24. What is the most formal type of static testing?",
+          "prompt": "What is the most formal type of static testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Inspection"
+            },
+            {
+              "id": "b",
+              "text": "Walkthrough"
+            },
+            {
+              "id": "c",
+              "text": "Technical Review"
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q25",
+          "sourceId": "q25",
+          "sourceHeading": "25. What is the primary goal of a walkthrough?",
+          "prompt": "What is the primary goal of a walkthrough?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To perform security penetration testing."
+            },
+            {
+              "id": "b",
+              "text": "To allow the author to explain the document and get feedback."
+            },
+            {
+              "id": "c",
+              "text": "To ensure the software is optimized for performance."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q26",
+          "sourceId": "q26",
+          "sourceHeading": "26. What is the difference between a technical review and an inspection?",
+          "prompt": "What is the difference between a technical review and an inspection?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Inspections are more formal and structured than technical reviews."
+            },
+            {
+              "id": "b",
+              "text": "Technical reviews focus only on code, while inspections focus on documentation."
+            },
+            {
+              "id": "c",
+              "text": "There is no difference between them."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q27",
+          "sourceId": "q27",
+          "sourceHeading": "27. What is static analysis used for?",
+          "prompt": "What is static analysis used for?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To detect defects without executing code."
+            },
+            {
+              "id": "b",
+              "text": "To find defects by running functional tests."
+            },
+            {
+              "id": "c",
+              "text": "To evaluate system performance."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q28",
+          "sourceId": "q28",
+          "sourceHeading": "28. What tool is commonly used for static code analysis?",
+          "prompt": "What tool is commonly used for static code analysis?",
+          "options": [
+            {
+              "id": "a",
+              "text": "JUnit"
+            },
+            {
+              "id": "b",
+              "text": "SonarQube"
+            },
+            {
+              "id": "c",
+              "text": "JMeter"
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q29",
+          "sourceId": "q29",
+          "sourceHeading": "29. What is the primary objective of defect prevention in static testing?",
+          "prompt": "What is the primary objective of defect prevention in static testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To reduce the number of defects found in later stages."
+            },
+            {
+              "id": "b",
+              "text": "To eliminate the need for dynamic testing."
+            },
+            {
+              "id": "c",
+              "text": "To find and report all defects immediately."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q30",
+          "sourceId": "q30",
+          "sourceHeading": "30. What is a benefit of using static testing in the early development stages?",
+          "prompt": "What is a benefit of using static testing in the early development stages?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It reduces the cost of fixing defects later."
+            },
+            {
+              "id": "b",
+              "text": "It ensures the system runs faster."
+            },
+            {
+              "id": "c",
+              "text": "It eliminates the need for system testing."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q31",
+          "sourceId": "q31",
+          "sourceHeading": "31. What is the purpose of test design techniques?",
+          "prompt": "What is the purpose of test design techniques?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To randomly execute test cases."
+            },
+            {
+              "id": "b",
+              "text": "To create structured and efficient test cases."
+            },
+            {
+              "id": "c",
+              "text": "To eliminate the need for developers."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q32",
+          "sourceId": "q32",
+          "sourceHeading": "32. What is equivalence partitioning?",
+          "prompt": "What is equivalence partitioning?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A technique that tests every possible input."
+            },
+            {
+              "id": "b",
+              "text": "A technique that divides inputs into groups that should behave the same."
+            },
+            {
+              "id": "c",
+              "text": "A method used for only security testing."
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q33",
+          "sourceId": "q33",
+          "sourceHeading": "33. What is boundary value analysis (BVA)?",
+          "prompt": "What is boundary value analysis (BVA)?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A technique that tests values at the edges of valid and invalid input ranges."
+            },
+            {
+              "id": "b",
+              "text": "A technique that only tests the middle of input values."
+            },
+            {
+              "id": "c",
+              "text": "A testing method used only for user interface testing."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q34",
+          "sourceId": "q34",
+          "sourceHeading": "34. What is the primary use of decision table testing?",
+          "prompt": "What is the primary use of decision table testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To test complex business rules with multiple conditions."
+            },
+            {
+              "id": "b",
+              "text": "To measure page load time."
+            },
+            {
+              "id": "c",
+              "text": "To test security vulnerabilities."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q35",
+          "sourceId": "q35",
+          "sourceHeading": "35. What does state transition testing help validate?",
+          "prompt": "What does state transition testing help validate?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The behavior of a system when transitioning between states."
+            },
+            {
+              "id": "b",
+              "text": "Whether all code paths have been executed."
+            },
+            {
+              "id": "c",
+              "text": "The security encryption of a system."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q36",
+          "sourceId": "q36",
+          "sourceHeading": "36. What is statement coverage?",
+          "prompt": "What is statement coverage?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A white-box testing technique that ensures every line of code is executed at least once."
+            },
+            {
+              "id": "b",
+              "text": "A technique that tests application performance."
+            },
+            {
+              "id": "c",
+              "text": "A type of exploratory testing."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q37",
+          "sourceId": "q37",
+          "sourceHeading": "37. What is branch coverage?",
+          "prompt": "What is branch coverage?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A technique that ensures every possible branch of decision logic is executed."
+            },
+            {
+              "id": "b",
+              "text": "A technique that tests system usability."
+            },
+            {
+              "id": "c",
+              "text": "A method used for automating UI tests."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q38",
+          "sourceId": "q38",
+          "sourceHeading": "38. What is error guessing?",
+          "prompt": "What is error guessing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A technique where testers use experience and intuition to find defects."
+            },
+            {
+              "id": "b",
+              "text": "A systematic method for identifying defects."
+            },
+            {
+              "id": "c",
+              "text": "A process that eliminates the need for test execution."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q39",
+          "sourceId": "q39",
+          "sourceHeading": "39. What is exploratory testing?",
+          "prompt": "What is exploratory testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A testing approach where test cases are designed and executed simultaneously."
+            },
+            {
+              "id": "b",
+              "text": "A formal technique requiring predefined test cases."
+            },
+            {
+              "id": "c",
+              "text": "A method used only in performance testing."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q40",
+          "sourceId": "q40",
+          "sourceHeading": "40. What is the main difference between black-box and white-box testing?",
+          "prompt": "What is the main difference between black-box and white-box testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Black-box testing focuses on system behavior, while white-box testing examines internal code structure."
+            },
+            {
+              "id": "b",
+              "text": "White-box testing is only performed by developers."
+            },
+            {
+              "id": "c",
+              "text": "Black-box testing requires knowledge of source code."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q41",
+          "sourceId": "q41",
+          "sourceHeading": "41. What is the main purpose of test management?",
+          "prompt": "What is the main purpose of test management?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To control and organize the testing process."
+            },
+            {
+              "id": "b",
+              "text": "To execute test scripts."
+            },
+            {
+              "id": "c",
+              "text": "To write code for automation testing."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q42",
+          "sourceId": "q42",
+          "sourceHeading": "42. Who is responsible for planning and controlling test activities?",
+          "prompt": "Who is responsible for planning and controlling test activities?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Test Analyst"
+            },
+            {
+              "id": "b",
+              "text": "Test Manager"
+            },
+            {
+              "id": "c",
+              "text": "Developer"
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q43",
+          "sourceId": "q43",
+          "sourceHeading": "43. What is a test plan?",
+          "prompt": "What is a test plan?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A document that outlines the scope, approach, and schedule of testing activities."
+            },
+            {
+              "id": "b",
+              "text": "A test case repository."
+            },
+            {
+              "id": "c",
+              "text": "A tool for executing test scripts."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q44",
+          "sourceId": "q44",
+          "sourceHeading": "44. What does test monitoring involve?",
+          "prompt": "What does test monitoring involve?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Tracking test progress and identifying potential risks."
+            },
+            {
+              "id": "b",
+              "text": "Writing test scripts."
+            },
+            {
+              "id": "c",
+              "text": "Ensuring every test case is automated."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q45",
+          "sourceId": "q45",
+          "sourceHeading": "45. What is test control?",
+          "prompt": "What is test control?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Taking action to adjust testing activities based on test monitoring results."
+            },
+            {
+              "id": "b",
+              "text": "Executing all test cases in parallel."
+            },
+            {
+              "id": "c",
+              "text": "Skipping documentation to speed up testing."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q46",
+          "sourceId": "q46",
+          "sourceHeading": "46. What is configuration management in testing?",
+          "prompt": "What is configuration management in testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Managing test artifacts, versions, and documentation."
+            },
+            {
+              "id": "b",
+              "text": "Tracking system performance under load."
+            },
+            {
+              "id": "c",
+              "text": "Automating UI test execution."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q47",
+          "sourceId": "q47",
+          "sourceHeading": "47. What is the goal of risk-based testing?",
+          "prompt": "What is the goal of risk-based testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Prioritizing test cases based on impact and likelihood of failure."
+            },
+            {
+              "id": "b",
+              "text": "Testing only the most commonly used features."
+            },
+            {
+              "id": "c",
+              "text": "Ensuring that all test cases are executed equally."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q48",
+          "sourceId": "q48",
+          "sourceHeading": "48. What is a product risk in testing?",
+          "prompt": "What is a product risk in testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A risk related to software defects or failures."
+            },
+            {
+              "id": "b",
+              "text": "A risk that only affects test execution time."
+            },
+            {
+              "id": "c",
+              "text": "A risk related to missing test documentation."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q49",
+          "sourceId": "q49",
+          "sourceHeading": "49. What is a project risk in testing?",
+          "prompt": "What is a project risk in testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A risk that affects the project's success, such as tight deadlines or lack of resources."
+            },
+            {
+              "id": "b",
+              "text": "A risk that affects the database schema."
+            },
+            {
+              "id": "c",
+              "text": "A risk that impacts system performance."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q50",
+          "sourceId": "q50",
+          "sourceHeading": "50. What should be done if a high-risk feature fails testing?",
+          "prompt": "What should be done if a high-risk feature fails testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Report it immediately and prioritize fixing it."
+            },
+            {
+              "id": "b",
+              "text": "Ignore it if other features work."
+            },
+            {
+              "id": "c",
+              "text": "Proceed with deployment."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q51",
+          "sourceId": "q51",
+          "sourceHeading": "51. What is the main purpose of using testing tools?",
+          "prompt": "What is the main purpose of using testing tools?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To improve efficiency and accuracy in the testing process."
+            },
+            {
+              "id": "b",
+              "text": "To eliminate the need for manual testing."
+            },
+            {
+              "id": "c",
+              "text": "To replace developers with automated scripts."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q52",
+          "sourceId": "q52",
+          "sourceHeading": "52. Which type of tool is used to manage test cases and track defects?",
+          "prompt": "Which type of tool is used to manage test cases and track defects?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Test Management Tool"
+            },
+            {
+              "id": "b",
+              "text": "Performance Testing Tool"
+            },
+            {
+              "id": "c",
+              "text": "Security Testing Tool"
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q53",
+          "sourceId": "q53",
+          "sourceHeading": "53. What is a static analysis tool used for?",
+          "prompt": "What is a static analysis tool used for?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Checking code quality without executing it."
+            },
+            {
+              "id": "b",
+              "text": "Running performance tests under high load."
+            },
+            {
+              "id": "c",
+              "text": "Managing test cases."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q54",
+          "sourceId": "q54",
+          "sourceHeading": "54. Which tool is commonly used for automated functional testing?",
+          "prompt": "Which tool is commonly used for automated functional testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Selenium"
+            },
+            {
+              "id": "b",
+              "text": "JMeter"
+            },
+            {
+              "id": "c",
+              "text": "SonarQube"
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q55",
+          "sourceId": "q55",
+          "sourceHeading": "55. What is the main advantage of test automation?",
+          "prompt": "What is the main advantage of test automation?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Faster execution and repeatability of tests."
+            },
+            {
+              "id": "b",
+              "text": "It eliminates all software defects."
+            },
+            {
+              "id": "c",
+              "text": "It replaces all manual testing efforts."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q56",
+          "sourceId": "q56",
+          "sourceHeading": "56. What is a major risk of test automation?",
+          "prompt": "What is a major risk of test automation?",
+          "options": [
+            {
+              "id": "a",
+              "text": "High maintenance cost for test scripts."
+            },
+            {
+              "id": "b",
+              "text": "It is slower than manual testing."
+            },
+            {
+              "id": "c",
+              "text": "It eliminates the need for test planning."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q57",
+          "sourceId": "q57",
+          "sourceHeading": "57. What type of tool is JMeter?",
+          "prompt": "What type of tool is JMeter?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Performance Testing Tool"
+            },
+            {
+              "id": "b",
+              "text": "Security Testing Tool"
+            },
+            {
+              "id": "c",
+              "text": "Unit Testing Framework"
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q58",
+          "sourceId": "q58",
+          "sourceHeading": "58. What should be the first step in introducing a new testing tool into an organization?",
+          "prompt": "What should be the first step in introducing a new testing tool into an organization?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Analyze the organization's needs and define objectives."
+            },
+            {
+              "id": "b",
+              "text": "Purchase the tool immediately."
+            },
+            {
+              "id": "c",
+              "text": "Force all testers to start using it immediately."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q59",
+          "sourceId": "q59",
+          "sourceHeading": "59. Why can't all tests be automated?",
+          "prompt": "Why can't all tests be automated?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Some tests require human judgment, such as usability testing."
+            },
+            {
+              "id": "b",
+              "text": "Automation tools are too expensive for all testing activities."
+            },
+            {
+              "id": "c",
+              "text": "Manual testing is always better than automation."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q60",
+          "sourceId": "q60",
+          "sourceHeading": "60. What is a security testing tool used for?",
+          "prompt": "What is a security testing tool used for?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Identifying vulnerabilities and security flaws in software."
+            },
+            {
+              "id": "b",
+              "text": "Managing test cases and execution."
+            },
+            {
+              "id": "c",
+              "text": "Ensuring the fastest execution time of a test suite."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q61",
+          "sourceId": "q61",
+          "sourceHeading": "61. What is the difference between functional and non-functional testing?",
+          "prompt": "What is the difference between functional and non-functional testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Functional testing checks features, non-functional testing checks performance and security."
+            },
+            {
+              "id": "b",
+              "text": "Functional testing is manual, non-functional testing is automated."
+            },
+            {
+              "id": "c",
+              "text": "There is no difference."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q62",
+          "sourceId": "q62",
+          "sourceHeading": "62. Which of the following is a black-box testing technique?",
+          "prompt": "Which of the following is a black-box testing technique?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Statement Coverage"
+            },
+            {
+              "id": "b",
+              "text": "Equivalence Partitioning"
+            },
+            {
+              "id": "c",
+              "text": "Branch Coverage"
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q63",
+          "sourceId": "q63",
+          "sourceHeading": "63. What is a common objective of integration testing?",
+          "prompt": "What is a common objective of integration testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To verify data flow and interaction between modules."
+            },
+            {
+              "id": "b",
+              "text": "To check the correctness of individual components."
+            },
+            {
+              "id": "c",
+              "text": "To validate system performance."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q64",
+          "sourceId": "q64",
+          "sourceHeading": "64. What is the main reason to use risk-based testing?",
+          "prompt": "What is the main reason to use risk-based testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To prioritize testing based on potential business impact."
+            },
+            {
+              "id": "b",
+              "text": "To test only high-priority defects."
+            },
+            {
+              "id": "c",
+              "text": "To reduce the number of test cases needed."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q65",
+          "sourceId": "q65",
+          "sourceHeading": "65. What type of testing ensures that software meets regulatory and compliance requirements?",
+          "prompt": "What type of testing ensures that software meets regulatory and compliance requirements?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Usability Testing"
+            },
+            {
+              "id": "b",
+              "text": "Compliance Testing"
+            },
+            {
+              "id": "c",
+              "text": "Performance Testing"
+            }
+          ],
+          "originalKey": "b",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q66",
+          "sourceId": "q66",
+          "sourceHeading": "66. What is exploratory testing best suited for?",
+          "prompt": "What is exploratory testing best suited for?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Finding defects by simultaneously learning, designing, and executing tests."
+            },
+            {
+              "id": "b",
+              "text": "Running pre-written test scripts."
+            },
+            {
+              "id": "c",
+              "text": "Checking system performance."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q67",
+          "sourceId": "q67",
+          "sourceHeading": "67. What is a test oracle?",
+          "prompt": "What is a test oracle?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A mechanism for predicting expected test results."
+            },
+            {
+              "id": "b",
+              "text": "A tool for executing test cases."
+            },
+            {
+              "id": "c",
+              "text": "A type of performance monitoring."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q68",
+          "sourceId": "q68",
+          "sourceHeading": "68. What is meant by \"test environment\"?",
+          "prompt": "What is meant by \"test environment\"?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A controlled setup where testing is executed."
+            },
+            {
+              "id": "b",
+              "text": "A technique for tracking test cases."
+            },
+            {
+              "id": "c",
+              "text": "A document that outlines test execution steps."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q69",
+          "sourceId": "q69",
+          "sourceHeading": "69. What is the best definition of a defect?",
+          "prompt": "What is the best definition of a defect?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A flaw in software that causes incorrect results."
+            },
+            {
+              "id": "b",
+              "text": "A missing test case."
+            },
+            {
+              "id": "c",
+              "text": "A minor formatting issue."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q70",
+          "sourceId": "q70",
+          "sourceHeading": "70. When should regression testing be performed?",
+          "prompt": "When should regression testing be performed?",
+          "options": [
+            {
+              "id": "a",
+              "text": "After making changes to the code."
+            },
+            {
+              "id": "b",
+              "text": "Only before the first release."
+            },
+            {
+              "id": "c",
+              "text": "After system performance testing."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q71",
+          "sourceId": "q71",
+          "sourceHeading": "71. What is the purpose of usability testing?",
+          "prompt": "What is the purpose of usability testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To check how user-friendly and intuitive the system is."
+            },
+            {
+              "id": "b",
+              "text": "To test the system's security vulnerabilities."
+            },
+            {
+              "id": "c",
+              "text": "To verify the speed of the application."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q72",
+          "sourceId": "q72",
+          "sourceHeading": "72. What is an equivalence partition in equivalence partitioning?",
+          "prompt": "What is an equivalence partition in equivalence partitioning?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A group of inputs expected to behave similarly."
+            },
+            {
+              "id": "b",
+              "text": "A set of unrelated test cases."
+            },
+            {
+              "id": "c",
+              "text": "A technique used only for performance testing."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q73",
+          "sourceId": "q73",
+          "sourceHeading": "73. Why is boundary value analysis important?",
+          "prompt": "Why is boundary value analysis important?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Defects often occur at input boundaries."
+            },
+            {
+              "id": "b",
+              "text": "It replaces exploratory testing."
+            },
+            {
+              "id": "c",
+              "text": "It focuses only on functional testing."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q74",
+          "sourceId": "q74",
+          "sourceHeading": "74. What is the key benefit of decision table testing?",
+          "prompt": "What is the key benefit of decision table testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It helps test systems with complex business rules."
+            },
+            {
+              "id": "b",
+              "text": "It focuses on testing user interfaces."
+            },
+            {
+              "id": "c",
+              "text": "It ensures all test cases are automated."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q75",
+          "sourceId": "q75",
+          "sourceHeading": "75. What is the purpose of state transition testing?",
+          "prompt": "What is the purpose of state transition testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To validate system behavior as it transitions between states."
+            },
+            {
+              "id": "b",
+              "text": "To check all statements in the source code."
+            },
+            {
+              "id": "c",
+              "text": "To verify test automation scripts."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q76",
+          "sourceId": "q76",
+          "sourceHeading": "76. What is the main purpose of pairwise testing?",
+          "prompt": "What is the main purpose of pairwise testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To reduce test cases while ensuring coverage of input combinations."
+            },
+            {
+              "id": "b",
+              "text": "To test software with two testers simultaneously."
+            },
+            {
+              "id": "c",
+              "text": "To validate every test case in an exhaustive way."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q77",
+          "sourceId": "q77",
+          "sourceHeading": "77. Which of the following is a key characteristic of exploratory testing?",
+          "prompt": "Which of the following is a key characteristic of exploratory testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Test cases are not predefined."
+            },
+            {
+              "id": "b",
+              "text": "It only applies to white-box testing."
+            },
+            {
+              "id": "c",
+              "text": "It requires a fully automated environment."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q78",
+          "sourceId": "q78",
+          "sourceHeading": "78. What is mutation testing?",
+          "prompt": "What is mutation testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A technique that modifies code slightly to check if test cases detect the change."
+            },
+            {
+              "id": "b",
+              "text": "A method of testing performance."
+            },
+            {
+              "id": "c",
+              "text": "A technique used only for security testing."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q79",
+          "sourceId": "q79",
+          "sourceHeading": "79. What is the main goal of combinatorial testing?",
+          "prompt": "What is the main goal of combinatorial testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To test multiple parameter combinations efficiently."
+            },
+            {
+              "id": "b",
+              "text": "To test only the most used features of an application."
+            },
+            {
+              "id": "c",
+              "text": "To automate every test case."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q80",
+          "sourceId": "q80",
+          "sourceHeading": "80. What is fault injection testing?",
+          "prompt": "What is fault injection testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A technique where faults are introduced to check system behavior."
+            },
+            {
+              "id": "b",
+              "text": "A type of exploratory testing."
+            },
+            {
+              "id": "c",
+              "text": "A method used only for UI testing."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q81",
+          "sourceId": "q81",
+          "sourceHeading": "81. What is the main objective of performance testing?",
+          "prompt": "What is the main objective of performance testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To check if the system can handle expected loads."
+            },
+            {
+              "id": "b",
+              "text": "To verify database structure."
+            },
+            {
+              "id": "c",
+              "text": "To find user interface defects."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q82",
+          "sourceId": "q82",
+          "sourceHeading": "82. What is the purpose of load testing?",
+          "prompt": "What is the purpose of load testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To test system behavior under normal and peak load conditions."
+            },
+            {
+              "id": "b",
+              "text": "To execute every test case multiple times."
+            },
+            {
+              "id": "c",
+              "text": "To find UI design flaws."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q83",
+          "sourceId": "q83",
+          "sourceHeading": "83. What is stress testing?",
+          "prompt": "What is stress testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Testing a system under extreme conditions."
+            },
+            {
+              "id": "b",
+              "text": "Checking how the UI responds to user inputs."
+            },
+            {
+              "id": "c",
+              "text": "Validating only functional requirements."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q84",
+          "sourceId": "q84",
+          "sourceHeading": "84. What is scalability testing?",
+          "prompt": "What is scalability testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To check how the system performs as resources increase."
+            },
+            {
+              "id": "b",
+              "text": "To find usability issues."
+            },
+            {
+              "id": "c",
+              "text": "To execute exploratory test cases."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q85",
+          "sourceId": "q85",
+          "sourceHeading": "85. What is penetration testing?",
+          "prompt": "What is penetration testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A security test that simulates an attack."
+            },
+            {
+              "id": "b",
+              "text": "A technique to test UI responsiveness."
+            },
+            {
+              "id": "c",
+              "text": "A way to check system performance."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q86",
+          "sourceId": "q86",
+          "sourceHeading": "86. What is fuzz testing?",
+          "prompt": "What is fuzz testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A security testing method where invalid or random data is input to find vulnerabilities."
+            },
+            {
+              "id": "b",
+              "text": "A technique used for UI testing."
+            },
+            {
+              "id": "c",
+              "text": "A process for improving database queries."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q87",
+          "sourceId": "q87",
+          "sourceHeading": "87. What is the purpose of compliance testing?",
+          "prompt": "What is the purpose of compliance testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To ensure the software meets regulatory and legal requirements."
+            },
+            {
+              "id": "b",
+              "text": "To check system usability."
+            },
+            {
+              "id": "c",
+              "text": "To automate security test cases."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q88",
+          "sourceId": "q88",
+          "sourceHeading": "88. What is the main difference between functional and non-functional testing?",
+          "prompt": "What is the main difference between functional and non-functional testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Functional testing checks what the system does, non-functional testing checks how it performs."
+            },
+            {
+              "id": "b",
+              "text": "Functional testing is manual, non-functional testing is automated."
+            },
+            {
+              "id": "c",
+              "text": "There is no difference."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q89",
+          "sourceId": "q89",
+          "sourceHeading": "89. What is the key goal of security testing?",
+          "prompt": "What is the key goal of security testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To identify and fix security vulnerabilities."
+            },
+            {
+              "id": "b",
+              "text": "To improve application speed."
+            },
+            {
+              "id": "c",
+              "text": "To validate user experience design."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q90",
+          "sourceId": "q90",
+          "sourceHeading": "90. What is recovery testing?",
+          "prompt": "What is recovery testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A type of testing that checks how well a system recovers from failures."
+            },
+            {
+              "id": "b",
+              "text": "A technique to verify UI responsiveness."
+            },
+            {
+              "id": "c",
+              "text": "A method used for verifying functional test cases."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q91",
+          "sourceId": "q91",
+          "sourceHeading": "91. What is maintainability testing?",
+          "prompt": "What is maintainability testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Testing how easy it is to modify the software."
+            },
+            {
+              "id": "b",
+              "text": "Checking if the system can handle multiple users."
+            },
+            {
+              "id": "c",
+              "text": "Testing the UI layout."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q92",
+          "sourceId": "q92",
+          "sourceHeading": "92. What is portability testing?",
+          "prompt": "What is portability testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Verifying how well the software works in different environments."
+            },
+            {
+              "id": "b",
+              "text": "Checking system security vulnerabilities."
+            },
+            {
+              "id": "c",
+              "text": "Measuring CPU usage of an application."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q93",
+          "sourceId": "q93",
+          "sourceHeading": "93. What is the purpose of beta testing?",
+          "prompt": "What is the purpose of beta testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Allowing real users to test the software before final release."
+            },
+            {
+              "id": "b",
+              "text": "Checking for security vulnerabilities."
+            },
+            {
+              "id": "c",
+              "text": "Measuring the application's load time."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q94",
+          "sourceId": "q94",
+          "sourceHeading": "94. What is A/B testing?",
+          "prompt": "What is A/B testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A technique to compare two versions of a webpage or feature."
+            },
+            {
+              "id": "b",
+              "text": "A security testing technique."
+            },
+            {
+              "id": "c",
+              "text": "A test used only in automation."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q95",
+          "sourceId": "q95",
+          "sourceHeading": "95. What is alpha testing?",
+          "prompt": "What is alpha testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Testing performed by internal users before beta testing."
+            },
+            {
+              "id": "b",
+              "text": "Testing the speed of the database."
+            },
+            {
+              "id": "c",
+              "text": "Measuring CPU and memory performance."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q96",
+          "sourceId": "q96",
+          "sourceHeading": "96. What is the primary benefit of using a test automation framework?",
+          "prompt": "What is the primary benefit of using a test automation framework?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It standardizes test execution and improves efficiency."
+            },
+            {
+              "id": "b",
+              "text": "It eliminates the need for manual testing."
+            },
+            {
+              "id": "c",
+              "text": "It removes the need for test planning."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q97",
+          "sourceId": "q97",
+          "sourceHeading": "97. What is the role of a test environment?",
+          "prompt": "What is the role of a test environment?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Providing a controlled setup for executing test cases."
+            },
+            {
+              "id": "b",
+              "text": "Only used for performance testing."
+            },
+            {
+              "id": "c",
+              "text": "Only required for security testing."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q98",
+          "sourceId": "q98",
+          "sourceHeading": "98. What is the primary goal of defect tracking?",
+          "prompt": "What is the primary goal of defect tracking?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To monitor, report, and manage software defects efficiently."
+            },
+            {
+              "id": "b",
+              "text": "To eliminate all defects in the first test cycle."
+            },
+            {
+              "id": "c",
+              "text": "To validate software performance."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q99",
+          "sourceId": "q99",
+          "sourceHeading": "99. What is the importance of test reporting?",
+          "prompt": "What is the importance of test reporting?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To communicate test progress, defects, and outcomes to stakeholders."
+            },
+            {
+              "id": "b",
+              "text": "To replace all manual documentation."
+            },
+            {
+              "id": "c",
+              "text": "To reduce the need for test execution."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        },
+        {
+          "id": "final-q100",
+          "sourceId": "q100",
+          "sourceHeading": "100. Why is continuous testing important in DevOps?",
+          "prompt": "Why is continuous testing important in DevOps?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It ensures faster feedback and integration into development."
+            },
+            {
+              "id": "b",
+              "text": "It replaces the need for manual testers."
+            },
+            {
+              "id": "c",
+              "text": "It eliminates all software defects."
+            }
+          ],
+          "originalKey": "a",
+          "shuffleSafe": true
+        }
+      ]
+    }
+  ]
+}

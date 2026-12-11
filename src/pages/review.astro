@@ -1,0 +1,5 @@
+---
+import Shell from '../layouts/Shell.astro';
+---
+<Shell title="Mistake review" section="Mistake review"><div class="page-intro"><span class="eyebrow">TARGETED REVISION</span><h1>Learn from mistakes</h1><p>Missed or unanswered scorable items are queued after submission. A later correct answer removes the item. Review the concepts, then recall without assistance.</p></div><section class="panel"><h2 id="review-count">Revision queue</h2><p id="review-empty">No missed items yet.</p><div id="review-list"></div><a class="primary" href="/assessment/review/" id="review-start" hidden>Practice queued questions</a></section></Shell>
+<script>import {load,allQuestions} from '../engines/persistence';const s=load(),list=document.getElementById('review-list')!;document.getElementById('review-count')!.textContent=s.mistakes.length+' items to revisit';document.getElementById('review-empty')!.hidden=s.mistakes.length>0;document.getElementById('review-start')!.hidden=s.mistakes.length===0;for(const q of allQuestions.filter(q=>s.mistakes.includes(q.id))){const p=document.createElement('p');p.className='review-item';p.textContent=q.prompt;list.append(p)}</script>

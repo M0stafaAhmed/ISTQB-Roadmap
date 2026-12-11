@@ -1,0 +1,24 @@
+import bank from '../data/questions.json';
+import review from '../data/reviews.json';
+import {validAttempt} from './scoring.mjs';
+export const KEY='testcraft.state.v1';
+export const allQuestions=bank.sets.flatMap(s=>s.questions);
+const allIds=new Set(allQuestions.map(q=>q.id));
+type State={version:1;baseline:string;completed:Record<string,boolean>;attempts:Record<string,any>;history:any[];mistakes:string[];lastRoute:string};
+export const empty=():State=>({version:1,baseline:bank.baseline,completed:{},attempts:{},history:[],mistakes:[],lastRoute:'/learn/'});
+const record=(v:any)=>v!==null&&typeof v==='object'&&!Array.isArray(v);
+export function validate(v:any):v is State{
+ if(!record(v)||v.version!==1||v.baseline!==bank.baseline||!record(v.completed)||!record(v.attempts)||!Array.isArray(v.history)||!Array.isArray(v.mistakes)||typeof v.lastRoute!=='string'||!/^\/(learn|assessment)\/(?:ch[1-6]|final|review)?\/?$/.test(v.lastRoute))return false;
+ if(!Object.entries(v.completed).every(([k,x])=>/^(lesson-[1-6]-[0-3]|week-[0-3]-[0-3])$/.test(k)&&typeof x==='boolean'))return false;
+ if(!v.mistakes.every((id:any)=>allIds.has(id)))return false;
+ if(!Object.entries(v.attempts).every(([id,a])=>{const q=id==='review'?allQuestions:bank.sets.find(s=>s.id===id)?.questions;return q&&validAttempt(a,q,id)}))return false;
+ return v.history.every((h:any)=>record(h)&&typeof h.setId==='string'&&['ch1','ch2','ch3','ch4','ch5','ch6','final','review'].includes(h.setId)&&Number.isFinite(h.at)&&Number.isInteger(h.correct)&&Number.isInteger(h.total)&&h.correct>=0&&h.total>=h.correct&&h.total<=180);
+}
+let memory=empty();let warning='';
+export function load():State{try{const raw=localStorage.getItem(KEY);if(!raw)return memory;const v=JSON.parse(raw);if(validate(v)){memory=v;return v}warning='Saved progress is incompatible or invalid. It was not overwritten.'}catch{warning='Browser storage is unavailable or invalid; changes may not persist.'}return memory}
+export function save(s:State){if(!validate(s))throw new Error('Invalid progress state');memory=s;try{localStorage.setItem(KEY,JSON.stringify(s));warning='';return true}catch{warning='Could not save progress. Export a backup before closing.';return false}}
+export const storageWarning=()=>warning;
+export function rememberRoute(route:string){const s=load();if(/^\/(learn|assessment)\/(?:ch[1-6]|final|review)?\/?$/.test(route)){s.lastRoute=route;save(s)}}
+export function downloadBackup(){const blob=new Blob([JSON.stringify(load(),null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='testcraft-progress.json';a.click();URL.revokeObjectURL(url)}
+export async function importBackup(file:File){if(file.size>2_000_000)throw Error('Backup exceeds 2 MB');const v=JSON.parse(await file.text());if(!validate(v))throw Error('Invalid or incompatible backup');if(!save(v))throw Error('Backup loaded in memory but browser storage failed');return v}
+
