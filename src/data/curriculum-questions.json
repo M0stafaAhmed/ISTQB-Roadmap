@@ -1,0 +1,1968 @@
+{
+  "edition": 2,
+  "source": "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf",
+  "questions": [
+    {
+      "id": "lo-1.1.1",
+      "sourceId": "FL-1.1.1",
+      "sourceHeading": "Which is a typical objective of testing?",
+      "prompt": "Which is a typical objective of testing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Provide information to stakeholders for decisions"
+        },
+        {
+          "id": "b",
+          "text": "Guarantee that no defects remain"
+        },
+        {
+          "id": "c",
+          "text": "Approve every release regardless of risk"
+        },
+        {
+          "id": "d",
+          "text": "Replace the quality management process"
+        }
+      ],
+      "originalKey": "a",
+      "shuffleSafe": true,
+      "objective": "FL-1.1.1",
+      "chapter": 1,
+      "level": "K1",
+      "explanation": "Testing provides evidence about quality and risk. It cannot prove defect absence, replace quality management or make release decisions automatically."
+    },
+    {
+      "id": "lo-1.1.2",
+      "sourceId": "FL-1.1.2",
+      "sourceHeading": "A payment test observes the wrong total. A developer traces it to a rounding defect and changes the calculation. Which classification is correct?",
+      "prompt": "A payment test observes the wrong total. A developer traces it to a rounding defect and changes the calculation. Which classification is correct?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Changing the calculation is confirmation testing."
+        },
+        {
+          "id": "b",
+          "text": "Observing the wrong total is testing; finding and removing the cause is debugging."
+        },
+        {
+          "id": "c",
+          "text": "Both actions are debugging."
+        },
+        {
+          "id": "d",
+          "text": "Both actions are testing."
+        }
+      ],
+      "originalKey": "b",
+      "shuffleSafe": true,
+      "objective": "FL-1.1.2",
+      "chapter": 1,
+      "level": "K2",
+      "explanation": "Testing reveals the failure; debugging locates and removes its cause. Confirmation would execute a test of the fix."
+    },
+    {
+      "id": "lo-1.2.1",
+      "sourceId": "FL-1.2.1",
+      "sourceHeading": "A medical appointment service has a defect that could schedule two patients into one slot. Why is testing valuable even when the code has been reviewed?",
+      "prompt": "A medical appointment service has a defect that could schedule two patients into one slot. Why is testing valuable even when the code has been reviewed?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Testing transfers responsibility for quality to testers."
+        },
+        {
+          "id": "b",
+          "text": "Testing removes every defect automatically."
+        },
+        {
+          "id": "c",
+          "text": "Execution may expose failures before patients are affected and provide evidence of residual risk."
+        },
+        {
+          "id": "d",
+          "text": "A passing review proves all appointment behavior is correct."
+        }
+      ],
+      "originalKey": "c",
+      "shuffleSafe": true,
+      "objective": "FL-1.2.1",
+      "chapter": 1,
+      "level": "K2",
+      "explanation": "Tests can expose failures and support risk decisions. Review and execution complement each other; quality is shared and remediation is separate."
+    },
+    {
+      "id": "lo-1.2.2",
+      "sourceId": "FL-1.2.2",
+      "sourceHeading": "Which statement correctly relates testing and quality assurance?",
+      "prompt": "Which statement correctly relates testing and quality assurance?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Testing and quality assurance are identical."
+        },
+        {
+          "id": "b",
+          "text": "Quality assurance is limited to executing tests."
+        },
+        {
+          "id": "c",
+          "text": "Testing replaces process improvement."
+        },
+        {
+          "id": "d",
+          "text": "Testing evaluates work products; quality assurance emphasizes improving processes."
+        }
+      ],
+      "originalKey": "d",
+      "shuffleSafe": true,
+      "objective": "FL-1.2.2",
+      "chapter": 1,
+      "level": "K1",
+      "explanation": "Testing is product-oriented quality control, while QA is process-oriented and preventive."
+    },
+    {
+      "id": "lo-1.2.3",
+      "sourceId": "FL-1.2.3",
+      "sourceHeading": "A developer misunderstands a discount rule, implements an incorrect comparison, and a customer is charged too much. An unclear specification contributed to the misunderstanding. Which mapping fits?",
+      "prompt": "A developer misunderstands a discount rule, implements an incorrect comparison, and a customer is charged too much. An unclear specification contributed to the misunderstanding. Which mapping fits?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Misunderstanding: error; comparison: defect; overcharge: failure; unclear specification: possible root cause."
+        },
+        {
+          "id": "b",
+          "text": "Misunderstanding: failure; comparison: error; overcharge: defect; specification: test case."
+        },
+        {
+          "id": "c",
+          "text": "Misunderstanding: defect; comparison: failure; overcharge: root cause; specification: error."
+        },
+        {
+          "id": "d",
+          "text": "All four events are failures."
+        }
+      ],
+      "originalKey": "a",
+      "shuffleSafe": true,
+      "objective": "FL-1.2.3",
+      "chapter": 1,
+      "level": "K2",
+      "explanation": "A human mistake can introduce a flaw that manifests as an observed failure. Root causes explain why the problem arose."
+    },
+    {
+      "id": "lo-1.3.1",
+      "sourceId": "FL-1.3.1",
+      "sourceHeading": "A product passes every test derived from its written specification, but customers cannot complete a necessary workflow omitted from that specification. Which principle explains this?",
+      "prompt": "A product passes every test derived from its written specification, but customers cannot complete a necessary workflow omitted from that specification. Which principle explains this?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Exhaustive testing is impossible"
+        },
+        {
+          "id": "b",
+          "text": "Absence-of-defects fallacy"
+        },
+        {
+          "id": "c",
+          "text": "Defects cluster together"
+        },
+        {
+          "id": "d",
+          "text": "Tests wear out"
+        }
+      ],
+      "originalKey": "b",
+      "shuffleSafe": true,
+      "objective": "FL-1.3.1",
+      "chapter": 1,
+      "level": "K2",
+      "explanation": "The specification may fail to represent actual user needs. Passing specified tests does not establish fitness for use."
+    },
+    {
+      "id": "lo-1.4.1",
+      "sourceId": "FL-1.4.1",
+      "sourceHeading": "A tester reads requirements to identify testable features and conditions, then selects concrete inputs and expected results. Which activities are being performed?",
+      "prompt": "A tester reads requirements to identify testable features and conditions, then selects concrete inputs and expected results. Which activities are being performed?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Test execution followed by debugging"
+        },
+        {
+          "id": "b",
+          "text": "Test control followed by configuration management"
+        },
+        {
+          "id": "c",
+          "text": "Test analysis followed by test design"
+        },
+        {
+          "id": "d",
+          "text": "Test monitoring followed by test completion"
+        }
+      ],
+      "originalKey": "c",
+      "shuffleSafe": true,
+      "objective": "FL-1.4.1",
+      "chapter": 1,
+      "level": "K2",
+      "explanation": "Analysis decides what to test; design elaborates how to test. Execution runs tests; monitoring and control manage progress."
+    },
+    {
+      "id": "lo-1.4.2",
+      "sourceId": "FL-1.4.2",
+      "sourceHeading": "A team develops a regulated medical device and an internal low-risk reporting tool. Why should their test processes differ?",
+      "prompt": "A team develops a regulated medical device and an internal low-risk reporting tool. Why should their test processes differ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The same test process is mandatory for all software."
+        },
+        {
+          "id": "b",
+          "text": "Only the programming language determines the process."
+        },
+        {
+          "id": "c",
+          "text": "The low-risk tool needs no testing."
+        },
+        {
+          "id": "d",
+          "text": "Regulatory constraints, product risks and stakeholder needs influence formality, evidence and scope."
+        }
+      ],
+      "originalKey": "d",
+      "shuffleSafe": true,
+      "objective": "FL-1.4.2",
+      "chapter": 1,
+      "level": "K2",
+      "explanation": "Context includes risk, regulations, lifecycle, resources and stakeholder expectations. It influences selection, not whether quality matters."
+    },
+    {
+      "id": "lo-1.4.3",
+      "sourceId": "FL-1.4.3",
+      "sourceHeading": "Which pairing correctly distinguishes testware produced by analysis and design?",
+      "prompt": "Which pairing correctly distinguishes testware produced by analysis and design?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Analysis: prioritized test conditions; design: test cases and coverage items."
+        },
+        {
+          "id": "b",
+          "text": "Analysis: execution logs; design: completion report."
+        },
+        {
+          "id": "c",
+          "text": "Analysis: defect fix; design: production release."
+        },
+        {
+          "id": "d",
+          "text": "Analysis: test data scripts; design: project budget."
+        }
+      ],
+      "originalKey": "a",
+      "shuffleSafe": true,
+      "objective": "FL-1.4.3",
+      "chapter": 1,
+      "level": "K2",
+      "explanation": "Analysis yields test conditions, design elaborates cases and coverage; logs result from execution and completion reports from completion."
+    },
+    {
+      "id": "lo-1.4.4",
+      "sourceId": "FL-1.4.4",
+      "sourceHeading": "A requirement changes late in development. How does linking requirements to test cases and results help?",
+      "prompt": "A requirement changes late in development. How does linking requirements to test cases and results help?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ensure all linked tests have passed."
+        },
+        {
+          "id": "b",
+          "text": "Identify impacted tests and assess whether changed requirements have evidence of coverage."
+        },
+        {
+          "id": "c",
+          "text": "Automatically prove the modified code is correct."
+        },
+        {
+          "id": "d",
+          "text": "Eliminate the need for regression testing."
+        }
+      ],
+      "originalKey": "b",
+      "shuffleSafe": true,
+      "objective": "FL-1.4.4",
+      "chapter": 1,
+      "level": "K2",
+      "explanation": "Traceability supports impact analysis, coverage and reporting. Links alone do not establish outcomes."
+    },
+    {
+      "id": "lo-1.4.5",
+      "sourceId": "FL-1.4.5",
+      "sourceHeading": "A lead adjusts the test approach after a schedule change; a tester derives and runs cases. Which roles are illustrated?",
+      "prompt": "A lead adjusts the test approach after a schedule change; a tester derives and runs cases. Which roles are illustrated?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Both activities necessarily require the same job title."
+        },
+        {
+          "id": "b",
+          "text": "Both are debugging activities."
+        },
+        {
+          "id": "c",
+          "text": "Test management role and testing role respectively."
+        },
+        {
+          "id": "d",
+          "text": "Testing role and test management role respectively."
+        }
+      ],
+      "originalKey": "c",
+      "shuffleSafe": true,
+      "objective": "FL-1.4.5",
+      "chapter": 1,
+      "level": "K2",
+      "explanation": "Test management focuses on planning, monitoring, control and completion; testing focuses on technical analysis, design, implementation and execution. Roles may be combined."
+    },
+    {
+      "id": "lo-1.5.1",
+      "sourceId": "FL-1.5.1",
+      "sourceHeading": "A tester reproduces an intermittent failure, isolates relevant input conditions, then reports evidence without blaming the author. Which skills are demonstrated?",
+      "prompt": "A tester reproduces an intermittent failure, isolates relevant input conditions, then reports evidence without blaming the author. Which skills are demonstrated?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only programming proficiency"
+        },
+        {
+          "id": "b",
+          "text": "Only project scheduling"
+        },
+        {
+          "id": "c",
+          "text": "Avoidance of stakeholder collaboration"
+        },
+        {
+          "id": "d",
+          "text": "Analytical thinking and constructive communication"
+        }
+      ],
+      "originalKey": "d",
+      "shuffleSafe": true,
+      "objective": "FL-1.5.1",
+      "chapter": 1,
+      "level": "K2",
+      "explanation": "Analysis helps isolate patterns; constructive communication helps others act on evidence."
+    },
+    {
+      "id": "lo-1.5.2",
+      "sourceId": "FL-1.5.2",
+      "sourceHeading": "What is a benefit of a whole-team approach to testing?",
+      "prompt": "What is a benefit of a whole-team approach to testing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Shared quality responsibility and improved collaboration"
+        },
+        {
+          "id": "b",
+          "text": "Elimination of all independent testing"
+        },
+        {
+          "id": "c",
+          "text": "Assignment of all quality responsibility to testers"
+        },
+        {
+          "id": "d",
+          "text": "Removal of the need for test skills"
+        }
+      ],
+      "originalKey": "a",
+      "shuffleSafe": true,
+      "objective": "FL-1.5.2",
+      "chapter": 1,
+      "level": "K1",
+      "explanation": "Shared responsibility enables diverse skills and earlier collaboration. Independent evaluation may still be appropriate."
+    },
+    {
+      "id": "lo-1.5.3",
+      "sourceId": "FL-1.5.3",
+      "sourceHeading": "An external reviewer detects assumptions the implementation team missed but has less access to domain details. Which trade-off is illustrated?",
+      "prompt": "An external reviewer detects assumptions the implementation team missed but has less access to domain details. Which trade-off is illustrated?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Independence requires never contacting the team."
+        },
+        {
+          "id": "b",
+          "text": "Independence can reveal different defects but may reduce familiarity and communication."
+        },
+        {
+          "id": "c",
+          "text": "Independent testing always has superior domain knowledge."
+        },
+        {
+          "id": "d",
+          "text": "Independent reviewers cannot find defects."
+        }
+      ],
+      "originalKey": "b",
+      "shuffleSafe": true,
+      "objective": "FL-1.5.3",
+      "chapter": 1,
+      "level": "K2",
+      "explanation": "Different perspectives can challenge author bias. Separation may reduce contextual knowledge or collaboration; benefits depend on context."
+    },
+    {
+      "id": "lo-2.1.1",
+      "sourceId": "FL-2.1.1",
+      "sourceHeading": "A team releases software in short increments rather than in one sequential release. What test-process adaptation is appropriate?",
+      "prompt": "A team releases software in short increments rather than in one sequential release. What test-process adaptation is appropriate?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Perform acceptance only once before development."
+        },
+        {
+          "id": "b",
+          "text": "Stop testing existing features after their first pass."
+        },
+        {
+          "id": "c",
+          "text": "Repeat relevant test activities and regression checks within increments."
+        },
+        {
+          "id": "d",
+          "text": "Defer all tests until the last increment."
+        }
+      ],
+      "originalKey": "c",
+      "shuffleSafe": true,
+      "objective": "FL-2.1.1",
+      "chapter": 2,
+      "level": "K2",
+      "explanation": "Incremental delivery benefits from repeated feedback and regression. Test activity timing follows the lifecycle."
+    },
+    {
+      "id": "lo-2.1.2",
+      "sourceId": "FL-2.1.2",
+      "sourceHeading": "Which good testing practice applies across software development lifecycles?",
+      "prompt": "Which good testing practice applies across software development lifecycles?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Execute all system tests before component tests in every lifecycle."
+        },
+        {
+          "id": "b",
+          "text": "Require one particular lifecycle for testing."
+        },
+        {
+          "id": "c",
+          "text": "Wait until implementation is complete before reviewing requirements."
+        },
+        {
+          "id": "d",
+          "text": "Begin appropriate test analysis and design early."
+        }
+      ],
+      "originalKey": "d",
+      "shuffleSafe": true,
+      "objective": "FL-2.1.2",
+      "chapter": 2,
+      "level": "K1",
+      "explanation": "Early review and test design reduce rework across lifecycle models."
+    },
+    {
+      "id": "lo-2.1.3",
+      "sourceId": "FL-2.1.3",
+      "sourceHeading": "Which is an example of a test-first development approach?",
+      "prompt": "Which is an example of a test-first development approach?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Acceptance test-driven development (ATDD)"
+        },
+        {
+          "id": "b",
+          "text": "Production incident management"
+        },
+        {
+          "id": "c",
+          "text": "Configuration auditing after release"
+        },
+        {
+          "id": "d",
+          "text": "Retrospective facilitation"
+        }
+      ],
+      "originalKey": "a",
+      "shuffleSafe": true,
+      "objective": "FL-2.1.3",
+      "chapter": 2,
+      "level": "K1",
+      "explanation": "ATDD derives acceptance tests before implementation. TDD and BDD are other test-first approaches."
+    },
+    {
+      "id": "lo-2.1.4",
+      "sourceId": "FL-2.1.4",
+      "sourceHeading": "A continuous delivery pipeline runs fast automated checks after each commit. What effect does DevOps have on testing?",
+      "prompt": "A continuous delivery pipeline runs fast automated checks after each commit. What effect does DevOps have on testing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It removes the need to maintain tests."
+        },
+        {
+          "id": "b",
+          "text": "It enables rapid feedback but requires reliable automation and ongoing human evaluation."
+        },
+        {
+          "id": "c",
+          "text": "It makes exploratory testing obsolete."
+        },
+        {
+          "id": "d",
+          "text": "It prevents all release failures."
+        }
+      ],
+      "originalKey": "b",
+      "shuffleSafe": true,
+      "objective": "FL-2.1.4",
+      "chapter": 2,
+      "level": "K2",
+      "explanation": "Continuous integration and delivery shorten feedback cycles. Automation maintenance and complementary human testing remain important."
+    },
+    {
+      "id": "lo-2.1.5",
+      "sourceId": "FL-2.1.5",
+      "sourceHeading": "A team starts reviewing acceptance criteria and running static analysis before executable features are ready. How does this illustrate shift left?",
+      "prompt": "A team starts reviewing acceptance criteria and running static analysis before executable features are ready. How does this illustrate shift left?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It replaces testing after deployment."
+        },
+        {
+          "id": "b",
+          "text": "It moves test reporting to the end of development."
+        },
+        {
+          "id": "c",
+          "text": "It moves suitable testing activities earlier, reducing delayed defect feedback."
+        },
+        {
+          "id": "d",
+          "text": "It requires all dynamic testing before code exists."
+        }
+      ],
+      "originalKey": "c",
+      "shuffleSafe": true,
+      "objective": "FL-2.1.5",
+      "chapter": 2,
+      "level": "K2",
+      "explanation": "Shift left favors earlier appropriate checks, not impossible execution or removal of later tests."
+    },
+    {
+      "id": "lo-2.1.6",
+      "sourceId": "FL-2.1.6",
+      "sourceHeading": "After a sprint, a team identifies that environment setup delayed testing and agrees to automate a repeatable setup step next sprint. Why is this useful?",
+      "prompt": "After a sprint, a team identifies that environment setup delayed testing and agrees to automate a repeatable setup step next sprint. Why is this useful?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It assigns blame instead of improving the process."
+        },
+        {
+          "id": "b",
+          "text": "It establishes that future defects cannot occur."
+        },
+        {
+          "id": "c",
+          "text": "It replaces all test progress monitoring."
+        },
+        {
+          "id": "d",
+          "text": "The retrospective converts experience into a concrete process improvement to evaluate."
+        }
+      ],
+      "originalKey": "d",
+      "shuffleSafe": true,
+      "objective": "FL-2.1.6",
+      "chapter": 2,
+      "level": "K2",
+      "explanation": "Retrospectives identify effective practices and improvements; agreed actions should be followed up."
+    },
+    {
+      "id": "lo-2.2.1",
+      "sourceId": "FL-2.2.1",
+      "sourceHeading": "A checkout service correctly calculates totals in isolation, but a payment gateway receives the wrong currency. Which test level most directly examines the interaction between the system and external gateway?",
+      "prompt": "A checkout service correctly calculates totals in isolation, but a payment gateway receives the wrong currency. Which test level most directly examines the interaction between the system and external gateway?",
+      "options": [
+        {
+          "id": "a",
+          "text": "System integration testing"
+        },
+        {
+          "id": "b",
+          "text": "Component testing of the total function"
+        },
+        {
+          "id": "c",
+          "text": "Acceptance testing of business readiness"
+        },
+        {
+          "id": "d",
+          "text": "Static review only"
+        }
+      ],
+      "originalKey": "a",
+      "shuffleSafe": true,
+      "objective": "FL-2.2.1",
+      "chapter": 2,
+      "level": "K2",
+      "explanation": "System integration tests interfaces with external systems. Component tests focus on units, while acceptance evaluates stakeholder readiness."
+    },
+    {
+      "id": "lo-2.2.2",
+      "sourceId": "FL-2.2.2",
+      "sourceHeading": "A test checks whether a search returns relevant results; another measures its response time under a defined workload. How do the tests differ?",
+      "prompt": "A test checks whether a search returns relevant results; another measures its response time under a defined workload. How do the tests differ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They must belong to different test levels."
+        },
+        {
+          "id": "b",
+          "text": "The first is functional; the second is non-functional."
+        },
+        {
+          "id": "c",
+          "text": "Both are functional because both execute code."
+        },
+        {
+          "id": "d",
+          "text": "The first is non-functional; the second is functional."
+        }
+      ],
+      "originalKey": "b",
+      "shuffleSafe": true,
+      "objective": "FL-2.2.2",
+      "chapter": 2,
+      "level": "K2",
+      "explanation": "Functional tests evaluate required behavior, non-functional tests evaluate quality characteristics. Either may occur at multiple levels."
+    },
+    {
+      "id": "lo-2.2.3",
+      "sourceId": "FL-2.2.3",
+      "sourceHeading": "After fixing a login defect, the team repeats the original failing scenario and runs tests for account recovery and sessions. What are these two activities?",
+      "prompt": "After fixing a login defect, the team repeats the original failing scenario and runs tests for account recovery and sessions. What are these two activities?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Two independent acceptance tests by definition"
+        },
+        {
+          "id": "b",
+          "text": "Debugging, then static analysis"
+        },
+        {
+          "id": "c",
+          "text": "Confirmation testing, then regression testing"
+        },
+        {
+          "id": "d",
+          "text": "Regression testing, then confirmation testing"
+        }
+      ],
+      "originalKey": "c",
+      "shuffleSafe": true,
+      "objective": "FL-2.2.3",
+      "chapter": 2,
+      "level": "K2",
+      "explanation": "Confirmation verifies the original defect has been fixed. Regression checks unintended effects of a change elsewhere."
+    },
+    {
+      "id": "lo-2.3.1",
+      "sourceId": "FL-2.3.1",
+      "sourceHeading": "A database platform is migrated to a newer version without changing application features. Why is maintenance testing appropriate?",
+      "prompt": "A database platform is migrated to a newer version without changing application features. Why is maintenance testing appropriate?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Maintenance testing is only triggered by new features."
+        },
+        {
+          "id": "b",
+          "text": "Migration always preserves all behavior."
+        },
+        {
+          "id": "c",
+          "text": "Retesting is only appropriate after code edits."
+        },
+        {
+          "id": "d",
+          "text": "The changed operational environment can affect existing functionality and quality characteristics."
+        }
+      ],
+      "originalKey": "d",
+      "shuffleSafe": true,
+      "objective": "FL-2.3.1",
+      "chapter": 2,
+      "level": "K2",
+      "explanation": "Modification, migration and retirement can trigger maintenance testing. Impact analysis determines appropriate scope."
+    },
+    {
+      "id": "lo-3.1.1",
+      "sourceId": "FL-3.1.1",
+      "sourceHeading": "Which work product can be examined by static testing before the application executes?",
+      "prompt": "Which work product can be examined by static testing before the application executes?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A requirements specification"
+        },
+        {
+          "id": "b",
+          "text": "A measured response time from a running load test"
+        },
+        {
+          "id": "c",
+          "text": "An observed production crash during execution"
+        },
+        {
+          "id": "d",
+          "text": "A live throughput measurement"
+        }
+      ],
+      "originalKey": "a",
+      "shuffleSafe": true,
+      "objective": "FL-3.1.1",
+      "chapter": 3,
+      "level": "K1",
+      "explanation": "Requirements, design, code and other reviewable work products can be evaluated without executing the test object."
+    },
+    {
+      "id": "lo-3.1.2",
+      "sourceId": "FL-3.1.2",
+      "sourceHeading": "A reviewer detects contradictory acceptance criteria before development starts. Why can static testing be valuable?",
+      "prompt": "A reviewer detects contradictory acceptance criteria before development starts. Why can static testing be valuable?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It makes all dynamic tests unnecessary."
+        },
+        {
+          "id": "b",
+          "text": "It prevents an ambiguous requirement from propagating into design, code and tests."
+        },
+        {
+          "id": "c",
+          "text": "It proves every future implementation will be correct."
+        },
+        {
+          "id": "d",
+          "text": "It measures system throughput before code exists."
+        }
+      ],
+      "originalKey": "b",
+      "shuffleSafe": true,
+      "objective": "FL-3.1.2",
+      "chapter": 3,
+      "level": "K2",
+      "explanation": "Early defect detection reduces downstream rework. Static and dynamic testing address complementary defect types."
+    },
+    {
+      "id": "lo-3.1.3",
+      "sourceId": "FL-3.1.3",
+      "sourceHeading": "A code review identifies an incorrect comparison; a subsequent execution shows an incorrect invoice total. Which distinction is accurate?",
+      "prompt": "A code review identifies an incorrect comparison; a subsequent execution shows an incorrect invoice total. Which distinction is accurate?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The code review is debugging only and cannot be testing."
+        },
+        {
+          "id": "b",
+          "text": "Dynamic testing always identifies the precise root cause automatically."
+        },
+        {
+          "id": "c",
+          "text": "Static testing identifies the defect directly; dynamic testing observes a failure caused by execution."
+        },
+        {
+          "id": "d",
+          "text": "Both activities are dynamic testing."
+        }
+      ],
+      "originalKey": "c",
+      "shuffleSafe": true,
+      "objective": "FL-3.1.3",
+      "chapter": 3,
+      "level": "K2",
+      "explanation": "Static testing examines work products without execution. Dynamic testing executes the test object and can reveal failures."
+    },
+    {
+      "id": "lo-3.2.1",
+      "sourceId": "FL-3.2.1",
+      "sourceHeading": "What is a benefit of frequent stakeholder feedback?",
+      "prompt": "What is a benefit of frequent stakeholder feedback?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Eliminating all need to define requirements"
+        },
+        {
+          "id": "b",
+          "text": "Guaranteeing that scope never changes"
+        },
+        {
+          "id": "c",
+          "text": "Preventing all disagreements"
+        },
+        {
+          "id": "d",
+          "text": "Discovering misunderstandings before they cause expensive rework"
+        }
+      ],
+      "originalKey": "d",
+      "shuffleSafe": true,
+      "objective": "FL-3.2.1",
+      "chapter": 3,
+      "level": "K1",
+      "explanation": "Frequent feedback helps align the developing product with stakeholder needs and identify misunderstandings early."
+    },
+    {
+      "id": "lo-3.2.2",
+      "sourceId": "FL-3.2.2",
+      "sourceHeading": "Reviewers inspect a design independently and then meet to discuss recorded anomalies. What normally follows the analysis of findings?",
+      "prompt": "Reviewers inspect a design independently and then meet to discuss recorded anomalies. What normally follows the analysis of findings?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Agreed defects are fixed and review results are reported."
+        },
+        {
+          "id": "b",
+          "text": "All defects are assumed resolved without checking."
+        },
+        {
+          "id": "c",
+          "text": "The team begins individual review for the first time."
+        },
+        {
+          "id": "d",
+          "text": "The product must be released immediately."
+        }
+      ],
+      "originalKey": "a",
+      "shuffleSafe": true,
+      "objective": "FL-3.2.2",
+      "chapter": 3,
+      "level": "K2",
+      "explanation": "Reviews include planning, initiation, individual review, communication and analysis, then fixing and reporting."
+    },
+    {
+      "id": "lo-3.2.3",
+      "sourceId": "FL-3.2.3",
+      "sourceHeading": "Which review role facilitates review meetings and supports effective discussion?",
+      "prompt": "Which review role facilitates review meetings and supports effective discussion?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Customer in every review"
+        },
+        {
+          "id": "b",
+          "text": "Moderator/facilitator"
+        },
+        {
+          "id": "c",
+          "text": "Author in every review type"
+        },
+        {
+          "id": "d",
+          "text": "Scribe as the only decision-maker"
+        }
+      ],
+      "originalKey": "b",
+      "shuffleSafe": true,
+      "objective": "FL-3.2.3",
+      "chapter": 3,
+      "level": "K1",
+      "explanation": "The moderator facilitates; the author owns the work product and the scribe records findings. Roles may overlap by review type."
+    },
+    {
+      "id": "lo-3.2.4",
+      "sourceId": "FL-3.2.4",
+      "sourceHeading": "A safety-related specification needs defined review roles, documented findings and a formal process. Which review type best matches maximum formality?",
+      "prompt": "A safety-related specification needs defined review roles, documented findings and a formal process. Which review type best matches maximum formality?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Author-led walkthrough without formal criteria"
+        },
+        {
+          "id": "b",
+          "text": "Ad hoc discussion"
+        },
+        {
+          "id": "c",
+          "text": "Inspection"
+        },
+        {
+          "id": "d",
+          "text": "Informal review"
+        }
+      ],
+      "originalKey": "c",
+      "shuffleSafe": true,
+      "objective": "FL-3.2.4",
+      "chapter": 3,
+      "level": "K2",
+      "explanation": "Inspection is the most formal named review type. Other reviews can be useful at lower formality."
+    },
+    {
+      "id": "lo-3.2.5",
+      "sourceId": "FL-3.2.5",
+      "sourceHeading": "Which practice contributes to a successful review?",
+      "prompt": "Which practice contributes to a successful review?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Evaluate the author personally instead of the artifact."
+        },
+        {
+          "id": "b",
+          "text": "Exclude relevant stakeholders from all reviews."
+        },
+        {
+          "id": "c",
+          "text": "Measure success solely by the number of defects reported."
+        },
+        {
+          "id": "d",
+          "text": "Define clear objectives, allow preparation time and focus feedback on the work product."
+        }
+      ],
+      "originalKey": "d",
+      "shuffleSafe": true,
+      "objective": "FL-3.2.5",
+      "chapter": 3,
+      "level": "K1",
+      "explanation": "Clear goals, preparation, appropriate participants and constructive feedback make reviews useful."
+    },
+    {
+      "id": "lo-4.1.1",
+      "sourceId": "FL-4.1.1",
+      "sourceHeading": "One test is derived from a price specification, another from control-flow branches, and a third from remembered defect patterns. Which classification fits?",
+      "prompt": "One test is derived from a price specification, another from control-flow branches, and a third from remembered defect patterns. Which classification fits?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Black-box, white-box, experience-based respectively"
+        },
+        {
+          "id": "b",
+          "text": "White-box, black-box, experience-based respectively"
+        },
+        {
+          "id": "c",
+          "text": "Experience-based, black-box, white-box respectively"
+        },
+        {
+          "id": "d",
+          "text": "All three are black-box techniques."
+        }
+      ],
+      "originalKey": "a",
+      "shuffleSafe": true,
+      "objective": "FL-4.1.1",
+      "chapter": 4,
+      "level": "K2",
+      "explanation": "The basis of derivation distinguishes the technique families: behavior, internal structure and experience."
+    },
+    {
+      "id": "lo-4.2.1",
+      "sourceId": "FL-4.2.1",
+      "sourceHeading": "An integer age is rejected below 18, charged a standard fee from 18 through 64, and charged a senior fee from 65 upward. Which smallest set covers every stated partition?",
+      "prompt": "An integer age is rejected below 18, charged a standard fee from 18 through 64, and charged a senior fee from 65 upward. Which smallest set covers every stated partition?",
+      "options": [
+        {
+          "id": "a",
+          "text": "18, 64, 65"
+        },
+        {
+          "id": "b",
+          "text": "17, 40, 70"
+        },
+        {
+          "id": "c",
+          "text": "18, 30, 64"
+        },
+        {
+          "id": "d",
+          "text": "17, 65"
+        }
+      ],
+      "originalKey": "b",
+      "shuffleSafe": true,
+      "objective": "FL-4.2.1",
+      "chapter": 4,
+      "level": "K3",
+      "explanation": "Three disjoint partitions have distinct processing: below 18, 18–64, at least 65. Only the first set covers all three."
+    },
+    {
+      "id": "lo-4.2.2",
+      "sourceId": "FL-4.2.2",
+      "sourceHeading": "An integer booking duration is accepted from 2 through 8 days inclusive. Which minimal set covers all three-value boundary coverage items?",
+      "prompt": "An integer booking duration is accepted from 2 through 8 days inclusive. Which minimal set covers all three-value boundary coverage items?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1, 2, 8, 9"
+        },
+        {
+          "id": "b",
+          "text": "2, 3, 7, 8"
+        },
+        {
+          "id": "c",
+          "text": "1, 2, 3, 7, 8, 9"
+        },
+        {
+          "id": "d",
+          "text": "2, 8"
+        }
+      ],
+      "originalKey": "c",
+      "shuffleSafe": true,
+      "objective": "FL-4.2.2",
+      "chapter": 4,
+      "level": "K3",
+      "explanation": "For each boundary value and its immediate neighbors, the union is 1,2,3,7,8,9. The other sets omit one or more neighbors."
+    },
+    {
+      "id": "lo-4.2.3",
+      "sourceId": "FL-4.2.3",
+      "sourceHeading": "A refund is approved only if a receipt is present and the purchase is within 30 days. Both conditions are independent. Which four test expectations cover the full decision table? Order: receipt yes/time yes, yes/no, no/yes, no/no.",
+      "prompt": "A refund is approved only if a receipt is present and the purchase is within 30 days. Both conditions are independent. Which four test expectations cover the full decision table? Order: receipt yes/time yes, yes/no, no/yes, no/no.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Approve, approve, reject, reject"
+        },
+        {
+          "id": "b",
+          "text": "Approve, reject, approve, reject"
+        },
+        {
+          "id": "c",
+          "text": "Reject, approve, approve, approve"
+        },
+        {
+          "id": "d",
+          "text": "Approve, reject, reject, reject"
+        }
+      ],
+      "originalKey": "d",
+      "shuffleSafe": true,
+      "objective": "FL-4.2.3",
+      "chapter": 4,
+      "level": "K3",
+      "explanation": "The AND rule approves only the case where both conditions hold. The remaining three feasible combinations reject."
+    },
+    {
+      "id": "lo-4.2.4",
+      "sourceId": "FL-4.2.4",
+      "sourceHeading": "A document starts in Draft. Submit moves Draft→Review; approve moves Review→Published; reject moves Review→Draft. Which sequence from Draft covers every valid transition?",
+      "prompt": "A document starts in Draft. Submit moves Draft→Review; approve moves Review→Published; reject moves Review→Draft. Which sequence from Draft covers every valid transition?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Submit, reject, submit, approve"
+        },
+        {
+          "id": "b",
+          "text": "Submit, approve, reject"
+        },
+        {
+          "id": "c",
+          "text": "Reject, submit, approve"
+        },
+        {
+          "id": "d",
+          "text": "Submit, approve"
+        }
+      ],
+      "originalKey": "a",
+      "shuffleSafe": true,
+      "objective": "FL-4.2.4",
+      "chapter": 4,
+      "level": "K3",
+      "explanation": "The first sequence exercises both outgoing Review transitions and the Draft-to-Review transition. The others omit a transition or attempt an invalid event."
+    },
+    {
+      "id": "lo-4.3.1",
+      "sourceId": "FL-4.3.1",
+      "sourceHeading": "A function contains six executable statements and a test suite executes four distinct statements. A different suite executes the same four repeatedly. What is true?",
+      "prompt": "A function contains six executable statements and a test suite executes four distinct statements. A different suite executes the same four repeatedly. What is true?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Coverage is four divided by the number of physical source lines."
+        },
+        {
+          "id": "b",
+          "text": "Both suites achieve 4/6 statement coverage, about 66.7%."
+        },
+        {
+          "id": "c",
+          "text": "The second suite reaches 100% by repetition."
+        },
+        {
+          "id": "d",
+          "text": "Both reach 100% because execution finished."
+        }
+      ],
+      "originalKey": "b",
+      "shuffleSafe": true,
+      "objective": "FL-4.3.1",
+      "chapter": 4,
+      "level": "K2",
+      "explanation": "Statement coverage counts distinct executable statements reached, divided by all executable statements; repeated execution does not increase coverage."
+    },
+    {
+      "id": "lo-4.3.2",
+      "sourceId": "FL-4.3.2",
+      "sourceHeading": "An if condition has true and false branches, and only the true branch has been executed. What does this imply?",
+      "prompt": "An if condition has true and false branches, and only the true branch has been executed. What does this imply?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The false outcome can never be tested."
+        },
+        {
+          "id": "b",
+          "text": "Branch coverage counts only statement lines."
+        },
+        {
+          "id": "c",
+          "text": "The false outcome remains uncovered, even if every executable statement has run."
+        },
+        {
+          "id": "d",
+          "text": "Branch coverage must be complete when statement coverage is complete."
+        }
+      ],
+      "originalKey": "c",
+      "shuffleSafe": true,
+      "objective": "FL-4.3.2",
+      "chapter": 4,
+      "level": "K2",
+      "explanation": "Branch coverage requires the defined control-flow branches; complete statement coverage does not imply complete branch coverage."
+    },
+    {
+      "id": "lo-4.3.3",
+      "sourceId": "FL-4.3.3",
+      "sourceHeading": "A specification-based test suite misses a branch that handles an unusual internal state. Why might white-box testing add value?",
+      "prompt": "A specification-based test suite misses a branch that handles an unusual internal state. Why might white-box testing add value?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It detects every missing requirement automatically."
+        },
+        {
+          "id": "b",
+          "text": "It makes behavior-based testing unnecessary."
+        },
+        {
+          "id": "c",
+          "text": "It proves that all expected outcomes are correct."
+        },
+        {
+          "id": "d",
+          "text": "Structural coverage can reveal unexercised code and guide additional tests."
+        }
+      ],
+      "originalKey": "d",
+      "shuffleSafe": true,
+      "objective": "FL-4.3.3",
+      "chapter": 4,
+      "level": "K2",
+      "explanation": "White-box techniques reveal structural gaps but cannot establish all requirements are implemented or that outcomes are correct."
+    },
+    {
+      "id": "lo-4.4.1",
+      "sourceId": "FL-4.4.1",
+      "sourceHeading": "A tester recalls a prior rounding defect and deliberately tries values near a half-cent conversion. Which explanation best describes this approach?",
+      "prompt": "A tester recalls a prior rounding defect and deliberately tries values near a half-cent conversion. Which explanation best describes this approach?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Error guessing uses experience of likely defect patterns to select tests."
+        },
+        {
+          "id": "b",
+          "text": "Decision tables are being used because every possible rule is enumerated."
+        },
+        {
+          "id": "c",
+          "text": "Statement testing is being used because coverage is calculated."
+        },
+        {
+          "id": "d",
+          "text": "The tester is doing exhaustive testing."
+        }
+      ],
+      "originalKey": "a",
+      "shuffleSafe": true,
+      "objective": "FL-4.4.1",
+      "chapter": 4,
+      "level": "K2",
+      "explanation": "Experience and known defect patterns guide error guessing; the scenario does not derive tests from a complete rule table or code coverage."
+    },
+    {
+      "id": "lo-4.4.2",
+      "sourceId": "FL-4.4.2",
+      "sourceHeading": "A tester has a 45-minute charter to explore account recovery, revises tests based on observations and records findings. Why is this exploratory testing?",
+      "prompt": "A tester has a 45-minute charter to explore account recovery, revises tests based on observations and records findings. Why is this exploratory testing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It is defined by automation rather than learning."
+        },
+        {
+          "id": "b",
+          "text": "Learning, design and execution inform one another during the session."
+        },
+        {
+          "id": "c",
+          "text": "Exploratory testing requires no goals or documentation."
+        },
+        {
+          "id": "d",
+          "text": "All tests must be fixed before the session."
+        }
+      ],
+      "originalKey": "b",
+      "shuffleSafe": true,
+      "objective": "FL-4.4.2",
+      "chapter": 4,
+      "level": "K2",
+      "explanation": "Exploration adapts testing based on discoveries; a charter, timebox and notes are compatible with exploratory work."
+    },
+    {
+      "id": "lo-4.4.3",
+      "sourceId": "FL-4.4.3",
+      "sourceHeading": "A checklist lists common accessibility checks and is updated when recurring defects are found. Why does it support testing?",
+      "prompt": "A checklist lists common accessibility checks and is updated when recurring defects are found. Why does it support testing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It eliminates the need to revise testing based on discoveries."
+        },
+        {
+          "id": "b",
+          "text": "It is equivalent to a complete formal test procedure."
+        },
+        {
+          "id": "c",
+          "text": "It supplies reusable guidance while allowing context-specific test design."
+        },
+        {
+          "id": "d",
+          "text": "It guarantees identical detailed execution by every tester."
+        }
+      ],
+      "originalKey": "c",
+      "shuffleSafe": true,
+      "objective": "FL-4.4.3",
+      "chapter": 4,
+      "level": "K2",
+      "explanation": "Checklists remind testers of relevant checks and can evolve. They may be less detailed than prescribed test cases."
+    },
+    {
+      "id": "lo-4.5.1",
+      "sourceId": "FL-4.5.1",
+      "sourceHeading": "During story refinement, a business representative describes value, a developer raises implementation constraints, and a tester proposes examples of rejected input. Why collaborate?",
+      "prompt": "During story refinement, a business representative describes value, a developer raises implementation constraints, and a tester proposes examples of rejected input. Why collaborate?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only developers should define all expected behavior."
+        },
+        {
+          "id": "b",
+          "text": "Testers should wait until implementation to discuss examples."
+        },
+        {
+          "id": "c",
+          "text": "A user story must contain all implementation details."
+        },
+        {
+          "id": "d",
+          "text": "Different perspectives expose ambiguity and improve shared understanding of acceptance."
+        }
+      ],
+      "originalKey": "d",
+      "shuffleSafe": true,
+      "objective": "FL-4.5.1",
+      "chapter": 4,
+      "level": "K2",
+      "explanation": "Collaborative story writing brings business, development and testing perspectives together to clarify value and behavior."
+    },
+    {
+      "id": "lo-4.5.2",
+      "sourceId": "FL-4.5.2",
+      "sourceHeading": "A team writes acceptance criteria as Given an active account, When a valid payment is submitted, Then the balance decreases. Which format is used?",
+      "prompt": "A team writes acceptance criteria as Given an active account, When a valid payment is submitted, Then the balance decreases. Which format is used?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Scenario-oriented acceptance criteria"
+        },
+        {
+          "id": "b",
+          "text": "Rule-oriented acceptance criteria presented as a plain list"
+        },
+        {
+          "id": "c",
+          "text": "A test completion report"
+        },
+        {
+          "id": "d",
+          "text": "A code coverage metric"
+        }
+      ],
+      "originalKey": "a",
+      "shuffleSafe": true,
+      "objective": "FL-4.5.2",
+      "chapter": 4,
+      "level": "K2",
+      "explanation": "Given–When–Then describes preconditions, event and expected outcome in scenario form; rule-oriented criteria list rules."
+    },
+    {
+      "id": "lo-4.5.3",
+      "sourceId": "FL-4.5.3",
+      "sourceHeading": "A story states that a locker opens for a valid active code, but rejects expired codes and unknown codes. Which smallest acceptance test set covers the three stated behaviors before implementation?",
+      "prompt": "A story states that a locker opens for a valid active code, but rejects expired codes and unknown codes. Which smallest acceptance test set covers the three stated behaviors before implementation?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Active→opens, check source code comments"
+        },
+        {
+          "id": "b",
+          "text": "Active→opens, expired→rejects, unknown→rejects"
+        },
+        {
+          "id": "c",
+          "text": "Active→opens twice, unknown→rejects"
+        },
+        {
+          "id": "d",
+          "text": "Expired→rejects, unknown→rejects"
+        }
+      ],
+      "originalKey": "b",
+      "shuffleSafe": true,
+      "objective": "FL-4.5.3",
+      "chapter": 4,
+      "level": "K3",
+      "explanation": "ATDD derives tests from the stated acceptance criteria before coding; one case is needed for each distinct expected behavior."
+    },
+    {
+      "id": "lo-5.1.1",
+      "sourceId": "FL-5.1.1",
+      "sourceHeading": "A project has a fixed launch date and a high-risk payment integration. Which belongs in its test plan?",
+      "prompt": "A project has a fixed launch date and a high-risk payment integration. Which belongs in its test plan?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only the source code of the payment integration"
+        },
+        {
+          "id": "b",
+          "text": "Only defect screenshots without planned objectives"
+        },
+        {
+          "id": "c",
+          "text": "Scope, risk-based approach, resources, schedule and exit criteria"
+        },
+        {
+          "id": "d",
+          "text": "Only a list of passed tests after release"
+        }
+      ],
+      "originalKey": "c",
+      "shuffleSafe": true,
+      "objective": "FL-5.1.1",
+      "chapter": 5,
+      "level": "K2",
+      "explanation": "The test plan describes how testing will meet agreed objectives and constraints; reports and individual evidence serve different purposes."
+    },
+    {
+      "id": "lo-5.1.2",
+      "sourceId": "FL-5.1.2",
+      "sourceHeading": "How can a tester contribute to iteration planning?",
+      "prompt": "How can a tester contribute to iteration planning?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Guarantee the iteration has no defects."
+        },
+        {
+          "id": "b",
+          "text": "Decide the team's entire budget alone."
+        },
+        {
+          "id": "c",
+          "text": "Defer all testing decisions until the iteration ends."
+        },
+        {
+          "id": "d",
+          "text": "Identify testability concerns, clarify acceptance criteria and estimate testing effort."
+        }
+      ],
+      "originalKey": "d",
+      "shuffleSafe": true,
+      "objective": "FL-5.1.2",
+      "chapter": 5,
+      "level": "K1",
+      "explanation": "Tester input helps refine stories, estimate effort and plan appropriate testing."
+    },
+    {
+      "id": "lo-5.1.3",
+      "sourceId": "FL-5.1.3",
+      "sourceHeading": "A prepared environment is required before system testing starts; high-risk tests must pass before system testing is considered complete. Which classification fits?",
+      "prompt": "A prepared environment is required before system testing starts; high-risk tests must pass before system testing is considered complete. Which classification fits?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Environment readiness is an entry criterion; high-risk tests passing is an exit criterion."
+        },
+        {
+          "id": "b",
+          "text": "Both are exit criteria."
+        },
+        {
+          "id": "c",
+          "text": "Both are entry criteria."
+        },
+        {
+          "id": "d",
+          "text": "The first is an exit criterion; the second an entry criterion."
+        }
+      ],
+      "originalKey": "a",
+      "shuffleSafe": true,
+      "objective": "FL-5.1.3",
+      "chapter": 5,
+      "level": "K2",
+      "explanation": "Entry criteria identify prerequisites for starting an activity; exit criteria define conditions for completion."
+    },
+    {
+      "id": "lo-5.1.4",
+      "sourceId": "FL-5.1.4",
+      "sourceHeading": "A task has an optimistic estimate of 6 hours, most likely 9 hours and pessimistic 18 hours. Using E=(a+4m+b)/6, what is the expected effort?",
+      "prompt": "A task has an optimistic estimate of 6 hours, most likely 9 hours and pessimistic 18 hours. Using E=(a+4m+b)/6, what is the expected effort?",
+      "options": [
+        {
+          "id": "a",
+          "text": "33 hours"
+        },
+        {
+          "id": "b",
+          "text": "10 hours"
+        },
+        {
+          "id": "c",
+          "text": "9 hours"
+        },
+        {
+          "id": "d",
+          "text": "11 hours"
+        }
+      ],
+      "originalKey": "b",
+      "shuffleSafe": true,
+      "objective": "FL-5.1.4",
+      "chapter": 5,
+      "level": "K3",
+      "explanation": "The weighted estimate is (6+36+18)/6=10. 9 is the most likely value; 11 is the simple average; 33 is the sum."
+    },
+    {
+      "id": "lo-5.1.5",
+      "sourceId": "FL-5.1.5",
+      "sourceHeading": "A has risk score 12, B has 20, C has 8. B requires C to run successfully first; A has no dependencies. With highest available risk first, which order is valid?",
+      "prompt": "A has risk score 12, B has 20, C has 8. B requires C to run successfully first; A has no dependencies. With highest available risk first, which order is valid?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C, B, A"
+        },
+        {
+          "id": "b",
+          "text": "A, B, C"
+        },
+        {
+          "id": "c",
+          "text": "A, C, B"
+        },
+        {
+          "id": "d",
+          "text": "B, A, C"
+        }
+      ],
+      "originalKey": "c",
+      "shuffleSafe": true,
+      "objective": "FL-5.1.5",
+      "chapter": 5,
+      "level": "K3",
+      "explanation": "Initially B is unavailable. A has the highest risk among available A and C. Then C unlocks B. Other orders violate dependency or the stated priority rule."
+    },
+    {
+      "id": "lo-5.1.6",
+      "sourceId": "FL-5.1.6",
+      "sourceHeading": "What does the test pyramid typically recommend?",
+      "prompt": "What does the test pyramid typically recommend?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Only end-to-end tests"
+        },
+        {
+          "id": "b",
+          "text": "An equal number of tests at every level regardless of cost"
+        },
+        {
+          "id": "c",
+          "text": "Replacing every lower-level test with manual UI tests"
+        },
+        {
+          "id": "d",
+          "text": "Many fast lower-level tests, fewer expensive higher-level tests"
+        }
+      ],
+      "originalKey": "d",
+      "shuffleSafe": true,
+      "objective": "FL-5.1.6",
+      "chapter": 5,
+      "level": "K1",
+      "explanation": "The pyramid encourages a larger foundation of fast, isolated tests and smaller upper layers of broader tests."
+    },
+    {
+      "id": "lo-5.1.7",
+      "sourceId": "FL-5.1.7",
+      "sourceHeading": "A team wants business-facing examples that support development and separate performance tests that critique the product. Which testing quadrants best match?",
+      "prompt": "A team wants business-facing examples that support development and separate performance tests that critique the product. Which testing quadrants best match?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Q2 for business-facing development support; Q4 for technology-facing product critique."
+        },
+        {
+          "id": "b",
+          "text": "Q4 for both."
+        },
+        {
+          "id": "c",
+          "text": "Q1 for business-facing development support and Q2 for performance critique."
+        },
+        {
+          "id": "d",
+          "text": "Q3 for both."
+        }
+      ],
+      "originalKey": "a",
+      "shuffleSafe": true,
+      "objective": "FL-5.1.7",
+      "chapter": 5,
+      "level": "K2",
+      "explanation": "Q2 includes functional examples supporting the team; Q4 includes technology-facing non-functional critique. Q1 is technology-facing support; Q3 is business-facing critique."
+    },
+    {
+      "id": "lo-5.2.1",
+      "sourceId": "FL-5.2.1",
+      "sourceHeading": "Which two attributes are commonly used to determine a risk level?",
+      "prompt": "Which two attributes are commonly used to determine a risk level?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Code length and branch count"
+        },
+        {
+          "id": "b",
+          "text": "Likelihood and impact"
+        },
+        {
+          "id": "c",
+          "text": "Test count and developer count"
+        },
+        {
+          "id": "d",
+          "text": "Priority and test duration only"
+        }
+      ],
+      "originalKey": "b",
+      "shuffleSafe": true,
+      "objective": "FL-5.2.1",
+      "chapter": 5,
+      "level": "K1",
+      "explanation": "Risk level reflects the likelihood of an adverse event and its impact. Other measurements can inform those estimates."
+    },
+    {
+      "id": "lo-5.2.2",
+      "sourceId": "FL-5.2.2",
+      "sourceHeading": "A test environment will arrive late; separately, incorrect payroll calculations could harm employees. How are these risks classified?",
+      "prompt": "A test environment will arrive late; separately, incorrect payroll calculations could harm employees. How are these risks classified?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Both are project risks."
+        },
+        {
+          "id": "b",
+          "text": "Environment delay: product risk; payroll failure: project risk."
+        },
+        {
+          "id": "c",
+          "text": "Environment delay: project risk; incorrect payroll: product risk."
+        },
+        {
+          "id": "d",
+          "text": "Both are product risks."
+        }
+      ],
+      "originalKey": "c",
+      "shuffleSafe": true,
+      "objective": "FL-5.2.2",
+      "chapter": 5,
+      "level": "K2",
+      "explanation": "Project risks threaten delivery objectives; product risks concern adverse product quality consequences."
+    },
+    {
+      "id": "lo-5.2.3",
+      "sourceId": "FL-5.2.3",
+      "sourceHeading": "Risk analysis identifies payments as high impact and likely to fail, while a cosmetic preference is low risk. How should the test scope respond?",
+      "prompt": "Risk analysis identifies payments as high impact and likely to fail, while a cosmetic preference is low risk. How should the test scope respond?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Test both features with identical effort regardless of risk."
+        },
+        {
+          "id": "b",
+          "text": "Test only cosmetic preferences because they are easier."
+        },
+        {
+          "id": "c",
+          "text": "Skip payment testing to avoid revealing failures."
+        },
+        {
+          "id": "d",
+          "text": "Allocate more thorough coverage and suitable techniques to payments, while selecting proportionate tests for the cosmetic feature."
+        }
+      ],
+      "originalKey": "d",
+      "shuffleSafe": true,
+      "objective": "FL-5.2.3",
+      "chapter": 5,
+      "level": "K2",
+      "explanation": "Risk analysis influences thoroughness, techniques, levels, types and effort; low-risk features can still merit coverage."
+    },
+    {
+      "id": "lo-5.2.4",
+      "sourceId": "FL-5.2.4",
+      "sourceHeading": "A payment defect could cause large losses. Which is an appropriate mitigation after product risk analysis?",
+      "prompt": "A payment defect could cause large losses. Which is an appropriate mitigation after product risk analysis?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Add targeted high-risk tests, review the design and evaluate residual risk with stakeholders."
+        },
+        {
+          "id": "b",
+          "text": "Ignore the risk because another feature passes."
+        },
+        {
+          "id": "c",
+          "text": "Count the risk as resolved without evidence."
+        },
+        {
+          "id": "d",
+          "text": "Increase unrelated low-risk tests instead."
+        }
+      ],
+      "originalKey": "a",
+      "shuffleSafe": true,
+      "objective": "FL-5.2.4",
+      "chapter": 5,
+      "level": "K2",
+      "explanation": "Mitigation reduces likelihood or impact through targeted actions. Other responses may include acceptance, transfer or contingency planning as appropriate."
+    },
+    {
+      "id": "lo-5.3.1",
+      "sourceId": "FL-5.3.1",
+      "sourceHeading": "Which is a commonly used test progress metric?",
+      "prompt": "Which is a commonly used test progress metric?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Number of calendar months in a year"
+        },
+        {
+          "id": "b",
+          "text": "Number of executed tests compared with planned tests"
+        },
+        {
+          "id": "c",
+          "text": "Number of colors in the interface"
+        },
+        {
+          "id": "d",
+          "text": "Number of words in the repository name"
+        }
+      ],
+      "originalKey": "b",
+      "shuffleSafe": true,
+      "objective": "FL-5.3.1",
+      "chapter": 5,
+      "level": "K1",
+      "explanation": "Executed versus planned tests provides progress information; other relevant measures include coverage, defects and risk."
+    },
+    {
+      "id": "lo-5.3.2",
+      "sourceId": "FL-5.3.2",
+      "sourceHeading": "During execution, management needs current progress and blockers; after testing, stakeholders need outcomes and residual risks. Which reports fit?",
+      "prompt": "During execution, management needs current progress and blockers; after testing, stakeholders need outcomes and residual risks. Which reports fit?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Test completion report, then test progress report."
+        },
+        {
+          "id": "b",
+          "text": "Source code review notes only."
+        },
+        {
+          "id": "c",
+          "text": "Test progress report, then test completion report."
+        },
+        {
+          "id": "d",
+          "text": "Two defect reports only."
+        }
+      ],
+      "originalKey": "c",
+      "shuffleSafe": true,
+      "objective": "FL-5.3.2",
+      "chapter": 5,
+      "level": "K2",
+      "explanation": "Progress reports support ongoing monitoring and control; completion reports summarize final outcomes, deviations and unresolved risks."
+    },
+    {
+      "id": "lo-5.3.3",
+      "sourceId": "FL-5.3.3",
+      "sourceHeading": "A release manager has five minutes to assess whether testing supports a release decision. Which communication is most useful?",
+      "prompt": "A release manager has five minutes to assess whether testing supports a release decision. Which communication is most useful?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Send every raw execution log without interpretation."
+        },
+        {
+          "id": "b",
+          "text": "Report only the pass percentage, omitting untested risks."
+        },
+        {
+          "id": "c",
+          "text": "Report that testing is complete without evidence."
+        },
+        {
+          "id": "d",
+          "text": "Summarize high-risk coverage, failures, blockers, residual risks and decisions needed."
+        }
+      ],
+      "originalKey": "d",
+      "shuffleSafe": true,
+      "objective": "FL-5.3.3",
+      "chapter": 5,
+      "level": "K2",
+      "explanation": "Communication should be tailored to audience and decision needs. Raw counts without context can obscure risk."
+    },
+    {
+      "id": "lo-5.4.1",
+      "sourceId": "FL-5.4.1",
+      "sourceHeading": "A defect is reported in build 8 but cannot be reproduced in build 9 using changed test data. How does configuration management help?",
+      "prompt": "A defect is reported in build 8 but cannot be reproduced in build 9 using changed test data. How does configuration management help?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Identify exact versions of test objects, data and testware so the original conditions can be reproduced."
+        },
+        {
+          "id": "b",
+          "text": "Guarantee build 9 has no defects."
+        },
+        {
+          "id": "c",
+          "text": "Replace execution with version history."
+        },
+        {
+          "id": "d",
+          "text": "Make test environments identical without any configuration work."
+        }
+      ],
+      "originalKey": "a",
+      "shuffleSafe": true,
+      "objective": "FL-5.4.1",
+      "chapter": 5,
+      "level": "K2",
+      "explanation": "Configuration management identifies, controls and tracks versions, enabling reproducibility and traceability."
+    },
+    {
+      "id": "lo-5.5.1",
+      "sourceId": "FL-5.5.1",
+      "sourceHeading": "On build 5.2, a signed-in user requests an invoice for order 41; the UI displays a blank page instead of a PDF. Which defect report provides the most actionable evidence?",
+      "prompt": "On build 5.2, a signed-in user requests an invoice for order 41; the UI displays a blank page instead of a PDF. Which defect report provides the most actionable evidence?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Test failed; expected PDF, with no build or inputs."
+        },
+        {
+          "id": "b",
+          "text": "Build 5.2; signed-in user; open order 41 and request invoice; expected PDF; actual blank page; attach screenshot and timestamp."
+        },
+        {
+          "id": "c",
+          "text": "Invoice is bad; fix it now."
+        },
+        {
+          "id": "d",
+          "text": "The developer made a mistake; severity critical, no steps."
+        }
+      ],
+      "originalKey": "b",
+      "shuffleSafe": true,
+      "objective": "FL-5.5.1",
+      "chapter": 5,
+      "level": "K3",
+      "explanation": "The first report captures environment/version, preconditions, steps, expected and observed result and evidence. The others omit reproduction context or assert blame."
+    },
+    {
+      "id": "lo-6.1.1",
+      "sourceId": "FL-6.1.1",
+      "sourceHeading": "A team needs traceability of cases/results, automated examination of source without execution, and repeatable execution of regression checks. Which tool categories fit?",
+      "prompt": "A team needs traceability of cases/results, automated examination of source without execution, and repeatable execution of regression checks. Which tool categories fit?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Performance measurement for all three"
+        },
+        {
+          "id": "b",
+          "text": "Configuration management only"
+        },
+        {
+          "id": "c",
+          "text": "Test management, static analysis, test execution respectively"
+        },
+        {
+          "id": "d",
+          "text": "Static analysis, test execution, test management respectively"
+        }
+      ],
+      "originalKey": "c",
+      "shuffleSafe": true,
+      "objective": "FL-6.1.1",
+      "chapter": 6,
+      "level": "K2",
+      "explanation": "Management tools support case/result tracking; static analyzers examine artifacts; execution tools run checks. Choose according to the activity."
+    },
+    {
+      "id": "lo-6.2.1",
+      "sourceId": "FL-6.2.1",
+      "sourceHeading": "Which is a realistic benefit and risk of test automation?",
+      "prompt": "Which is a realistic benefit and risk of test automation?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Guaranteed defect-free software, with no maintenance cost."
+        },
+        {
+          "id": "b",
+          "text": "Complete replacement of human judgment, with no skill requirements."
+        },
+        {
+          "id": "c",
+          "text": "Elimination of all testing costs, with no risks."
+        },
+        {
+          "id": "d",
+          "text": "Faster repeatable feedback, with ongoing maintenance effort and possible false confidence."
+        }
+      ],
+      "originalKey": "d",
+      "shuffleSafe": true,
+      "objective": "FL-6.2.1",
+      "chapter": 6,
+      "level": "K1",
+      "explanation": "Automation supports repeatability and speed, but requires investment, maintenance and suitable test design; it does not replace judgment."
+    }
+  ],
+  "selection": [
+    "lo-1.1.1",
+    "lo-1.5.2",
+    "lo-1.1.2",
+    "lo-1.2.1",
+    "lo-1.3.1",
+    "lo-1.4.1",
+    "lo-1.4.4",
+    "lo-1.5.3",
+    "lo-2.1.2",
+    "lo-2.1.3",
+    "lo-2.1.5",
+    "lo-2.1.6",
+    "lo-2.2.1",
+    "lo-2.2.3",
+    "lo-3.2.1",
+    "lo-3.2.5",
+    "lo-3.1.2",
+    "lo-3.2.4",
+    "lo-4.1.1",
+    "lo-4.2.1",
+    "lo-4.2.2",
+    "lo-4.2.3",
+    "lo-4.2.4",
+    "lo-4.3.1",
+    "lo-4.3.2",
+    "lo-4.3.3",
+    "lo-4.4.2",
+    "lo-4.5.2",
+    "lo-4.5.3",
+    "lo-5.1.3",
+    "lo-5.1.4",
+    "lo-5.1.5",
+    "lo-5.1.7",
+    "lo-5.2.2",
+    "lo-5.2.3",
+    "lo-5.3.1",
+    "lo-5.3.2",
+    "lo-5.5.1",
+    "lo-6.1.1",
+    "lo-6.2.1"
+  ]
+}

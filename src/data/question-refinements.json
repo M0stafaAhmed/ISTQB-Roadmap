@@ -1,0 +1,466 @@
+{
+  "edition": 2,
+  "sourceCommit": "1c036df42982c1297ad999fd355c44183ed088d5",
+  "patches": {
+    "ch1-q8": {
+      "prompt": "What happens during test completion?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Test cases are designed."
+        },
+        {
+          "id": "b",
+          "text": "Results and lessons are consolidated and useful testware archived."
+        },
+        {
+          "id": "c",
+          "text": "Every outstanding defect must be fixed before completion."
+        }
+      ],
+      "originalKey": "b",
+      "explanation": "Test completion consolidates results, outstanding issues, useful testware and lessons learned.",
+      "shuffleSafe": true
+    },
+    "ch1-q9": {
+      "prompt": "What does the principle that tests wear out mean?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Repeated tests always reveal the same defects."
+        },
+        {
+          "id": "b",
+          "text": "Unchanged tests tend to reveal fewer new defects over time."
+        },
+        {
+          "id": "c",
+          "text": "Defects cannot cluster."
+        }
+      ],
+      "originalKey": "b",
+      "explanation": "Refresh tests and data to discover different defects; repeat useful regression tests when appropriate.",
+      "shuffleSafe": true
+    },
+    "ch1-q10": {
+      "prompt": "What does the absence-of-defects fallacy mean?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Passing tests proves no defects exist."
+        },
+        {
+          "id": "b",
+          "text": "Testing always depends on the programming language."
+        },
+        {
+          "id": "c",
+          "text": "A product can meet specified requirements yet fail to meet actual user needs."
+        }
+      ],
+      "originalKey": "c",
+      "explanation": "A system can satisfy specified requirements without being useful to its intended users.",
+      "shuffleSafe": true
+    },
+    "ch1-q11": {
+      "prompt": "Which action addresses the principle that tests wear out?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Use only the same input forever."
+        },
+        {
+          "id": "b",
+          "text": "Ignore new risks."
+        },
+        {
+          "id": "c",
+          "text": "Update or add tests and data where useful."
+        }
+      ],
+      "originalKey": "c",
+      "explanation": "Tests can become less effective at finding new defects if unchanged; targeted renewal helps.",
+      "shuffleSafe": true
+    },
+    "ch1-q13": {
+      "prompt": "During which activity is progress compared with the test plan and exit criteria?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Test monitoring."
+        },
+        {
+          "id": "b",
+          "text": "Test design."
+        },
+        {
+          "id": "c",
+          "text": "Debugging."
+        }
+      ],
+      "originalKey": "a",
+      "explanation": "Monitoring compares actual progress against planned criteria; control adjusts actions when necessary.",
+      "shuffleSafe": true
+    },
+    "ch1-q16": {
+      "prompt": "Which arrangement provides a degree of independence in testing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The author reviews only their own work."
+        },
+        {
+          "id": "b",
+          "text": "A different person evaluates the author's work."
+        },
+        {
+          "id": "c",
+          "text": "The author changes the names of their test cases."
+        }
+      ],
+      "originalKey": "b",
+      "explanation": "Independence comes from separation of evaluator and author, with different possible organizational degrees.",
+      "shuffleSafe": true
+    },
+    "ch1-q19": {
+      "prompt": "What activity belongs to test completion?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Design every new test case."
+        },
+        {
+          "id": "b",
+          "text": "Reflect on lessons learned and archive useful testware."
+        },
+        {
+          "id": "c",
+          "text": "Retest every open defect regardless of context."
+        }
+      ],
+      "originalKey": "b",
+      "explanation": "Completion summarizes outcomes, remaining issues and lessons.",
+      "shuffleSafe": true
+    },
+    "ch2-q15": {
+      "prompt": "Why is regression testing valuable during maintenance?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It can reveal unintended adverse effects of changes."
+        },
+        {
+          "id": "b",
+          "text": "It only evaluates usability and security."
+        },
+        {
+          "id": "c",
+          "text": "It replaces all other testing."
+        }
+      ],
+      "originalKey": "a",
+      "explanation": "Regression checks for unintended consequences; passing cannot prove that no new defects exist.",
+      "shuffleSafe": true
+    },
+    "ch3-q8": {
+      "prompt": "What is a limitation of static testing compared with dynamic testing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It cannot directly observe a failure that manifests only during execution."
+        },
+        {
+          "id": "b",
+          "text": "It is always more expensive."
+        },
+        {
+          "id": "c",
+          "text": "It necessarily delays development."
+        }
+      ],
+      "originalKey": "a",
+      "explanation": "Static testing can reveal causes of failures without executing the object, but does not observe runtime failure behavior directly.",
+      "shuffleSafe": true
+    },
+    "ch4-q4": {
+      "prompt": "An integer input is valid from 1 to 100 inclusive; all other integers are rejected. How many equivalence partitions cover this specified domain?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        }
+      ],
+      "originalKey": "c",
+      "explanation": "There are three partitions: less than 1, 1–100 inclusive and greater than 100.",
+      "shuffleSafe": true
+    },
+    "ch4-q7": {
+      "prompt": "What does 100% statement coverage mean?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Every executable statement has been executed at least once."
+        },
+        {
+          "id": "b",
+          "text": "Every branch has been executed."
+        },
+        {
+          "id": "c",
+          "text": "Only positive scenarios have been tested."
+        }
+      ],
+      "originalKey": "a",
+      "explanation": "Statement coverage counts executable statements, not physical source lines. Complete statement coverage does not imply complete branch coverage.",
+      "shuffleSafe": true
+    },
+    "ch4-q10": {
+      "prompt": "Which approach combines learning, test design and execution within a guided session, adapting tests as findings emerge?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Equivalence partitioning."
+        },
+        {
+          "id": "b",
+          "text": "Exploratory testing."
+        },
+        {
+          "id": "c",
+          "text": "Decision table testing."
+        }
+      ],
+      "originalKey": "b",
+      "explanation": "Exploratory testing integrates learning and execution; a charter and prior planning are compatible with it.",
+      "shuffleSafe": true
+    },
+    "final-q6": {
+      "prompt": "What is regression testing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Testing after a change to detect unintended adverse effects."
+        },
+        {
+          "id": "b",
+          "text": "Testing only in the final phase."
+        },
+        {
+          "id": "c",
+          "text": "Testing performed exclusively by developers."
+        }
+      ],
+      "originalKey": "a",
+      "explanation": "Regression testing addresses unintended effects of change, not only bug fixes.",
+      "shuffleSafe": true
+    },
+    "final-q17": {
+      "prompt": "What is regression testing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Testing after changes to detect unintended adverse effects."
+        },
+        {
+          "id": "b",
+          "text": "Testing only before the first release."
+        },
+        {
+          "id": "c",
+          "text": "Testing only for performance."
+        }
+      ],
+      "originalKey": "a",
+      "explanation": "Changes may affect previously working behavior; regression checks relevant areas.",
+      "shuffleSafe": true
+    },
+    "final-q36": {
+      "prompt": "What does 100% statement coverage mean?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Every executable statement has been exercised at least once."
+        },
+        {
+          "id": "b",
+          "text": "All possible inputs have been tested."
+        },
+        {
+          "id": "c",
+          "text": "Every branch is necessarily covered."
+        }
+      ],
+      "originalKey": "a",
+      "explanation": "Executable statements are the coverage items, not physical lines or all branches.",
+      "shuffleSafe": true
+    },
+    "final-q37": {
+      "prompt": "What does branch coverage measure?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The proportion of defined control-flow branches exercised."
+        },
+        {
+          "id": "b",
+          "text": "The proportion of users satisfied."
+        },
+        {
+          "id": "c",
+          "text": "The number of automated user interface scripts."
+        }
+      ],
+      "originalKey": "a",
+      "explanation": "Branch coverage measures executed branches divided by the total branches in the control-flow model.",
+      "shuffleSafe": true
+    },
+    "final-q59": {
+      "prompt": "Why is human testing judgment still valuable alongside automation?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Exploratory evaluation may require interpreting unexpected observations and adapting tests."
+        },
+        {
+          "id": "b",
+          "text": "Automated tests cannot execute repeatedly."
+        },
+        {
+          "id": "c",
+          "text": "Manual testing is always more effective."
+        }
+      ],
+      "originalKey": "a",
+      "explanation": "Human judgment supports exploration and interpretation; automation is useful for repeatable checks. Neither universally replaces the other.",
+      "shuffleSafe": true
+    },
+    "final-q69": {
+      "prompt": "What is a defect?",
+      "options": [
+        {
+          "id": "a",
+          "text": "An imperfection or deficiency in a work product that does not meet its requirements or specifications."
+        },
+        {
+          "id": "b",
+          "text": "An observed event in which a running system fails to behave as expected."
+        },
+        {
+          "id": "c",
+          "text": "A human action that produces an incorrect result."
+        }
+      ],
+      "originalKey": "a",
+      "explanation": "A defect is a flaw in a work product; a failure is an observed incorrect behavior, and an error is a human mistake.",
+      "shuffleSafe": true
+    },
+    "final-q88": {
+      "prompt": "What distinguishes functional from non-functional testing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Functional testing evaluates what a system does; non-functional testing evaluates quality characteristics of its behavior."
+        },
+        {
+          "id": "b",
+          "text": "Functional testing is always manual."
+        },
+        {
+          "id": "c",
+          "text": "The distinction depends only on whether tests are automated."
+        }
+      ],
+      "originalKey": "a",
+      "explanation": "Functional and non-functional testing address different objectives, independent of automation.",
+      "shuffleSafe": true
+    },
+    "final-q89": {
+      "prompt": "What is a key goal of security testing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "To evaluate security behavior and identify vulnerabilities or weaknesses."
+        },
+        {
+          "id": "b",
+          "text": "To improve application speed directly."
+        },
+        {
+          "id": "c",
+          "text": "To validate visual design alone."
+        }
+      ],
+      "originalKey": "a",
+      "explanation": "Security testing provides evidence about security and weaknesses. Debugging and remediation are separate activities.",
+      "shuffleSafe": true
+    },
+    "final-q95": {
+      "prompt": "Which best describes alpha testing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Acceptance testing in the developer's test environment by roles outside the development organization."
+        },
+        {
+          "id": "b",
+          "text": "Testing exclusively by internal developers before every beta release."
+        },
+        {
+          "id": "c",
+          "text": "Testing database throughput under increasing load."
+        }
+      ],
+      "originalKey": "a",
+      "explanation": "Alpha testing is a form of acceptance testing performed by roles external to the development organization in the developer's test environment.",
+      "shuffleSafe": true
+    },
+    "ch1-q3": {
+      "prompt": "What is the purpose of testing?",
+      "options": [
+        {
+          "id": "a",
+          "text": "To ensure software has no bugs."
+        },
+        {
+          "id": "b",
+          "text": "To increase confidence in the software by identifying defects."
+        },
+        {
+          "id": "c",
+          "text": "To reduce the number of developers needed."
+        }
+      ],
+      "originalKey": "b",
+      "explanation": "Testing supplies evidence about quality and reduces risk; a passing test suite cannot prove there are no remaining defects. Options a and c claim an impossible guarantee or an unrelated staffing goal.",
+      "shuffleSafe": true
+    },
+    "ch1-q4": {
+      "prompt": "What is the difference between testing and debugging?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Testing identifies defects; debugging fixes them."
+        },
+        {
+          "id": "b",
+          "text": "Testing fixes defects; debugging identifies them."
+        },
+        {
+          "id": "c",
+          "text": "Testing and debugging are the same."
+        }
+      ],
+      "originalKey": "a",
+      "explanation": "Testing can reveal failures or defects; debugging investigates and removes causes. The original key reverses these activities. Option a is the closest available answer, though dynamic testing generally reveals failures.",
+      "shuffleSafe": true
+    }
+  }
+}
