@@ -40,7 +40,7 @@ const identity=r=>JSON.stringify([r.reference,r.name,r.policy,r.results]);
 export function createRegistryHandler({store,origin,environment,adminKey,clock=()=>new Date(),makeId=()=>randomBytes(16).toString('hex'),maxRows=MAX_ROWS}){
  const headers={'X-Frame-Options':'DENY','Cache-Control':'private, no-store','X-Content-Type-Options':'nosniff','X-Robots-Tag':'noindex, nofollow','Referrer-Policy':'no-referrer'};
  const json=(x,status=200)=>Response.json(x,{status,headers});
- const checkAdmin=req=>typeof adminKey==='string'&&adminKey.length>=32&&timingSafeEqual(digest(req.headers.get('authorization')??''),digest('Bearer '+adminKey));
+ const checkAdmin=req=>typeof adminKey==='string'&&adminKey.length>=12&&timingSafeEqual(digest(req.headers.get('authorization')??''),digest('Bearer '+adminKey));
  const read=async()=>{const result=await store.read();if(!validateRegistryRows(result.rows,environment))throw Error('Invalid registry contents.');return result};
  const urlFor=r=>new URL('/verify/?id='+r.lookupId,origin).href;
  async function mutate(change){

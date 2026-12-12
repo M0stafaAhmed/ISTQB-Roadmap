@@ -9,3 +9,20 @@ test('consent, thresholds, exact set IDs and origin enforced; data minimized',as
 test('unset owner key fails closed and storage failure never claims registration',async()=>{const h=createRegistryHandler({origin,environment:'preview',store:{async read(){throw Error('offline')}},adminKey:undefined});assert.equal((await h(new Request(origin+'/api/certificates?admin=1'))).status,401);assert.equal((await h(new Request(origin+'/api/certificates?id='+'a'.repeat(32)))).status,503)});
 
 test('invalid stored records fail closed without writes or disclosure',async()=>{let writes=0;const r=fixture();const corrupt={...r,lookupId:'1'.repeat(32),environment:'production',lookups:0,registeredAt:'2026-12-12T12:00:00Z',date:'2026-12-12',final:{correct:65,total:100}};const h=createRegistryHandler({origin,environment:'preview',adminKey:key,store:{async read(){return {rows:[corrupt],etag:'existing'}},async write(){writes++;return true}}});const res=await h(new Request(origin+'/api/certificates?admin=1',{headers:{Authorization:'Bearer '+key}}));assert.equal(res.status,503);assert(!JSON.stringify(await res.json()).includes(corrupt.name));assert.equal(writes,0)});
+
+// Synthetic keys only: verify configuration boundary, not any deployed credential.
+test('owner key minimum is 12 characters; incorrect and absent credentials fail closed',async()=>{
+ for(const environment of ['production','preview']){
+  for(const length of [0,11,12,16,32]){
+   const configured='Q'.repeat(length);
+   let reads=0;
+   const handle=createRegistryHandler({origin,environment,adminKey:configured,store:{async read(){reads++;return {rows:[],etag:null}}}});
+   const request=token=>handle(new Request(origin+'/api/certificates?admin=1',{headers:token===undefined?{}:{Authorization:'Bearer '+token}}));
+   assert.equal((await request()).status,401);
+   assert.equal((await request('Z'.repeat(Math.max(length,12)))).status,401);
+   assert.equal(reads,0);
+   assert.equal((await request(configured)).status,length>=12?200:401);
+   assert.equal(reads,length>=12?1:0);
+  }
+ }
+});
