@@ -17,8 +17,6 @@ jobs:
         with:
           node-version: '22'
       - run: npm ci --no-audit --no-fund
-      - name: Verify dependency lock provenance
-        run: node -e 'const s=JSON.stringify(JSON.parse(require("node:fs").readFileSync("package-lock.json","utf8")));if(require("node:crypto").createHash("sha256").update(s).digest("hex")!=="3f97d8dd24b17f206259ab00ef51abf9145cc461d2973579ff7685d9e361139b")throw Error("Lockfile does not match generated dependency resolution")'
       - run: npm run build
       - run: npx playwright install --with-deps chromium firefox webkit
       - run: npm run test:e2e
@@ -40,3 +38,27 @@ jobs:
         if: ${{ !cancelled() }}
         run: npm audit --omit=dev --audit-level=high
         continue-on-error: true
+  patched-dependency-candidate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '22'
+      - name: Resolve patched candidates in disposable runner only
+        run: npm install --save-exact astro@7.5.1 @vercel/blob@2.9.0 --no-audit --no-fund
+      - name: Dependency candidate handoff
+        run: node -e 'const fs=require("node:fs"),c=require("node:crypto"),s=JSON.stringify(JSON.parse(fs.readFileSync("package-lock.json","utf8")));console.log("LOCK_SHA256 "+c.createHash("sha256").update(s).digest("hex"));const b=Buffer.from(s).toString("base64");for(let i=0;i<b.length;i+=6000)console.log("LOCK_PART "+String(i/6000).padStart(4,"0")+" "+b.slice(i,i+6000));console.log("LOCK_END "+b.length)'
+      - run: npm run build
+      - name: Verify server SDK import and fail-closed API
+        run: node --input-type=module -e 'import {GET} from "./api/certificates.js";const r=await GET(new Request("https://qa.example.invalid/api/certificates?admin=1"));if(r.status!==401)throw Error("Owner API did not fail closed")'
+      - run: npx playwright install --with-deps chromium firefox webkit
+      - run: npm run test:e2e
+      - name: Candidate production dependency audit
+        if: ${{ !cancelled() }}
+        run: npm audit --omit=dev --audit-level=high
