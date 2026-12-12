@@ -17,7 +17,7 @@ test('corrected practice item, shuffled option identity, flag, reload and result
 });
 test('exam answer withheld until submission and expiration survives reload',async({page})=>{
  await page.goto('/assessment/final/');await page.selectOption('#duration','60');await page.locator('#start').click();await expect(page.locator('#check')).toBeHidden();await page.locator('input[name=choice][value=b]').check();await expect(page.locator('#feedback')).toBeHidden();
- await page.evaluate(k=>{const s=JSON.parse(localStorage.getItem(k));s.attempts.final.startedAt=Date.now()-3601000;s.attempts.final.deadline=Date.now()-1000;localStorage.setItem(k,JSON.stringify(s))},key);
+ await page.evaluate(k=>{const s=JSON.parse(localStorage.getItem(k));const now=Date.now();s.attempts.final.startedAt=now-3601000;s.attempts.final.deadline=now-1000;localStorage.setItem(k,JSON.stringify(s))},key);
  await page.reload();await page.locator('#resume-attempt').click();await expect(page.locator('#results')).toContainText('TIME EXPIRED');await expect(page.locator('#results')).toContainText('/100');await expect(page.locator('#session')).toBeHidden();
 });
 test('interactive labs and narrow-screen navigation',async({page})=>{
