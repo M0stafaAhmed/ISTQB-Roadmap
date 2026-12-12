@@ -3,7 +3,7 @@
 Independent, non-accredited study companion for CTFL syllabus v4.0.1. Not an official ISTQB product or official examination material.
 
 ## Run
-Node 22 recommended. `npm ci`, `npm test`, `npm run dev`, `npm run build`, `npm run preview`. Browser acceptance: `npx playwright install --with-deps chromium firefox webkit`, then `npm run test:e2e`.
+Node 22.23.4 or newer required by Astro 7.5.1 (CI uses Node 22). `npm ci`, `npm test`, `npm run dev`, `npm run build`, `npm run preview`. Browser acceptance: `npx playwright install --with-deps chromium firefox webkit`, then `npm run test:e2e`.
 
 ## Inventory
 Four-week roadmap, 19 lessons, 14 milestones, 244 unique practice questions (180 original + 64 objective items), six chapter sets, six objective sets, 100-question extended final and 40-question independent mock. Original HTML and answer data are preserved; edition-2 overlays provide corrected learner delivery. Full independent academic and glossary validation remains outstanding. No claim of official certification.
