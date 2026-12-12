@@ -10,19 +10,20 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
           persist-credentials: false
-      - uses: actions/setup-node@v6
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
         with:
           node-version: '22'
-      - run: npm install --no-audit --no-fund
-      - name: Dependency lock handoff
-        run: node -e 'const fs=require("node:fs"),c=require("node:crypto"),s=JSON.stringify(JSON.parse(fs.readFileSync("package-lock.json","utf8"))); console.log("LOCK_SHA256 "+c.createHash("sha256").update(s).digest("hex")); const b=Buffer.from(s).toString("base64");for(let i=0;i<b.length;i+=6000) console.log("LOCK_PART "+String(i/6000).padStart(4,"0")+" "+b.slice(i,i+6000));console.log("LOCK_END "+b.length)'
+      - run: npm ci --no-audit --no-fund
+      - name: Verify dependency lock provenance
+        run: node -e 'const s=JSON.stringify(JSON.parse(require("node:fs").readFileSync("package-lock.json","utf8")));if(require("node:crypto").createHash("sha256").update(s).digest("hex")!=="3f97d8dd24b17f206259ab00ef51abf9145cc461d2973579ff7685d9e361139b")throw Error("Lockfile does not match generated dependency resolution")'
       - run: npm run build
       - run: npx playwright install --with-deps chromium firefox webkit
       - run: npm run test:e2e
       - name: Lighthouse representative mobile pages
+        if: ${{ !cancelled() }}
         run: |
           npm run preview -- --host 127.0.0.1 --port 4321 >/tmp/testcraft-preview.log 2>&1 &
           SERVER_PID=$!
@@ -36,5 +37,6 @@ jobs:
           done
           node scripts/lighthouse-summary.mjs
       - name: Production dependency audit
+        if: ${{ !cancelled() }}
         run: npm audit --omit=dev --audit-level=high
         continue-on-error: true

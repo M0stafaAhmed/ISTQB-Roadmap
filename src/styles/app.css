@@ -20,3 +20,5 @@
 /* Keyboard focus and reflow safeguards; existing color palette retained. */
 html{scroll-padding-top:90px}.sidebar a:focus-visible,.number-grid button:focus-visible{outline-offset:1px}.sidebar nav{padding:3px}.registry-card summary,.cert-breakdown summary{min-height:24px}.registry-admin td{overflow-wrap:anywhere}.panel a:not(.primary):not(.secondary):not(.brand){text-underline-offset:.16em}.panel p a,.panel small a{text-decoration:underline}.skip:focus{position:fixed}.task label{min-width:0}.task a{white-space:normal}
 @media(max-width:380px){.topbar{gap:6px;padding-inline:8px}.breadcrumb{min-width:0;overflow-wrap:anywhere}.icon-button{padding-inline:10px}.certificate-preview-panel .task{align-items:flex-start;flex-wrap:nowrap}.overview-tools{width:100%}}
+
+footer a{text-decoration:underline;text-underline-offset:.16em}
