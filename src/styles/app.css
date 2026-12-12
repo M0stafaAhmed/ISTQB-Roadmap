@@ -46,9 +46,11 @@ footer a{text-decoration:underline;text-underline-offset:.16em}
 :root[data-theme-transition=light]::view-transition-new(root),
 :root[data-theme-transition=dark]::view-transition-old(root){
  z-index:1;
- mask-image:linear-gradient(225deg,#000 49%,rgba(0,0,0,.72) 49.6%,transparent 50.5%);
- mask-size:300% 300%;mask-repeat:no-repeat;
- animation:tc-blueprint-sweep 440ms cubic-bezier(.55,.06,.24,1) both;
+ /* Shorter mask travel makes the reveal occupy most of the timeline.
+    The wider feather blends the two snapshots instead of snapping at the edge. */
+ mask-image:linear-gradient(225deg,#000 46.5%,rgba(0,0,0,.5) 50%,transparent 53.5%);
+ mask-size:220% 220%;mask-repeat:no-repeat;
+ animation:tc-blueprint-sweep 1000ms cubic-bezier(.37,0,.63,1) both;
 }
 :root[data-theme-transition=dark]::view-transition-old(root){animation-direction:reverse}
 @keyframes tc-blueprint-sweep{from{mask-position:0% 100%}to{mask-position:100% 0%}}
@@ -56,7 +58,55 @@ footer a{text-decoration:underline;text-underline-offset:.16em}
  :root[data-theme-transition=light]::view-transition-new(root),
  :root[data-theme-transition=dark]::view-transition-old(root){animation-name:tc-blueprint-clip}
  @keyframes tc-blueprint-clip{
-  from{clip-path:polygon(-100% -202%,200% -202%,200% 98%,-100% -202%)}
-  to{clip-path:polygon(-100% 2%,200% -202%,200% 302%,-100% 2%)}
+  from{clip-path:polygon(100% 0%,200% 0%,200% 100%,200% 100%)}
+  to{clip-path:polygon(-100% 0%,200% 0%,200% 100%,0% 100%)}
  }
 }
+
+
+/* Destination identity: restrained section accents, consistent icon geometry,
+   selected rail and current-page dot. No reliance on color to identify a route. */
+.sidebar nav{display:grid;gap:5px}
+.sidebar .nav-link{
+ position:relative;min-height:48px;gap:9px;padding:7px 9px;
+ border:1px solid transparent;border-radius:11px;
+ color:var(--text);font-size:.87rem;font-weight:550;
+ transition:background-color 180ms ease,border-color 180ms ease;
+ --destination:#7dd3fc;
+}
+.sidebar [data-destination=roadmap]{--destination:#a5b4fc}
+.sidebar [data-destination=learn]{--destination:#5eead4}
+.sidebar [data-destination=practice]{--destination:#86efac}
+.sidebar [data-destination=exams]{--destination:#fcd34d}
+.sidebar [data-destination=certificate]{--destination:#c4b5fd}
+.sidebar [data-destination=review]{--destination:#fda4af}
+.sidebar [data-destination=resources]{--destination:#93c5fd}
+:root[data-theme=light] .sidebar .nav-link{--destination:#0369a1}
+:root[data-theme=light] .sidebar [data-destination=roadmap]{--destination:#4338ca}
+:root[data-theme=light] .sidebar [data-destination=learn]{--destination:#0f766e}
+:root[data-theme=light] .sidebar [data-destination=practice]{--destination:#166534}
+:root[data-theme=light] .sidebar [data-destination=exams]{--destination:#92400e}
+:root[data-theme=light] .sidebar [data-destination=certificate]{--destination:#6d28d9}
+:root[data-theme=light] .sidebar [data-destination=review]{--destination:#be123c}
+:root[data-theme=light] .sidebar [data-destination=resources]{--destination:#1d4ed8}
+.sidebar .nav-icon{
+ display:grid;place-items:center;width:32px;height:32px;min-width:32px;flex:none;
+ border-radius:9px;border:1px solid var(--line);
+ background:color-mix(in srgb,var(--destination) 10%,var(--panel));
+ border-color:color-mix(in srgb,var(--destination) 25%,var(--line));
+ color:var(--destination);transition:background-color 180ms ease,border-color 180ms ease;
+}
+.sidebar .nav-text{min-width:0;flex:1;line-height:1.3}
+.sidebar .nav-current{width:5px;height:5px;flex:none;border-radius:50%;background:var(--destination);opacity:0}
+.sidebar .nav-link:hover{background:color-mix(in srgb,var(--destination) 6%,var(--panel));border-color:color-mix(in srgb,var(--destination) 22%,var(--line));text-decoration:none}
+.sidebar .nav-link:hover .nav-icon{background:color-mix(in srgb,var(--destination) 17%,var(--panel))}
+.sidebar .nav-link.active{
+ color:var(--text);font-weight:750;
+ background:linear-gradient(110deg,color-mix(in srgb,var(--destination) 14%,var(--panel)),var(--panel2));
+ border-color:color-mix(in srgb,var(--destination) 36%,var(--line));
+}
+.sidebar .nav-link.active::before{content:'';position:absolute;left:-1px;top:12px;bottom:12px;width:3px;border-radius:0 4px 4px 0;background:var(--destination)}
+.sidebar .nav-link.active .nav-icon{background:color-mix(in srgb,var(--destination) 23%,var(--panel));border-color:color-mix(in srgb,var(--destination) 55%,var(--line))}
+.sidebar .nav-link.active .nav-current{opacity:1}
+.sidebar .nav-link:focus-visible{outline:2px solid var(--destination);outline-offset:2px}
+@media(min-width:721px) and (max-width:1000px){.sidebar .nav-link{padding-inline:6px;gap:7px;font-size:.83rem}.sidebar .nav-icon{width:30px;height:30px;min-width:30px}}
