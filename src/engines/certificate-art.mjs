@@ -43,13 +43,13 @@ export function renderCertificate(canvas,record=null,scale=2.5){
  metric(c,936,'EXTENDED FINAL SCORE',record?record.final.correct+'/'+record.final.total:'— / 100');
  line(c,90,707,1310,707,'#d9c8a4');
  text(c,'GENERATED ON (UTC)',90,742,14,muted,700);text(c,record?.date??'YYYY-MM-DD',90,777,27,ink,600);
- text(c,'LOCAL CERTIFICATE REFERENCE',90,819,14,muted,700);text(c,record?.reference??'TC-XXXXX-XXXXX-XXXXX-XXXXX',90,852,23,ink,600);
+ text(c,record?.lookupUrl?'CERTIFICATE REFERENCE':'LOCAL CERTIFICATE REFERENCE',90,819,14,muted,700);text(c,record?.reference??'TC-XXXXX-XXXXX-XXXXX-XXXXX',90,852,23,ink,600);
  text(c,'COMPLETION POLICY',625,742,14,muted,700);text(c,'65% minimum per assessment',625,776,22,ink,600);
- text(c,'Learner-generated record',625,816,21,teal,600);text(c,'Identity and results not independently verified.',625,848,17,muted);
+ text(c,record?.lookupUrl?(record.environment==='preview'?'Registered preview record':'Registered learning record'):'Learner-generated record',625,816,21,teal,600);text(c,'Identity and results not independently verified.',625,848,17,muted);
  if(record){
-  const q=QRCode.create(qrSummary(record),{errorCorrectionLevel:'M'});const count=q.modules.size,unit=Math.floor(144/(count+8)),size=(count+8)*unit,originX=1230-size/2,originY=721;
+  const q=QRCode.create(record.lookupUrl??qrSummary(record),{errorCorrectionLevel:'M'});const count=q.modules.size,unit=Math.floor(144/(count+8)),size=(count+8)*unit,originX=1230-size/2,originY=721;
   rect(c,originX,originY,size,size,'#fff');for(let row=0;row<count;row++)for(let col=0;col<count;col++)if(q.modules.get(row,col))rect(c,originX+(col+4)*unit,originY+(row+4)*unit,unit,unit,ink);
-  text(c,'Record summary',1230,884,14,muted,700,'center');
+  text(c,record.lookupUrl?'Open registered record':'Record summary',1230,884,14,muted,700,'center');
  }else{c.setLineDash([5,6]);c.strokeStyle='#b7c9d8';c.strokeRect(1167,738,126,126);c.setLineDash([]);text(c,'PREVIEW',1230,808,16,muted,700,'center')}
  line(c,90,899,1310,899,'#d9c8a4');
  text(c,record?'Independent, non-accredited learning record. Not an official ISTQB certification.':'DESIGN PREVIEW — NOT AN ISSUED CERTIFICATE',700,930,18,record?muted:cyan,700,'center');
