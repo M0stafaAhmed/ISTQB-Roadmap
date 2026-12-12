@@ -4,12 +4,12 @@ export const WIDTH=1400,HEIGHT=990;
 export const PAGE=[841.89,595.28];
 const ink='#142438',teal='#087b70',cyan='#006a9c',gold='#ab8647',muted='#425a70',paper='#fcfaf4';
 const sans='Arial, system-ui, sans-serif',serif='Georgia, "Times New Roman", serif';
-function text(c,t,x,y,size,color=ink,weight=400,align='left',family=sans){
- c.fillStyle=color;c.font=weight+' '+size+'px '+family;c.textAlign=align;c.textBaseline='alphabetic';c.fillText(String(t),x,y);
+function text(c,t,x,y,size,color=ink,weight=400,align='left',family=sans,maxWidth){
+ c.fillStyle=color;c.font=weight+' '+size+'px '+family;c.textAlign=align;c.textBaseline='alphabetic';if(maxWidth)c.fillText(String(t),x,y,maxWidth);else c.fillText(String(t),x,y);
 }
 function line(c,x,y,xx,yy,color,width=1){c.strokeStyle=color;c.lineWidth=width;c.beginPath();c.moveTo(x,y);c.lineTo(xx,yy);c.stroke()}
 function rect(c,x,y,w,h,color){c.fillStyle=color;c.fillRect(x,y,w,h)}
-function fit(c,t,max,size,weight,family){for(let s=size;s>=25;s-=1){c.font=weight+' '+s+'px '+family;if(c.measureText(t).width<=max)return s}return 25}
+function fit(c,t,max,size,weight,family){for(let s=size;s>=10;s-=1){c.font=weight+' '+s+'px '+family;if(c.measureText(t).width<=max)return s}return 10}
 function nameLines(c,name){
  let size=fit(c,name,1170,65,600,serif);
  if(size>=38)return {lines:[name],size};
@@ -32,8 +32,8 @@ export function renderCertificate(canvas,record=null,scale=2.5){
  text(c,'CERTIFICATE OF COMPLETION',700,229,51,ink,500,'center',serif);
  text(c,'PRESENTED TO',700,276,17,muted,700,'center');
  const display=record?.name??'Your name';const name=nameLines(c,display);
- if(name.lines.length===1)text(c,name.lines[0],700,366,name.size,teal,600,'center',serif);
- else name.lines.forEach((t,i)=>text(c,t,700,334+i*54,name.size,teal,600,'center',serif));
+ if(name.lines.length===1)text(c,name.lines[0],700,366,name.size,teal,600,'center',serif,1170);
+ else name.lines.forEach((t,i)=>text(c,t,700,334+i*54,name.size,teal,600,'center',serif,1170));
  line(c,285,400,1115,400,gold,1.5);
  text(c,'For completing the TestCraft independent learning program',700,448,27,ink,400,'center');
  text(c,'Certified Tester Foundation Level (CTFL) preparation',700,486,25,ink,500,'center');
