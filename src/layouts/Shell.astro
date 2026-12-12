@@ -8,6 +8,10 @@ const theme=document.querySelector<HTMLButtonElement>('#theme')!;
 function label(){theme.textContent=document.documentElement.dataset.theme==='light'?'Dark theme':'Light theme'}
 label();theme.addEventListener('click',()=>{const next=document.documentElement.dataset.theme==='light'?'dark':'light';document.documentElement.dataset.theme=next;try{localStorage.setItem('testcraft.theme',next)}catch{}label()});
 const menu=document.querySelector<HTMLButtonElement>('#menu')!;const side=document.querySelector<HTMLElement>('#sidebar')!;
-function close(){side.classList.remove('open');menu.setAttribute('aria-expanded','false')}
-menu.addEventListener('click',()=>{const v=side.classList.toggle('open');menu.setAttribute('aria-expanded',String(v))});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&side.classList.contains('open')){close();menu.focus()}});side.querySelectorAll('a').forEach(a=>a.addEventListener('click',close));
+const mobile=matchMedia('(max-width:720px)');
+function close(restore=false){side.classList.remove('open');menu.setAttribute('aria-expanded','false');if(restore&&mobile.matches)menu.focus()}
+menu.addEventListener('click',()=>{if(side.classList.contains('open')){close(true);return}side.classList.add('open');menu.setAttribute('aria-expanded','true');side.querySelector<HTMLAnchorElement>('nav a[aria-current="page"],nav a')?.focus()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&side.classList.contains('open')){e.preventDefault();close(true)}});
+document.addEventListener('focusin',e=>{if(mobile.matches&&side.classList.contains('open')&&!side.contains(e.target as Node)&&e.target!==menu)close()});
+mobile.addEventListener('change',()=>close());side.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>close()));
 </script></body></html>

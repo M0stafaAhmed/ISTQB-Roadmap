@@ -1,22 +1,40 @@
 name: TestCraft browser acceptance
 on:
   push:
-    branches: [development]
+    branches: [main, development]
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
   browser:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/checkout@v6
         with:
           persist-credentials: false
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         with:
           node-version: '22'
       - run: npm install --no-audit --no-fund
+      - name: Dependency lock handoff
+        run: node -e 'const fs=require("node:fs"),c=require("node:crypto"),s=JSON.stringify(JSON.parse(fs.readFileSync("package-lock.json","utf8"))); console.log("LOCK_SHA256 "+c.createHash("sha256").update(s).digest("hex")); const b=Buffer.from(s).toString("base64");for(let i=0;i<b.length;i+=6000) console.log("LOCK_PART "+String(i/6000).padStart(4,"0")+" "+b.slice(i,i+6000));console.log("LOCK_END "+b.length)'
       - run: npm run build
-      - run: npx playwright install --with-deps chromium
+      - run: npx playwright install --with-deps chromium firefox webkit
       - run: npm run test:e2e
+      - name: Lighthouse representative mobile pages
+        run: |
+          npm run preview -- --host 127.0.0.1 --port 4321 >/tmp/testcraft-preview.log 2>&1 &
+          SERVER_PID=$!
+          trap 'kill "$SERVER_PID" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do curl --fail --silent http://127.0.0.1:4321/ >/dev/null && break; sleep 1; done
+          export CHROME_PATH="$(node -e 'process.stdout.write(require("playwright").chromium.executablePath())')"
+          mkdir -p test-results/lighthouse
+          for name in overview lesson certificate; do
+            case "$name" in overview) path=/;; lesson) path=/learn/ch1/;; certificate) path=/certificate/;; esac
+            ./node_modules/.bin/lighthouse "http://127.0.0.1:4321$path" --quiet --chrome-flags="--headless --no-sandbox" --only-categories=performance,accessibility,best-practices --output=json --output-path="test-results/lighthouse/$name.json"
+          done
+          node scripts/lighthouse-summary.mjs
+      - name: Production dependency audit
+        run: npm audit --omit=dev --audit-level=high
+        continue-on-error: true

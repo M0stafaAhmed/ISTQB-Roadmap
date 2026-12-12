@@ -2,7 +2,7 @@ const el=(id:string)=>document.getElementById(id)!;
 const input=el('admin-key') as HTMLInputElement,form=el('admin-form') as HTMLFormElement;
 const text=(id:string,v:any)=>el(id).textContent=String(v);
 let key='',generation=0;
-function lock(){generation++;key='';input.value='';el('admin-rows').replaceChildren();for(const id of ['admin-total','admin-average','admin-lookups','admin-environment'])text(id,'');el('admin-content').hidden=true;el('admin-login').hidden=false;input.focus()}
+function lock(focus=true){generation++;key='';input.value='';el('admin-rows').replaceChildren();for(const id of ['admin-total','admin-average','admin-lookups','admin-environment'])text(id,'');el('admin-content').hidden=true;el('admin-login').hidden=false;if(focus)input.focus()}
 async function refresh(){
  const token=++generation;
  text('admin-status','Loading registry…');
@@ -17,4 +17,5 @@ async function refresh(){
 }
 form.addEventListener('submit',e=>{e.preventDefault();key=input.value;input.value='';void refresh()});
 el('admin-refresh').addEventListener('click',()=>void refresh());el('admin-lock').addEventListener('click',()=>{lock();text('admin-status','Dashboard locked.')});
-window.addEventListener('pagehide',()=>{generation++;key='';input.value='';el('admin-rows').replaceChildren();el('admin-content').hidden=true;el('admin-login').hidden=false});
+window.addEventListener('pagehide',()=>{lock(false);text('admin-status','Dashboard locked.')});
+window.addEventListener('pageshow',e=>{if(e.persisted){lock(false);text('admin-status','Dashboard locked.')}});
