@@ -29,7 +29,7 @@ function validSession(a:any,id:string){
  return true
 }
 export function assessmentEvidence(a:any){return {setId:a.setId,edition:a.edition??1,mode:a.mode,startedAt:a.startedAt,deadline:a.deadline,submittedAt:a.submittedAt,questionIds:[...a.questionIds],answers:{...a.answers}}}
-function evidenceScore(e:any,id:string){
+export function evidenceScore(e:any,id:string){
  if(!record(e)||!Array.isArray(e.questionIds)||!record(e.answers)||![1,2].includes(e.edition)||e.submittedAt===null)return null;
  const pool=poolFor(id,e.edition);if(!pool)return null;
  const map=new Map(pool.map(q=>[q.id,q]));
